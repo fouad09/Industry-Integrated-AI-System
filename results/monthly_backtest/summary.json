@@ -1,0 +1,28 @@
+{
+  "model": "openai:gpt-4o",
+  "n_cutoffs": 126,
+  "first_cutoff": "2016-06-30T21:00:00+00:00",
+  "last_cutoff": "2026-11-30T21:00:00+00:00",
+  "status_counts": {
+    "ok_llm_signal": 126
+  },
+  "requests_total": 126,
+  "runs_with_retries": 0,
+  "input_tokens": 482592,
+  "output_tokens": 102485,
+  "cost_usd": 2.2313,
+  "score_counts": {
+    "1": 8,
+    "2": 702,
+    "3": 2783,
+    "4": 885,
+    "5": 32
+  },
+  "regime_counts": {
+    "rate_hike_pressure": 49,
+    "growth_disinflation": 32,
+    "neutral_mixed": 23,
+    "rate_cut_easing": 17,
+    "stagflation_risk": 5
+  }
+}

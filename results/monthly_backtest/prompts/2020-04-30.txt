@@ -1,0 +1,42 @@
+Cutoff (UTC): 2020-04-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2020-04-30T14:00:00+00:00 | Fed_Monetary | tags=TLT,XLK) Federal Reserve Board announces it is expanding the scope and eligibility for the Main Street Lending Program: Monetary Policy
+- [n2] (2020-04-29T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 18987.877: Real GDP for 2020-01-01: 18987.877 (prior 19219.8, change -231.9)
+- [n3] (2020-04-29T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n4] (2020-04-27T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-04-26: 7765.79: Bitcoin Price (Coinbase) last value of the week (2020-04-26): 7765.79, +640.5 (+8.99%) vs prior week
+- [n5] (2020-04-27T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-04-26: 198.63: Ethereum Price (Coinbase) last value of the week (2020-04-26): 198.63, +18.53 (+10.29%) vs prior week
+- [n6] (2020-04-27T20:30:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve Board announces an expansion of the scope and duration of the Municipal Liquidity Facility: Monetary Policy
+- [n7] (2020-04-25T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-04-24: -0.51: 10Y Real Yield (TIPS) last value of the week (2020-04-24): -0.51, -0.15 (+41.67%) vs prior week
+- [n8] (2020-04-25T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-04-24: 2836.74: S&P 500 Index last value of the week (2020-04-24): 2836.74, -37.82 (-1.32%) vs prior week
+- [n9] (2020-04-25T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-04-24: 35.93: CBOE VIX last value of the week (2020-04-24): 35.93, -2.22 (-5.82%) vs prior week
+- [n10] (2020-04-25T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-04-24: 124.162: Broad US Dollar Index last value of the week (2020-04-24): 124.162, +1.291 (+1.05%) vs prior week
+- [n11] (2020-04-25T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-04-24: 15.99: WTI Crude Oil Price last value of the week (2020-04-24): 15.99, -2.32 (-12.67%) vs prior week
+- [n12] (2020-04-25T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-04-24: 1.17: 30Y Treasury Yield last value of the week (2020-04-24): 1.17, -0.1 (-7.87%) vs prior week
+- [n13] (2020-04-25T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-04-24: 1.11: 10Y Breakeven Inflation last value of the week (2020-04-24): 1.11, +0.1 (+9.90%) vs prior week
+- [n14] (2020-04-25T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-04-24: 0.38: 10Y-2Y Yield Curve Spread last value of the week (2020-04-24): 0.38, -0.07 (-15.56%) vs prior week
+- [n15] (2020-04-25T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-04-24: 0.6: 10Y Treasury Yield last value of the week (2020-04-24): 0.6, -0.05 (-7.69%) vs prior week
+- [n16] (2020-04-25T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-04-24: 0.22: 2Y Treasury Yield last value of the week (2020-04-24): 0.22, +0.02 (+10.00%) vs prior week
+- [n17] (2020-04-24T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 71.8: UMich Consumer Sentiment for 2020-04-01: 71.8 (prior 89.1, change -17.3)
+- [n18] (2020-04-23T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.33: 30Y Mortgage Rate for 2020-04-23: 3.33 (prior 3.31, change +0.02)
+- [n19] (2020-04-23T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 4427000: Initial Jobless Claims for 2020-04-18: 4427000 (prior 5.245e+06, change -8.18e+05)
+- [n20] (2020-04-23T21:45:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve announces it is working to expand access to its Paycheck Protection Program Liquidity Facility (PPPLF) for additional SBA-qualified lenders as soon as possible: Monetary Policy
+- [n21] (2020-04-23T18:30:00+00:00 | Fed_Monetary | tags=TLT,XLK,XLF) Federal Reserve Board outlines the extensive and timely public information it will make available regarding its programs to support the flow of credit to households and businesses and thereby foster economic recovery: Monetary Policy
+- [n22] (2020-04-20T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-04-19: 7125.31: Bitcoin Price (Coinbase) last value of the week (2020-04-19): 7125.31, +264.3 (+3.85%) vs prior week
+- [n23] (2020-04-20T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-04-19: 180.1: Ethereum Price (Coinbase) last value of the week (2020-04-19): 180.1, +22.35 (+14.17%) vs prior week
+- [n24] (2020-04-18T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-04-17: -0.36: 10Y Real Yield (TIPS) last value of the week (2020-04-17): -0.36, +0.14 (-28.00%) vs prior week
+- [n25] (2020-04-18T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-04-17: 2874.56: S&P 500 Index last value of the week (2020-04-17): 2874.56, +84.74 (+3.04%) vs prior week
+- [n26] (2020-04-18T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-04-17: 38.15: CBOE VIX last value of the week (2020-04-17): 38.15, -3.52 (-8.45%) vs prior week
+- [n27] (2020-04-18T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-04-17: 122.871: Broad US Dollar Index last value of the week (2020-04-17): 122.871, +0.7118 (+0.58%) vs prior week
+- [n28] (2020-04-18T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-04-17: 18.31: WTI Crude Oil Price last value of the week (2020-04-17): 18.31, -4.59 (-20.04%) vs prior week
+- [n29] (2020-04-18T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-04-17: 1.01: 10Y Breakeven Inflation last value of the week (2020-04-17): 1.01, -0.22 (-17.89%) vs prior week
+- [n30] (2020-04-18T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-04-17: 0.45: 10Y-2Y Yield Curve Spread last value of the week (2020-04-17): 0.45, -0.05 (-10.00%) vs prior week
+- [n31] (2020-04-18T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-04-17: 1.27: 30Y Treasury Yield last value of the week (2020-04-17): 1.27, -0.08 (-5.93%) vs prior week
+- [n32] (2020-04-18T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-04-17: 0.65: 10Y Treasury Yield last value of the week (2020-04-17): 0.65, -0.08 (-10.96%) vs prior week
+- [n33] (2020-04-18T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-04-17: 0.2: 2Y Treasury Yield last value of the week (2020-04-17): 0.2, -0.03 (-13.04%) vs prior week
+- [n34] (2020-04-17T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings from February 10 through March 15, 2020: Monetary Policy
+- [n35] (2020-04-16T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 5245000: Initial Jobless Claims for 2020-04-11: 5245000 (prior 6.606e+06, change -1.361e+06)
+- [n36] (2020-04-16T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.31: 30Y Mortgage Rate for 2020-04-16: 3.31 (prior 3.33, change -0.02)
+- [n37] (2020-04-16T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1216.0: Housing Starts for 2020-03-01: 1216.0 (prior 1599, change -383)
+</news>

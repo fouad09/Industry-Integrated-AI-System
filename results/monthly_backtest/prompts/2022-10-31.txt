@@ -1,0 +1,38 @@
+Cutoff (UTC): 2022-10-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2022-10-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-10-28: 4.41: 2Y Treasury Yield last value of the week (2022-10-28): 4.41, -0.08 (-1.78%) vs prior week
+- [n2] (2022-10-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-10-28: 4.02: 10Y Treasury Yield last value of the week (2022-10-28): 4.02, -0.19 (-4.51%) vs prior week
+- [n3] (2022-10-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-10-28: 4.15: 30Y Treasury Yield last value of the week (2022-10-28): 4.15, -0.18 (-4.16%) vs prior week
+- [n4] (2022-10-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-10-28: -0.39: 10Y-2Y Yield Curve Spread last value of the week (2022-10-28): -0.39, -0.11 (+39.29%) vs prior week
+- [n5] (2022-10-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-10-28: 2.51: 10Y Breakeven Inflation last value of the week (2022-10-28): 2.51, -0.01 (-0.40%) vs prior week
+- [n6] (2022-10-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-10-28: 1.51: 10Y Real Yield (TIPS) last value of the week (2022-10-28): 1.51, -0.18 (-10.65%) vs prior week
+- [n7] (2022-10-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-10-28: 87.85: WTI Crude Oil Price last value of the week (2022-10-28): 87.85, +2.38 (+2.78%) vs prior week
+- [n8] (2022-10-29T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-10-28: 127.213: Broad US Dollar Index last value of the week (2022-10-28): 127.213, -0.46 (-0.36%) vs prior week
+- [n9] (2022-10-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-10-28: 25.75: CBOE VIX last value of the week (2022-10-28): 25.75, -3.94 (-13.27%) vs prior week
+- [n10] (2022-10-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-10-28: 3901.06: S&P 500 Index last value of the week (2022-10-28): 3901.06, +148.3 (+3.95%) vs prior week
+- [n11] (2022-10-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 59.9: UMich Consumer Sentiment for 2022-10-01: 59.9 (prior 58.6, change +1.3)
+- [n12] (2022-10-27T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 20021.721: Real GDP for 2022-07-01: 20021.721 (prior 19681.7, change +340)
+- [n13] (2022-10-27T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 217000: Initial Jobless Claims for 2022-10-22: 217000 (prior 214000, change +3000)
+- [n14] (2022-10-27T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 7.08: 30Y Mortgage Rate for 2022-10-27: 7.08 (prior 6.94, change +0.14)
+- [n15] (2022-10-24T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-10-23: 19563.5: Bitcoin Price (Coinbase) last value of the week (2022-10-23): 19563.5, +292.7 (+1.52%) vs prior week
+- [n16] (2022-10-24T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-10-23: 1364.02: Ethereum Price (Coinbase) last value of the week (2022-10-23): 1364.02, +57.45 (+4.40%) vs prior week
+- [n17] (2022-10-22T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-10-21: 1.69: 10Y Real Yield (TIPS) last value of the week (2022-10-21): 1.69, +0.1 (+6.29%) vs prior week
+- [n18] (2022-10-22T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-10-21: 3752.75: S&P 500 Index last value of the week (2022-10-21): 3752.75, +169.7 (+4.74%) vs prior week
+- [n19] (2022-10-22T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-10-21: 29.69: CBOE VIX last value of the week (2022-10-21): 29.69, -2.33 (-7.28%) vs prior week
+- [n20] (2022-10-22T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-10-21: 127.674: Broad US Dollar Index last value of the week (2022-10-21): 127.674, -0.659 (-0.51%) vs prior week
+- [n21] (2022-10-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-10-21: 85.47: WTI Crude Oil Price last value of the week (2022-10-21): 85.47, -0.63 (-0.73%) vs prior week
+- [n22] (2022-10-22T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-10-21: 4.49: 2Y Treasury Yield last value of the week (2022-10-21): 4.49, +0.01 (+0.22%) vs prior week
+- [n23] (2022-10-22T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-10-21: 2.52: 10Y Breakeven Inflation last value of the week (2022-10-21): 2.52, +0.11 (+4.56%) vs prior week
+- [n24] (2022-10-22T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-10-21: -0.28: 10Y-2Y Yield Curve Spread last value of the week (2022-10-21): -0.28, +0.2 (-41.67%) vs prior week
+- [n25] (2022-10-22T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-10-21: 4.33: 30Y Treasury Yield last value of the week (2022-10-21): 4.33, +0.34 (+8.52%) vs prior week
+- [n26] (2022-10-22T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-10-21: 4.21: 10Y Treasury Yield last value of the week (2022-10-21): 4.21, +0.21 (+5.25%) vs prior week
+- [n27] (2022-10-20T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 214000: Initial Jobless Claims for 2022-10-15: 214000 (prior 228000, change -1.4e+04)
+- [n28] (2022-10-20T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.94: 30Y Mortgage Rate for 2022-10-20: 6.94 (prior 6.92, change +0.02)
+- [n29] (2022-10-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1439.0: Housing Starts for 2022-09-01: 1439.0 (prior 1575, change -136)
+- [n30] (2022-10-18T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 105.1762: Industrial Production for 2022-09-01: 105.1762 (prior 104.546, change +0.6298)
+- [n31] (2022-10-18T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings on August 22 through September 21, 2022: Monetary Policy
+- [n32] (2022-10-17T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-10-16: 19270.8: Bitcoin Price (Coinbase) last value of the week (2022-10-16): 19270.8, -166.2 (-0.86%) vs prior week
+- [n33] (2022-10-17T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-10-16: 1306.57: Ethereum Price (Coinbase) last value of the week (2022-10-16): 1306.57, -16.55 (-1.25%) vs prior week
+</news>

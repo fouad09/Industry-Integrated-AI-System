@@ -1,0 +1,45 @@
+Cutoff (UTC): 2017-02-28T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2017-02-28T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings from January 23 and February 1, 2017: Monetary Policy
+- [n2] (2017-02-27T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2017-02-26: 14.74: Ethereum Price (Coinbase) last value of the week (2017-02-26): 14.74, +1.84 (+14.26%) vs prior week
+- [n3] (2017-02-27T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2017-02-26: 1184.91: Bitcoin Price (Coinbase) last value of the week (2017-02-26): 1184.91, +125 (+11.80%) vs prior week
+- [n4] (2017-02-25T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2017-02-24: 0.31: 10Y Real Yield (TIPS) last value of the week (2017-02-24): 0.31, -0.1 (-24.39%) vs prior week
+- [n5] (2017-02-25T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2017-02-24: 11.47: CBOE VIX last value of the week (2017-02-24): 11.47, -0.02 (-0.17%) vs prior week
+- [n6] (2017-02-25T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2017-02-24: 115.814: Broad US Dollar Index last value of the week (2017-02-24): 115.814, -0.5892 (-0.51%) vs prior week
+- [n7] (2017-02-25T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2017-02-24: 53.99: WTI Crude Oil Price last value of the week (2017-02-24): 53.99, +0.58 (+1.09%) vs prior week
+- [n8] (2017-02-25T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2017-02-24: 2367.34: S&P 500 Index last value of the week (2017-02-24): 2367.34, +16.18 (+0.69%) vs prior week
+- [n9] (2017-02-25T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2017-02-24: 2: 10Y Breakeven Inflation last value of the week (2017-02-24): 2, -0.01 (-0.50%) vs prior week
+- [n10] (2017-02-25T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2017-02-24: 1.19: 10Y-2Y Yield Curve Spread last value of the week (2017-02-24): 1.19, -0.02 (-1.65%) vs prior week
+- [n11] (2017-02-25T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2017-02-24: 2.95: 30Y Treasury Yield last value of the week (2017-02-24): 2.95, -0.08 (-2.64%) vs prior week
+- [n12] (2017-02-25T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2017-02-24: 2.31: 10Y Treasury Yield last value of the week (2017-02-24): 2.31, -0.11 (-4.55%) vs prior week
+- [n13] (2017-02-25T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2017-02-24: 1.12: 2Y Treasury Yield last value of the week (2017-02-24): 1.12, -0.09 (-7.44%) vs prior week
+- [n14] (2017-02-24T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 96.3: UMich Consumer Sentiment for 2017-02-01: 96.3 (prior 98.5, change -2.2)
+- [n15] (2017-02-23T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 244000: Initial Jobless Claims for 2017-02-18: 244000 (prior 239000, change +5000)
+- [n16] (2017-02-23T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.16: 30Y Mortgage Rate for 2017-02-23: 4.16 (prior 4.15, change +0.01)
+- [n17] (2017-02-23T20:30:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve announces results of offering of seven-day term deposits on February 23: Monetary Policy
+- [n18] (2017-02-22T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, January 31-February 1, 2017: Monetary Policy
+- [n19] (2017-02-20T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2017-02-19: 1059.88: Bitcoin Price (Coinbase) last value of the week (2017-02-19): 1059.88, +49.88 (+4.94%) vs prior week
+- [n20] (2017-02-20T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2017-02-19: 12.9: Ethereum Price (Coinbase) last value of the week (2017-02-19): 12.9, +1.4 (+12.17%) vs prior week
+- [n21] (2017-02-18T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2017-02-17: 0.41: 10Y Real Yield (TIPS) last value of the week (2017-02-17): 0.41, +0.01 (+2.50%) vs prior week
+- [n22] (2017-02-18T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2017-02-17: 2351.16: S&P 500 Index last value of the week (2017-02-17): 2351.16, +35.06 (+1.51%) vs prior week
+- [n23] (2017-02-18T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2017-02-17: 11.49: CBOE VIX last value of the week (2017-02-17): 11.49, +0.64 (+5.90%) vs prior week
+- [n24] (2017-02-18T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2017-02-17: 116.403: Broad US Dollar Index last value of the week (2017-02-17): 116.403, +0.2555 (+0.22%) vs prior week
+- [n25] (2017-02-18T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2017-02-17: 53.41: WTI Crude Oil Price last value of the week (2017-02-17): 53.41, -0.43 (-0.80%) vs prior week
+- [n26] (2017-02-18T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2017-02-17: 1.21: 2Y Treasury Yield last value of the week (2017-02-17): 1.21, +0.01 (+0.83%) vs prior week
+- [n27] (2017-02-18T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2017-02-17: 2.01: 10Y Breakeven Inflation last value of the week (2017-02-17): 2.01, +0 (+0.00%) vs prior week
+- [n28] (2017-02-18T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2017-02-17: 1.21: 10Y-2Y Yield Curve Spread last value of the week (2017-02-17): 1.21, +0 (+0.00%) vs prior week
+- [n29] (2017-02-18T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2017-02-17: 3.03: 30Y Treasury Yield last value of the week (2017-02-17): 3.03, +0.02 (+0.66%) vs prior week
+- [n30] (2017-02-18T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2017-02-17: 2.42: 10Y Treasury Yield last value of the week (2017-02-17): 2.42, +0.01 (+0.41%) vs prior week
+- [n31] (2017-02-16T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 239000: Initial Jobless Claims for 2017-02-11: 239000 (prior 234000, change +5000)
+- [n32] (2017-02-16T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.15: 30Y Mortgage Rate for 2017-02-16: 4.15 (prior 4.17, change -0.02)
+- [n33] (2017-02-16T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1246: Housing Starts for 2017-01-01: 1246 (prior 1226, change +20)
+- [n34] (2017-02-16T15:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve to offer seven-day term deposits on February 23: Monetary Policy
+- [n35] (2017-02-15T23:59:59+00:00 | FRED:CPIAUCSL | tags=-) FRED CPI All Items (CPIAUCSL): 244.158: CPI All Items for 2017-01-01: 244.158 (prior 243.032, change +1.126)
+- [n36] (2017-02-15T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 416155: Retail Sales ex Food Services for 2017-01-01: 416155 (prior 413644, change +2511)
+- [n37] (2017-02-15T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 104.5548: Industrial Production for 2017-01-01: 104.5548 (prior 104.571, change -0.0164)
+- [n38] (2017-02-15T23:59:59+00:00 | FRED:CPIUFDSL | tags=XLP) FRED CPI Food (CPIUFDSL): 247.816: CPI Food for 2017-01-01: 247.816 (prior 247.508, change +0.308)
+- [n39] (2017-02-15T23:59:59+00:00 | FRED:CPIMEDSL | tags=XLV) FRED CPI Medical Care (CPIMEDSL): 472.251: CPI Medical Care for 2017-01-01: 472.251 (prior 470.911, change +1.34)
+- [n40] (2017-02-14T23:59:59+00:00 | FRED:PPIACO | tags=XLB,DBC) FRED PPI All Commodities (PPIACO): 190.6: PPI All Commodities for 2017-01-01: 190.6 (prior 188.3, change +2.3)
+</news>

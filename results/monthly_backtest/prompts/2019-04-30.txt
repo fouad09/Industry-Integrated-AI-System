@@ -1,0 +1,38 @@
+Cutoff (UTC): 2019-04-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2019-04-29T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2019-04-28: 5155: Bitcoin Price (Coinbase) last value of the week (2019-04-28): 5155, -142.6 (-2.69%) vs prior week
+- [n2] (2019-04-29T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2019-04-28: 153.19: Ethereum Price (Coinbase) last value of the week (2019-04-28): 153.19, -16.71 (-9.84%) vs prior week
+- [n3] (2019-04-27T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2019-04-26: 2.28: 2Y Treasury Yield last value of the week (2019-04-26): 2.28, -0.1 (-4.20%) vs prior week
+- [n4] (2019-04-27T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2019-04-26: 2.51: 10Y Treasury Yield last value of the week (2019-04-26): 2.51, -0.06 (-2.33%) vs prior week
+- [n5] (2019-04-27T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2019-04-26: 2.92: 30Y Treasury Yield last value of the week (2019-04-26): 2.92, -0.04 (-1.35%) vs prior week
+- [n6] (2019-04-27T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2019-04-26: 0.23: 10Y-2Y Yield Curve Spread last value of the week (2019-04-26): 0.23, +0.04 (+21.05%) vs prior week
+- [n7] (2019-04-27T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2019-04-26: 1.97: 10Y Breakeven Inflation last value of the week (2019-04-26): 1.97, +0.02 (+1.03%) vs prior week
+- [n8] (2019-04-27T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2019-04-26: 0.54: 10Y Real Yield (TIPS) last value of the week (2019-04-26): 0.54, -0.08 (-12.90%) vs prior week
+- [n9] (2019-04-27T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2019-04-26: 115.477: Broad US Dollar Index last value of the week (2019-04-26): 115.477, +0.779 (+0.68%) vs prior week
+- [n10] (2019-04-27T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2019-04-26: 12.73: CBOE VIX last value of the week (2019-04-26): 12.73, +0.64 (+5.29%) vs prior week
+- [n11] (2019-04-27T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2019-04-26: 2939.88: S&P 500 Index last value of the week (2019-04-26): 2939.88, +34.85 (+1.20%) vs prior week
+- [n12] (2019-04-27T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2019-04-26: 63.29: WTI Crude Oil Price last value of the week (2019-04-26): 63.29, -0.73 (-1.14%) vs prior week
+- [n13] (2019-04-26T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 18912.326: Real GDP for 2019-01-01: 18912.326 (prior 18784.6, change +127.7)
+- [n14] (2019-04-26T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 97.2: UMich Consumer Sentiment for 2019-04-01: 97.2 (prior 98.4, change -1.2)
+- [n15] (2019-04-25T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 230000: Initial Jobless Claims for 2019-04-20: 230000 (prior 192000, change +3.8e+04)
+- [n16] (2019-04-25T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.2: 30Y Mortgage Rate for 2019-04-25: 4.2 (prior 4.17, change +0.03)
+- [n17] (2019-04-22T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2019-04-21: 169.9: Ethereum Price (Coinbase) last value of the week (2019-04-21): 169.9, +1.63 (+0.97%) vs prior week
+- [n18] (2019-04-22T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2019-04-21: 5297.64: Bitcoin Price (Coinbase) last value of the week (2019-04-21): 5297.64, +133.4 (+2.58%) vs prior week
+- [n19] (2019-04-20T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2019-04-19: 114.698: Broad US Dollar Index last value of the week (2019-04-19): 114.698, +0.3446 (+0.30%) vs prior week
+- [n20] (2019-04-19T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2019-04-18: 2.38: 2Y Treasury Yield last value of the week (2019-04-18): 2.38, -0.02 (-0.83%) vs prior week
+- [n21] (2019-04-19T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2019-04-18: 2.57: 10Y Treasury Yield last value of the week (2019-04-18): 2.57, +0.01 (+0.39%) vs prior week
+- [n22] (2019-04-19T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2019-04-18: 2.96: 30Y Treasury Yield last value of the week (2019-04-18): 2.96, -0.01 (-0.34%) vs prior week
+- [n23] (2019-04-19T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2019-04-18: 0.19: 10Y-2Y Yield Curve Spread last value of the week (2019-04-18): 0.19, +0.03 (+18.75%) vs prior week
+- [n24] (2019-04-19T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2019-04-18: 1.95: 10Y Breakeven Inflation last value of the week (2019-04-18): 1.95, +0 (+0.00%) vs prior week
+- [n25] (2019-04-19T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2019-04-18: 0.62: 10Y Real Yield (TIPS) last value of the week (2019-04-18): 0.62, +0.01 (+1.64%) vs prior week
+- [n26] (2019-04-19T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2019-04-18: 64.02: WTI Crude Oil Price last value of the week (2019-04-18): 64.02, +0.16 (+0.25%) vs prior week
+- [n27] (2019-04-19T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2019-04-18: 12.09: CBOE VIX last value of the week (2019-04-18): 12.09, +0.08 (+0.67%) vs prior week
+- [n28] (2019-04-19T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2019-04-18: 2905.03: S&P 500 Index last value of the week (2019-04-18): 2905.03, -2.38 (-0.08%) vs prior week
+- [n29] (2019-04-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1139.0: Housing Starts for 2019-03-01: 1139.0 (prior 1162, change -23)
+- [n30] (2019-04-18T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 192000: Initial Jobless Claims for 2019-04-13: 192000 (prior 196000, change -4000)
+- [n31] (2019-04-18T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.17: 30Y Mortgage Rate for 2019-04-18: 4.17 (prior 4.12, change +0.05)
+- [n32] (2019-04-18T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 452981: Retail Sales ex Food Services for 2019-03-01: 452981 (prior 445663, change +7318)
+- [n33] (2019-04-16T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 110.2214: Industrial Production for 2019-03-01: 110.2214 (prior 109.668, change +0.5536)
+</news>

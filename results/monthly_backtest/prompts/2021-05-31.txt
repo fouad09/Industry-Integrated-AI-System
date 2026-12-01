@@ -1,0 +1,37 @@
+Cutoff (UTC): 2021-05-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2021-05-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2021-05-28: 0.14: 2Y Treasury Yield last value of the week (2021-05-28): 0.14, -0.03 (-17.65%) vs prior week
+- [n2] (2021-05-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2021-05-28: 1.58: 10Y Treasury Yield last value of the week (2021-05-28): 1.58, -0.05 (-3.07%) vs prior week
+- [n3] (2021-05-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2021-05-28: 2.26: 30Y Treasury Yield last value of the week (2021-05-28): 2.26, -0.07 (-3.00%) vs prior week
+- [n4] (2021-05-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2021-05-28: 1.44: 10Y-2Y Yield Curve Spread last value of the week (2021-05-28): 1.44, -0.02 (-1.37%) vs prior week
+- [n5] (2021-05-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2021-05-28: 2.42: 10Y Breakeven Inflation last value of the week (2021-05-28): 2.42, -0.01 (-0.41%) vs prior week
+- [n6] (2021-05-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2021-05-28: -0.84: 10Y Real Yield (TIPS) last value of the week (2021-05-28): -0.84, -0.04 (+5.00%) vs prior week
+- [n7] (2021-05-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2021-05-28: 66.31: WTI Crude Oil Price last value of the week (2021-05-28): 66.31, +2.7 (+4.24%) vs prior week
+- [n8] (2021-05-29T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2021-05-28: 110.758: Broad US Dollar Index last value of the week (2021-05-28): 110.758, -0.3 (-0.27%) vs prior week
+- [n9] (2021-05-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2021-05-28: 16.76: CBOE VIX last value of the week (2021-05-28): 16.76, -3.39 (-16.82%) vs prior week
+- [n10] (2021-05-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2021-05-28: 4204.11: S&P 500 Index last value of the week (2021-05-28): 4204.11, +48.25 (+1.16%) vs prior week
+- [n11] (2021-05-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 82.9: UMich Consumer Sentiment for 2021-05-01: 82.9 (prior 88.3, change -5.4)
+- [n12] (2021-05-27T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 406000: Initial Jobless Claims for 2021-05-22: 406000 (prior 444000, change -3.8e+04)
+- [n13] (2021-05-27T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 2.95: 30Y Mortgage Rate for 2021-05-27: 2.95 (prior 3, change -0.05)
+- [n14] (2021-05-25T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings from April 5 through April 28, 2021: Monetary Policy
+- [n15] (2021-05-24T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2021-05-23: 34927.4: Bitcoin Price (Coinbase) last value of the week (2021-05-23): 34927.4, -1.16e+04 (-24.92%) vs prior week
+- [n16] (2021-05-24T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2021-05-23: 2115.75: Ethereum Price (Coinbase) last value of the week (2021-05-23): 2115.75, -1469 (-40.98%) vs prior week
+- [n17] (2021-05-22T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2021-05-21: -0.8: 10Y Real Yield (TIPS) last value of the week (2021-05-21): -0.8, +0.08 (-9.09%) vs prior week
+- [n18] (2021-05-22T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2021-05-21: 4155.86: S&P 500 Index last value of the week (2021-05-21): 4155.86, -17.99 (-0.43%) vs prior week
+- [n19] (2021-05-22T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2021-05-21: 20.15: CBOE VIX last value of the week (2021-05-21): 20.15, +1.34 (+7.12%) vs prior week
+- [n20] (2021-05-22T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2021-05-21: 111.058: Broad US Dollar Index last value of the week (2021-05-21): 111.058, -0.0777 (-0.07%) vs prior week
+- [n21] (2021-05-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2021-05-21: 63.61: WTI Crude Oil Price last value of the week (2021-05-21): 63.61, -1.71 (-2.62%) vs prior week
+- [n22] (2021-05-22T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2021-05-21: 0.17: 2Y Treasury Yield last value of the week (2021-05-21): 0.17, +0.01 (+6.25%) vs prior week
+- [n23] (2021-05-22T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2021-05-21: 2.43: 10Y Breakeven Inflation last value of the week (2021-05-21): 2.43, -0.08 (-3.19%) vs prior week
+- [n24] (2021-05-22T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2021-05-21: 1.46: 10Y-2Y Yield Curve Spread last value of the week (2021-05-21): 1.46, -0.01 (-0.68%) vs prior week
+- [n25] (2021-05-22T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2021-05-21: 2.33: 30Y Treasury Yield last value of the week (2021-05-21): 2.33, -0.02 (-0.85%) vs prior week
+- [n26] (2021-05-22T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2021-05-21: 1.63: 10Y Treasury Yield last value of the week (2021-05-21): 1.63, +0 (+0.00%) vs prior week
+- [n27] (2021-05-20T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 444000: Initial Jobless Claims for 2021-05-15: 444000 (prior 473000, change -2.9e+04)
+- [n28] (2021-05-20T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.0: 30Y Mortgage Rate for 2021-05-20: 3.0 (prior 2.94, change +0.06)
+- [n29] (2021-05-19T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, April 27-28, 2021: Monetary Policy
+- [n30] (2021-05-18T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1569.0: Housing Starts for 2021-04-01: 1569.0 (prior 1739, change -170)
+- [n31] (2021-05-17T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2021-05-16: 46523.3: Bitcoin Price (Coinbase) last value of the week (2021-05-16): 46523.3, -1.189e+04 (-20.35%) vs prior week
+- [n32] (2021-05-17T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2021-05-16: 3585: Ethereum Price (Coinbase) last value of the week (2021-05-16): 3585, -342.5 (-8.72%) vs prior week
+</news>

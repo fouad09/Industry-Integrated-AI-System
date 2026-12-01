@@ -1,0 +1,39 @@
+Cutoff (UTC): 2026-05-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2026-05-30T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2026-05-29: 3.98: 2Y Treasury Yield last value of the week (2026-05-29): 3.98, -0.15 (-3.63%) vs prior week
+- [n2] (2026-05-30T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2026-05-29: 4.99: 30Y Treasury Yield last value of the week (2026-05-29): 4.99, -0.08 (-1.58%) vs prior week
+- [n3] (2026-05-30T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2026-05-29: 0.47: 10Y-2Y Yield Curve Spread last value of the week (2026-05-29): 0.47, +0.04 (+9.30%) vs prior week
+- [n4] (2026-05-30T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2026-05-29: 2.38: 10Y Breakeven Inflation last value of the week (2026-05-29): 2.38, -0.02 (-0.83%) vs prior week
+- [n5] (2026-05-30T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2026-05-29: 2.07: 10Y Real Yield (TIPS) last value of the week (2026-05-29): 2.07, -0.09 (-4.17%) vs prior week
+- [n6] (2026-05-30T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2026-05-29: 91.16: WTI Crude Oil Price last value of the week (2026-05-29): 91.16, -9.19 (-9.16%) vs prior week
+- [n7] (2026-05-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2026-05-29: 118.878: Broad US Dollar Index last value of the week (2026-05-29): 118.878, -0.4085 (-0.34%) vs prior week
+- [n8] (2026-05-30T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2026-05-29: 15.32: CBOE VIX last value of the week (2026-05-29): 15.32, -1.38 (-8.26%) vs prior week
+- [n9] (2026-05-30T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2026-05-29: 7580.06: S&P 500 Index last value of the week (2026-05-29): 7580.06, +106.6 (+1.43%) vs prior week
+- [n10] (2026-05-30T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2026-05-29: 4.45: 10Y Treasury Yield last value of the week (2026-05-29): 4.45, -0.11 (-2.41%) vs prior week
+- [n11] (2026-05-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.53: 30Y Mortgage Rate for 2026-05-28: 6.53 (prior 6.51, change +0.02)
+- [n12] (2026-05-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 215000: Initial Jobless Claims for 2026-05-23: 215000 (prior 209000, change +6000)
+- [n13] (2026-05-26T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meeting on April 20 and 29, 2026: Monetary Policy
+- [n14] (2026-05-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2026-05-24: 77078.2: Bitcoin Price (Coinbase) last value of the week (2026-05-24): 77078.2, -190.9 (-0.25%) vs prior week
+- [n15] (2026-05-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2026-05-24: 2100.42: Ethereum Price (Coinbase) last value of the week (2026-05-24): 2100.42, -23.52 (-1.11%) vs prior week
+- [n16] (2026-05-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2026-05-22: 7473.47: S&P 500 Index last value of the week (2026-05-22): 7473.47, +64.97 (+0.88%) vs prior week
+- [n17] (2026-05-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2026-05-22: 16.7: CBOE VIX last value of the week (2026-05-22): 16.7, -1.73 (-9.39%) vs prior week
+- [n18] (2026-05-23T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2026-05-22: 0.74: US IG Credit Spread (OAS) last value of the week (2026-05-22): 0.74, -0.01 (-1.33%) vs prior week
+- [n19] (2026-05-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2026-05-22: 119.287: Broad US Dollar Index last value of the week (2026-05-22): 119.287, +0.0043 (+0.00%) vs prior week
+- [n20] (2026-05-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2026-05-22: 100.35: WTI Crude Oil Price last value of the week (2026-05-22): 100.35, -8.64 (-7.93%) vs prior week
+- [n21] (2026-05-23T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2026-05-22: 2.74: US High Yield Credit Spread (OAS) last value of the week (2026-05-22): 2.74, -0.06 (-2.14%) vs prior week
+- [n22] (2026-05-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2026-05-22: 5.07: 30Y Treasury Yield last value of the week (2026-05-22): 5.07, -0.05 (-0.98%) vs prior week
+- [n23] (2026-05-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2026-05-22: 2.16: 10Y Real Yield (TIPS) last value of the week (2026-05-22): 2.16, +0.06 (+2.86%) vs prior week
+- [n24] (2026-05-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2026-05-22: 2.4: 10Y Breakeven Inflation last value of the week (2026-05-22): 2.4, -0.09 (-3.61%) vs prior week
+- [n25] (2026-05-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2026-05-22: 0.43: 10Y-2Y Yield Curve Spread last value of the week (2026-05-22): 0.43, -0.07 (-14.00%) vs prior week
+- [n26] (2026-05-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2026-05-22: 4.56: 10Y Treasury Yield last value of the week (2026-05-22): 4.56, -0.03 (-0.65%) vs prior week
+- [n27] (2026-05-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2026-05-22: 4.13: 2Y Treasury Yield last value of the week (2026-05-22): 4.13, +0.04 (+0.98%) vs prior week
+- [n28] (2026-05-22T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 44.8: UMich Consumer Sentiment for 2026-05-01: 44.8 (prior 49.8, change -5)
+- [n29] (2026-05-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 209000: Initial Jobless Claims for 2026-05-16: 209000 (prior 211000, change -2000)
+- [n30] (2026-05-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.51: 30Y Mortgage Rate for 2026-05-21: 6.51 (prior 6.36, change +0.15)
+- [n31] (2026-05-21T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1465.0: Housing Starts for 2026-04-01: 1465.0 (prior 1502, change -37)
+- [n32] (2026-05-20T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, April 28-29, 2026: Monetary Policy
+- [n33] (2026-05-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2026-05-17: 77269.1: Bitcoin Price (Coinbase) last value of the week (2026-05-17): 77269.1, -4835 (-5.89%) vs prior week
+- [n34] (2026-05-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2026-05-17: 2123.94: Ethereum Price (Coinbase) last value of the week (2026-05-17): 2123.94, -247.2 (-10.43%) vs prior week
+</news>

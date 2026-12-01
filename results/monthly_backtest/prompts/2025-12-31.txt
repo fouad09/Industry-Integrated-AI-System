@@ -1,0 +1,45 @@
+Cutoff (UTC): 2025-12-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2025-12-30T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, December 9–10, 2025: Monetary Policy
+- [n2] (2025-12-29T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-12-28: 2957.54: Ethereum Price (Coinbase) last value of the week (2025-12-28): 2957.54, -70.07 (-2.31%) vs prior week
+- [n3] (2025-12-29T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-12-28: 88029.5: Bitcoin Price (Coinbase) last value of the week (2025-12-28): 88029.5, -686.5 (-0.77%) vs prior week
+- [n4] (2025-12-27T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-12-26: 3.46: 2Y Treasury Yield last value of the week (2025-12-26): 3.46, -0.02 (-0.57%) vs prior week
+- [n5] (2025-12-27T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-12-26: 0.79: US IG Credit Spread (OAS) last value of the week (2025-12-26): 0.79, -0.01 (-1.25%) vs prior week
+- [n6] (2025-12-27T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-12-26: 6929.94: S&P 500 Index last value of the week (2025-12-26): 6929.94, +95.44 (+1.40%) vs prior week
+- [n7] (2025-12-27T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-12-26: 13.6: CBOE VIX last value of the week (2025-12-26): 13.6, -1.31 (-8.79%) vs prior week
+- [n8] (2025-12-27T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-12-26: 4.14: 10Y Treasury Yield last value of the week (2025-12-26): 4.14, -0.02 (-0.48%) vs prior week
+- [n9] (2025-12-27T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-12-26: 56.6: WTI Crude Oil Price last value of the week (2025-12-26): 56.6, -0.2 (-0.35%) vs prior week
+- [n10] (2025-12-27T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-12-26: 119.472: Broad US Dollar Index last value of the week (2025-12-26): 119.472, -0.6929 (-0.58%) vs prior week
+- [n11] (2025-12-27T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-12-26: 1.91: 10Y Real Yield (TIPS) last value of the week (2025-12-26): 1.91, -0.01 (-0.52%) vs prior week
+- [n12] (2025-12-27T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-12-26: 2.23: 10Y Breakeven Inflation last value of the week (2025-12-26): 2.23, -0.01 (-0.45%) vs prior week
+- [n13] (2025-12-27T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-12-26: 0.68: 10Y-2Y Yield Curve Spread last value of the week (2025-12-26): 0.68, +0 (+0.00%) vs prior week
+- [n14] (2025-12-27T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-12-26: 4.81: 30Y Treasury Yield last value of the week (2025-12-26): 4.81, -0.01 (-0.21%) vs prior week
+- [n15] (2025-12-27T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-12-26: 2.86: US High Yield Credit Spread (OAS) last value of the week (2025-12-26): 2.86, -0.04 (-1.38%) vs prior week
+- [n16] (2025-12-24T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 214000: Initial Jobless Claims for 2025-12-20: 214000 (prior 224000, change -1e+04)
+- [n17] (2025-12-24T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.18: 30Y Mortgage Rate for 2025-12-24: 6.18 (prior 6.21, change -0.03)
+- [n18] (2025-12-23T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 24024.957: Real GDP for 2025-07-01: 24024.957 (prior 23685.3, change +339.7)
+- [n19] (2025-12-23T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 101.616: Industrial Production for 2025-10-01: 101.616 (prior 101.428, change +0.1881)
+- [n20] (2025-12-23T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 101.7935: Industrial Production for 2025-11-01: 101.7935 (prior 101.616, change +0.1775)
+- [n21] (2025-12-22T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-12-21: 3027.61: Ethereum Price (Coinbase) last value of the week (2025-12-21): 3027.61, -44.39 (-1.44%) vs prior week
+- [n22] (2025-12-22T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-12-21: 88716: Bitcoin Price (Coinbase) last value of the week (2025-12-21): 88716, +256 (+0.29%) vs prior week
+- [n23] (2025-12-20T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-12-19: 3.48: 2Y Treasury Yield last value of the week (2025-12-19): 3.48, -0.04 (-1.14%) vs prior week
+- [n24] (2025-12-20T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-12-19: 2.9: US High Yield Credit Spread (OAS) last value of the week (2025-12-19): 2.9, -0.01 (-0.34%) vs prior week
+- [n25] (2025-12-20T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-12-19: 6834.5: S&P 500 Index last value of the week (2025-12-19): 6834.5, +7.09 (+0.10%) vs prior week
+- [n26] (2025-12-20T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-12-19: 14.91: CBOE VIX last value of the week (2025-12-19): 14.91, -0.83 (-5.27%) vs prior week
+- [n27] (2025-12-20T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-12-19: 4.16: 10Y Treasury Yield last value of the week (2025-12-19): 4.16, -0.03 (-0.72%) vs prior week
+- [n28] (2025-12-20T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-12-19: 56.8: WTI Crude Oil Price last value of the week (2025-12-19): 56.8, -0.81 (-1.41%) vs prior week
+- [n29] (2025-12-20T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-12-19: 120.165: Broad US Dollar Index last value of the week (2025-12-19): 120.165, +0.021 (+0.02%) vs prior week
+- [n30] (2025-12-20T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-12-19: 0.8: US IG Credit Spread (OAS) last value of the week (2025-12-19): 0.8, +0 (+0.00%) vs prior week
+- [n31] (2025-12-20T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-12-19: 1.92: 10Y Real Yield (TIPS) last value of the week (2025-12-19): 1.92, -0.01 (-0.52%) vs prior week
+- [n32] (2025-12-20T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-12-19: 2.24: 10Y Breakeven Inflation last value of the week (2025-12-19): 2.24, -0.02 (-0.88%) vs prior week
+- [n33] (2025-12-20T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-12-19: 0.68: 10Y-2Y Yield Curve Spread last value of the week (2025-12-19): 0.68, +0.01 (+1.49%) vs prior week
+- [n34] (2025-12-20T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-12-19: 4.82: 30Y Treasury Yield last value of the week (2025-12-19): 4.82, -0.03 (-0.62%) vs prior week
+- [n35] (2025-12-19T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 52.9: UMich Consumer Sentiment for 2025-12-01: 52.9 (prior 51, change +1.9)
+- [n36] (2025-12-18T23:59:59+00:00 | FRED:CPIAUCSL | tags=-) FRED CPI All Items (CPIAUCSL): 325.031: CPI All Items for 2025-11-01: 325.031 (prior 324.368, change +0.663)
+- [n37] (2025-12-18T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 224000: Initial Jobless Claims for 2025-12-13: 224000 (prior 236000, change -1.2e+04)
+- [n38] (2025-12-18T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.21: 30Y Mortgage Rate for 2025-12-18: 6.21 (prior 6.22, change -0.01)
+- [n39] (2025-12-18T23:59:59+00:00 | FRED:CPIUFDSL | tags=XLP) FRED CPI Food (CPIUFDSL): 342.262: CPI Food for 2025-11-01: 342.262 (prior 342.054, change +0.208)
+- [n40] (2025-12-18T23:59:59+00:00 | FRED:CPIMEDSL | tags=XLV) FRED CPI Medical Care (CPIMEDSL): 585.611: CPI Medical Care for 2025-11-01: 585.611 (prior 585.097, change +0.514)
+</news>

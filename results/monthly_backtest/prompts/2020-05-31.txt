@@ -1,0 +1,37 @@
+Cutoff (UTC): 2020-05-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2020-05-30T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-05-29: 0.16: 2Y Treasury Yield last value of the week (2020-05-29): 0.16, -0.01 (-5.88%) vs prior week
+- [n2] (2020-05-30T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-05-29: 0.65: 10Y Treasury Yield last value of the week (2020-05-29): 0.65, -0.01 (-1.52%) vs prior week
+- [n3] (2020-05-30T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-05-29: 1.41: 30Y Treasury Yield last value of the week (2020-05-29): 1.41, +0.04 (+2.92%) vs prior week
+- [n4] (2020-05-30T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-05-29: 0.49: 10Y-2Y Yield Curve Spread last value of the week (2020-05-29): 0.49, +0 (+0.00%) vs prior week
+- [n5] (2020-05-30T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-05-29: 1.15: 10Y Breakeven Inflation last value of the week (2020-05-29): 1.15, +0.03 (+2.68%) vs prior week
+- [n6] (2020-05-30T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-05-29: -0.5: 10Y Real Yield (TIPS) last value of the week (2020-05-29): -0.5, -0.04 (+8.70%) vs prior week
+- [n7] (2020-05-30T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-05-29: 35.57: WTI Crude Oil Price last value of the week (2020-05-29): 35.57, +2.08 (+6.21%) vs prior week
+- [n8] (2020-05-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-05-29: 120.946: Broad US Dollar Index last value of the week (2020-05-29): 120.946, -1.375 (-1.12%) vs prior week
+- [n9] (2020-05-30T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-05-29: 27.51: CBOE VIX last value of the week (2020-05-29): 27.51, -0.65 (-2.31%) vs prior week
+- [n10] (2020-05-30T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-05-29: 3044.31: S&P 500 Index last value of the week (2020-05-29): 3044.31, +88.86 (+3.01%) vs prior week
+- [n11] (2020-05-29T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 72.3: UMich Consumer Sentiment for 2020-05-01: 72.3 (prior 71.8, change +0.5)
+- [n12] (2020-05-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 2123000: Initial Jobless Claims for 2020-05-23: 2123000 (prior 2.438e+06, change -3.15e+05)
+- [n13] (2020-05-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.15: 30Y Mortgage Rate for 2020-05-28: 3.15 (prior 3.24, change -0.09)
+- [n14] (2020-05-26T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meeting on April 29, 2020: Monetary Policy
+- [n15] (2020-05-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-05-24: 8673.64: Bitcoin Price (Coinbase) last value of the week (2020-05-24): 8673.64, -1027 (-10.58%) vs prior week
+- [n16] (2020-05-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-05-24: 199.31: Ethereum Price (Coinbase) last value of the week (2020-05-24): 199.31, -7.95 (-3.84%) vs prior week
+- [n17] (2020-05-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-05-22: -0.46: 10Y Real Yield (TIPS) last value of the week (2020-05-22): -0.46, -0.01 (+2.22%) vs prior week
+- [n18] (2020-05-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-05-22: 2955.45: S&P 500 Index last value of the week (2020-05-22): 2955.45, +91.75 (+3.20%) vs prior week
+- [n19] (2020-05-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-05-22: 28.16: CBOE VIX last value of the week (2020-05-22): 28.16, -3.73 (-11.70%) vs prior week
+- [n20] (2020-05-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-05-22: 122.321: Broad US Dollar Index last value of the week (2020-05-22): 122.321, -1.278 (-1.03%) vs prior week
+- [n21] (2020-05-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-05-22: 33.49: WTI Crude Oil Price last value of the week (2020-05-22): 33.49, +4.05 (+13.76%) vs prior week
+- [n22] (2020-05-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-05-22: 0.17: 2Y Treasury Yield last value of the week (2020-05-22): 0.17, +0.01 (+6.25%) vs prior week
+- [n23] (2020-05-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-05-22: 1.12: 10Y Breakeven Inflation last value of the week (2020-05-22): 1.12, +0.03 (+2.75%) vs prior week
+- [n24] (2020-05-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-05-22: 0.49: 10Y-2Y Yield Curve Spread last value of the week (2020-05-22): 0.49, +0.01 (+2.08%) vs prior week
+- [n25] (2020-05-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-05-22: 1.37: 30Y Treasury Yield last value of the week (2020-05-22): 1.37, +0.05 (+3.79%) vs prior week
+- [n26] (2020-05-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-05-22: 0.66: 10Y Treasury Yield last value of the week (2020-05-22): 0.66, +0.02 (+3.12%) vs prior week
+- [n27] (2020-05-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 2438000: Initial Jobless Claims for 2020-05-16: 2438000 (prior 2.981e+06, change -5.43e+05)
+- [n28] (2020-05-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.24: 30Y Mortgage Rate for 2020-05-21: 3.24 (prior 3.28, change -0.04)
+- [n29] (2020-05-20T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, April 28-29, 2020: Monetary Policy
+- [n30] (2020-05-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 891.0: Housing Starts for 2020-04-01: 891.0 (prior 1216, change -325)
+- [n31] (2020-05-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-05-17: 9700.33: Bitcoin Price (Coinbase) last value of the week (2020-05-17): 9700.33, +926.4 (+10.56%) vs prior week
+- [n32] (2020-05-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-05-17: 207.26: Ethereum Price (Coinbase) last value of the week (2020-05-17): 207.26, +18.64 (+9.88%) vs prior week
+</news>

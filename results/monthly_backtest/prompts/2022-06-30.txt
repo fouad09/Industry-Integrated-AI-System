@@ -1,0 +1,39 @@
+Cutoff (UTC): 2022-06-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2022-06-27T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-06-26: 21025.2: Bitcoin Price (Coinbase) last value of the week (2022-06-26): 21025.2, +504.9 (+2.46%) vs prior week
+- [n2] (2022-06-27T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-06-26: 1196.82: Ethereum Price (Coinbase) last value of the week (2022-06-26): 1196.82, +70.77 (+6.28%) vs prior week
+- [n3] (2022-06-25T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-06-24: 3.04: 2Y Treasury Yield last value of the week (2022-06-24): 3.04, -0.13 (-4.10%) vs prior week
+- [n4] (2022-06-25T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-06-24: 3.13: 10Y Treasury Yield last value of the week (2022-06-24): 3.13, -0.12 (-3.69%) vs prior week
+- [n5] (2022-06-25T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-06-24: 3.26: 30Y Treasury Yield last value of the week (2022-06-24): 3.26, -0.04 (-1.21%) vs prior week
+- [n6] (2022-06-25T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-06-24: 0.09: 10Y-2Y Yield Curve Spread last value of the week (2022-06-24): 0.09, +0.01 (+12.50%) vs prior week
+- [n7] (2022-06-25T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-06-24: 2.56: 10Y Breakeven Inflation last value of the week (2022-06-24): 2.56, -0.02 (-0.78%) vs prior week
+- [n8] (2022-06-25T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-06-24: 0.57: 10Y Real Yield (TIPS) last value of the week (2022-06-24): 0.57, -0.1 (-14.93%) vs prior week
+- [n9] (2022-06-25T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-06-24: 109.07: WTI Crude Oil Price last value of the week (2022-06-24): 109.07, -0.49 (-0.45%) vs prior week
+- [n10] (2022-06-25T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-06-24: 120.485: Broad US Dollar Index last value of the week (2022-06-24): 120.485, -0.7516 (-0.62%) vs prior week
+- [n11] (2022-06-25T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-06-24: 27.23: CBOE VIX last value of the week (2022-06-24): 27.23, -3.9 (-12.53%) vs prior week
+- [n12] (2022-06-25T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-06-24: 3911.74: S&P 500 Index last value of the week (2022-06-24): 3911.74, +236.9 (+6.45%) vs prior week
+- [n13] (2022-06-24T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 50: UMich Consumer Sentiment for 2022-06-01: 50 (prior 58.4, change -8.4)
+- [n14] (2022-06-24T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Open Market Committee announces its tentative meeting schedule for 2023: Monetary Policy
+- [n15] (2022-06-23T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 229000: Initial Jobless Claims for 2022-06-18: 229000 (prior 229000, change +0)
+- [n16] (2022-06-23T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 5.81: 30Y Mortgage Rate for 2022-06-23: 5.81 (prior 5.78, change +0.03)
+- [n17] (2022-06-20T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-06-19: 1126.05: Ethereum Price (Coinbase) last value of the week (2022-06-19): 1126.05, -313.3 (-21.77%) vs prior week
+- [n18] (2022-06-20T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-06-19: 20520.3: Bitcoin Price (Coinbase) last value of the week (2022-06-19): 20520.3, -6113 (-22.95%) vs prior week
+- [n19] (2022-06-18T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-06-17: 0.67: 10Y Real Yield (TIPS) last value of the week (2022-06-17): 0.67, +0.28 (+71.79%) vs prior week
+- [n20] (2022-06-18T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-06-17: 3674.84: S&P 500 Index last value of the week (2022-06-17): 3674.84, -226 (-5.79%) vs prior week
+- [n21] (2022-06-18T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-06-17: 31.13: CBOE VIX last value of the week (2022-06-17): 31.13, +3.38 (+12.18%) vs prior week
+- [n22] (2022-06-18T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-06-17: 3.17: 2Y Treasury Yield last value of the week (2022-06-17): 3.17, +0.11 (+3.59%) vs prior week
+- [n23] (2022-06-18T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-06-17: 109.56: WTI Crude Oil Price last value of the week (2022-06-17): 109.56, -11.17 (-9.25%) vs prior week
+- [n24] (2022-06-18T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-06-17: 121.237: Broad US Dollar Index last value of the week (2022-06-17): 121.237, +1.239 (+1.03%) vs prior week
+- [n25] (2022-06-18T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-06-17: 2.58: 10Y Breakeven Inflation last value of the week (2022-06-17): 2.58, -0.18 (-6.52%) vs prior week
+- [n26] (2022-06-18T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-06-17: 0.08: 10Y-2Y Yield Curve Spread last value of the week (2022-06-17): 0.08, -0.01 (-11.11%) vs prior week
+- [n27] (2022-06-18T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-06-17: 3.3: 30Y Treasury Yield last value of the week (2022-06-17): 3.3, +0.1 (+3.12%) vs prior week
+- [n28] (2022-06-18T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-06-17: 3.25: 10Y Treasury Yield last value of the week (2022-06-17): 3.25, +0.1 (+3.17%) vs prior week
+- [n29] (2022-06-17T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 105.7475: Industrial Production for 2022-05-01: 105.7475 (prior 105.597, change +0.1502)
+- [n30] (2022-06-17T15:30:00+00:00 | Fed_Monetary | tags=TLT,XLF) Federal Reserve Board approves discount rate actions by the Boards of Directors of the Federal Reserve Banks of Atlanta and San Francisco: Monetary Policy
+- [n31] (2022-06-16T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 229000: Initial Jobless Claims for 2022-06-11: 229000 (prior 229000, change +0)
+- [n32] (2022-06-16T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 5.78: 30Y Mortgage Rate for 2022-06-16: 5.78 (prior 5.23, change +0.55)
+- [n33] (2022-06-16T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1549.0: Housing Starts for 2022-05-01: 1549.0 (prior 1724, change -175)
+- [n34] (2022-06-16T21:30:00+00:00 | Fed_Monetary | tags=TLT,XLF) Federal Reserve Board approves discount rate actions by the Boards of Directors of the Federal Reserve Banks of Boston, New York, Philadelphia, Cleveland, Richmond, Chicago, St. Louis, Kansas City, and Dallas: Monetary Policy
+</news>

@@ -1,0 +1,37 @@
+Cutoff (UTC): 2017-04-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2017-04-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2017-04-28: 1.28: 2Y Treasury Yield last value of the week (2017-04-28): 1.28, +0.08 (+6.67%) vs prior week
+- [n2] (2017-04-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2017-04-28: 2.96: 30Y Treasury Yield last value of the week (2017-04-28): 2.96, +0.07 (+2.42%) vs prior week
+- [n3] (2017-04-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2017-04-28: 1.01: 10Y-2Y Yield Curve Spread last value of the week (2017-04-28): 1.01, -0.03 (-2.88%) vs prior week
+- [n4] (2017-04-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2017-04-28: 1.92: 10Y Breakeven Inflation last value of the week (2017-04-28): 1.92, +0.08 (+4.35%) vs prior week
+- [n5] (2017-04-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2017-04-28: 0.37: 10Y Real Yield (TIPS) last value of the week (2017-04-28): 0.37, -0.03 (-7.50%) vs prior week
+- [n6] (2017-04-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2017-04-28: 49.31: WTI Crude Oil Price last value of the week (2017-04-28): 49.31, -0.33 (-0.66%) vs prior week
+- [n7] (2017-04-29T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2017-04-28: 114.788: Broad US Dollar Index last value of the week (2017-04-28): 114.788, -0.0251 (-0.02%) vs prior week
+- [n8] (2017-04-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2017-04-28: 10.82: CBOE VIX last value of the week (2017-04-28): 10.82, -3.81 (-26.04%) vs prior week
+- [n9] (2017-04-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2017-04-28: 2384.2: S&P 500 Index last value of the week (2017-04-28): 2384.2, +35.51 (+1.51%) vs prior week
+- [n10] (2017-04-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2017-04-28: 2.29: 10Y Treasury Yield last value of the week (2017-04-28): 2.29, +0.05 (+2.23%) vs prior week
+- [n11] (2017-04-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 97: UMich Consumer Sentiment for 2017-04-01: 97 (prior 96.9, change +0.1)
+- [n12] (2017-04-28T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 16842.4: Real GDP for 2017-01-01: 16842.4 (prior 16804.8, change +37.6)
+- [n13] (2017-04-27T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 257000: Initial Jobless Claims for 2017-04-22: 257000 (prior 244000, change +1.3e+04)
+- [n14] (2017-04-27T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.03: 30Y Mortgage Rate for 2017-04-27: 4.03 (prior 3.97, change +0.06)
+- [n15] (2017-04-24T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2017-04-23: 1251.98: Bitcoin Price (Coinbase) last value of the week (2017-04-23): 1251.98, +73.99 (+6.28%) vs prior week
+- [n16] (2017-04-24T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2017-04-23: 48.96: Ethereum Price (Coinbase) last value of the week (2017-04-23): 48.96, +0.83 (+1.72%) vs prior week
+- [n17] (2017-04-22T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2017-04-21: 0.4: 10Y Real Yield (TIPS) last value of the week (2017-04-21): 0.4, +0.08 (+25.00%) vs prior week
+- [n18] (2017-04-22T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2017-04-21: 2348.69: S&P 500 Index last value of the week (2017-04-21): 2348.69, +19.74 (+0.85%) vs prior week
+- [n19] (2017-04-22T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2017-04-21: 14.63: CBOE VIX last value of the week (2017-04-21): 14.63, -1.33 (-8.33%) vs prior week
+- [n20] (2017-04-22T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2017-04-21: 114.813: Broad US Dollar Index last value of the week (2017-04-21): 114.813, +0.276 (+0.24%) vs prior week
+- [n21] (2017-04-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2017-04-21: 49.64: WTI Crude Oil Price last value of the week (2017-04-21): 49.64, -3.55 (-6.67%) vs prior week
+- [n22] (2017-04-22T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2017-04-21: 1.2: 2Y Treasury Yield last value of the week (2017-04-21): 1.2, -0.01 (-0.83%) vs prior week
+- [n23] (2017-04-22T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2017-04-21: 1.84: 10Y Breakeven Inflation last value of the week (2017-04-21): 1.84, -0.08 (-4.17%) vs prior week
+- [n24] (2017-04-22T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2017-04-21: 1.04: 10Y-2Y Yield Curve Spread last value of the week (2017-04-21): 1.04, +0.01 (+0.97%) vs prior week
+- [n25] (2017-04-22T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2017-04-21: 2.89: 30Y Treasury Yield last value of the week (2017-04-21): 2.89, +0 (+0.00%) vs prior week
+- [n26] (2017-04-22T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2017-04-21: 2.24: 10Y Treasury Yield last value of the week (2017-04-21): 2.24, +0 (+0.00%) vs prior week
+- [n27] (2017-04-20T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 244000: Initial Jobless Claims for 2017-04-15: 244000 (prior 234000, change +1e+04)
+- [n28] (2017-04-20T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 3.97: 30Y Mortgage Rate for 2017-04-20: 3.97 (prior 4.08, change -0.11)
+- [n29] (2017-04-18T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1215: Housing Starts for 2017-03-01: 1215 (prior 1288, change -73)
+- [n30] (2017-04-18T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 104.0998: Industrial Production for 2017-03-01: 104.0998 (prior 104.736, change -0.6363)
+- [n31] (2017-04-17T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2017-04-16: 1177.99: Bitcoin Price (Coinbase) last value of the week (2017-04-16): 1177.99, -32.98 (-2.72%) vs prior week
+- [n32] (2017-04-17T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2017-04-16: 48.13: Ethereum Price (Coinbase) last value of the week (2017-04-16): 48.13, +4.21 (+9.59%) vs prior week
+</news>

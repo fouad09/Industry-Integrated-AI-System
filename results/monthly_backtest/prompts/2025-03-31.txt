@@ -1,0 +1,43 @@
+Cutoff (UTC): 2025-03-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2025-03-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-03-28: 3.89: 2Y Treasury Yield last value of the week (2025-03-28): 3.89, -0.05 (-1.27%) vs prior week
+- [n2] (2025-03-29T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-03-28: 3.47: US High Yield Credit Spread (OAS) last value of the week (2025-03-28): 3.47, +0.26 (+8.10%) vs prior week
+- [n3] (2025-03-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-03-28: 4.27: 10Y Treasury Yield last value of the week (2025-03-28): 4.27, +0.02 (+0.47%) vs prior week
+- [n4] (2025-03-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-03-28: 21.65: CBOE VIX last value of the week (2025-03-28): 21.65, +2.37 (+12.29%) vs prior week
+- [n5] (2025-03-29T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-03-28: 126.419: Broad US Dollar Index last value of the week (2025-03-28): 126.419, +0.1508 (+0.12%) vs prior week
+- [n6] (2025-03-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-03-28: 69.74: WTI Crude Oil Price last value of the week (2025-03-28): 69.74, +1.22 (+1.78%) vs prior week
+- [n7] (2025-03-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-03-28: 5580.94: S&P 500 Index last value of the week (2025-03-28): 5580.94, -86.62 (-1.53%) vs prior week
+- [n8] (2025-03-29T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-03-28: 0.94: US IG Credit Spread (OAS) last value of the week (2025-03-28): 0.94, +0.02 (+2.17%) vs prior week
+- [n9] (2025-03-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-03-28: 1.9: 10Y Real Yield (TIPS) last value of the week (2025-03-28): 1.9, -0.02 (-1.04%) vs prior week
+- [n10] (2025-03-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-03-28: 2.37: 10Y Breakeven Inflation last value of the week (2025-03-28): 2.37, +0.04 (+1.72%) vs prior week
+- [n11] (2025-03-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-03-28: 0.38: 10Y-2Y Yield Curve Spread last value of the week (2025-03-28): 0.38, +0.07 (+22.58%) vs prior week
+- [n12] (2025-03-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-03-28: 4.64: 30Y Treasury Yield last value of the week (2025-03-28): 4.64, +0.05 (+1.09%) vs prior week
+- [n13] (2025-03-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 57: UMich Consumer Sentiment for 2025-03-01: 57 (prior 64.7, change -7.7)
+- [n14] (2025-03-27T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 224000: Initial Jobless Claims for 2025-03-22: 224000 (prior 223000, change +1000)
+- [n15] (2025-03-27T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.65: 30Y Mortgage Rate for 2025-03-27: 6.65 (prior 6.67, change -0.02)
+- [n16] (2025-03-24T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-03-23: 87523.6: Bitcoin Price (Coinbase) last value of the week (2025-03-23): 87523.6, +3512 (+4.18%) vs prior week
+- [n17] (2025-03-24T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-03-23: 2081.62: Ethereum Price (Coinbase) last value of the week (2025-03-23): 2081.62, +155.3 (+8.06%) vs prior week
+- [n18] (2025-03-22T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-03-21: 0.92: US IG Credit Spread (OAS) last value of the week (2025-03-21): 0.92, -0.02 (-2.13%) vs prior week
+- [n19] (2025-03-22T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-03-21: 5667.56: S&P 500 Index last value of the week (2025-03-21): 5667.56, +28.62 (+0.51%) vs prior week
+- [n20] (2025-03-22T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-03-21: 19.28: CBOE VIX last value of the week (2025-03-21): 19.28, -2.49 (-11.44%) vs prior week
+- [n21] (2025-03-22T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-03-21: 126.268: Broad US Dollar Index last value of the week (2025-03-21): 126.268, +0.5737 (+0.46%) vs prior week
+- [n22] (2025-03-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-03-21: 68.52: WTI Crude Oil Price last value of the week (2025-03-21): 68.52, +1.09 (+1.62%) vs prior week
+- [n23] (2025-03-22T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-03-21: 3.21: US High Yield Credit Spread (OAS) last value of the week (2025-03-21): 3.21, -0.04 (-1.23%) vs prior week
+- [n24] (2025-03-22T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-03-21: 4.59: 30Y Treasury Yield last value of the week (2025-03-21): 4.59, -0.03 (-0.65%) vs prior week
+- [n25] (2025-03-22T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-03-21: 1.92: 10Y Real Yield (TIPS) last value of the week (2025-03-21): 1.92, -0.09 (-4.48%) vs prior week
+- [n26] (2025-03-22T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-03-21: 2.33: 10Y Breakeven Inflation last value of the week (2025-03-21): 2.33, +0.03 (+1.30%) vs prior week
+- [n27] (2025-03-22T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-03-21: 0.31: 10Y-2Y Yield Curve Spread last value of the week (2025-03-21): 0.31, +0.02 (+6.90%) vs prior week
+- [n28] (2025-03-22T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-03-21: 4.25: 10Y Treasury Yield last value of the week (2025-03-21): 4.25, -0.06 (-1.39%) vs prior week
+- [n29] (2025-03-22T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-03-21: 3.94: 2Y Treasury Yield last value of the week (2025-03-21): 3.94, -0.08 (-1.99%) vs prior week
+- [n30] (2025-03-20T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 223000: Initial Jobless Claims for 2025-03-15: 223000 (prior 220000, change +3000)
+- [n31] (2025-03-20T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.67: 30Y Mortgage Rate for 2025-03-20: 6.67 (prior 6.65, change +0.02)
+- [n32] (2025-03-19T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve Board and Federal Open Market Committee release economic projections from the March 18-19 FOMC meeting: Monetary Policy
+- [n33] (2025-03-19T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n34] (2025-03-18T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1501.0: Housing Starts for 2025-02-01: 1501.0 (prior 1366, change +135)
+- [n35] (2025-03-18T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 104.2062: Industrial Production for 2025-02-01: 104.2062 (prior 103.511, change +0.6952)
+- [n36] (2025-03-17T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-03-16: 84011.4: Bitcoin Price (Coinbase) last value of the week (2025-03-16): 84011.4, +5467 (+6.96%) vs prior week
+- [n37] (2025-03-17T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-03-16: 1926.28: Ethereum Price (Coinbase) last value of the week (2025-03-16): 1926.28, +62.16 (+3.33%) vs prior week
+- [n38] (2025-03-17T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 627217.0: Retail Sales ex Food Services for 2025-02-01: 627217.0 (prior 625280, change +1937)
+</news>

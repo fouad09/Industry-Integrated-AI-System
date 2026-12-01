@@ -1,0 +1,37 @@
+Cutoff (UTC): 2023-04-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2023-04-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2023-04-28: 4.04: 2Y Treasury Yield last value of the week (2023-04-28): 4.04, -0.13 (-3.12%) vs prior week
+- [n2] (2023-04-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2023-04-28: 3.44: 10Y Treasury Yield last value of the week (2023-04-28): 3.44, -0.13 (-3.64%) vs prior week
+- [n3] (2023-04-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2023-04-28: 3.67: 30Y Treasury Yield last value of the week (2023-04-28): 3.67, -0.11 (-2.91%) vs prior week
+- [n4] (2023-04-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2023-04-28: -0.6: 10Y-2Y Yield Curve Spread last value of the week (2023-04-28): -0.6, +0 (+0.00%) vs prior week
+- [n5] (2023-04-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2023-04-28: 2.18: 10Y Breakeven Inflation last value of the week (2023-04-28): 2.18, -0.1 (-4.39%) vs prior week
+- [n6] (2023-04-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2023-04-28: 1.26: 10Y Real Yield (TIPS) last value of the week (2023-04-28): 1.26, -0.03 (-2.33%) vs prior week
+- [n7] (2023-04-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2023-04-28: 76.78: WTI Crude Oil Price last value of the week (2023-04-28): 76.78, -1.08 (-1.39%) vs prior week
+- [n8] (2023-04-29T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2023-04-28: 119.225: Broad US Dollar Index last value of the week (2023-04-28): 119.225, -0.0869 (-0.07%) vs prior week
+- [n9] (2023-04-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2023-04-28: 15.78: CBOE VIX last value of the week (2023-04-28): 15.78, -0.99 (-5.90%) vs prior week
+- [n10] (2023-04-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2023-04-28: 4169.48: S&P 500 Index last value of the week (2023-04-28): 4169.48, +35.96 (+0.87%) vs prior week
+- [n11] (2023-04-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 63.5: UMich Consumer Sentiment for 2023-04-01: 63.5 (prior 62, change +1.5)
+- [n12] (2023-04-27T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 20235.878: Real GDP for 2023-01-01: 20235.878 (prior 20198.1, change +37.79)
+- [n13] (2023-04-27T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 230000: Initial Jobless Claims for 2023-04-22: 230000 (prior 245000, change -1.5e+04)
+- [n14] (2023-04-27T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.43: 30Y Mortgage Rate for 2023-04-27: 6.43 (prior 6.39, change +0.04)
+- [n15] (2023-04-24T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2023-04-23: 27582.3: Bitcoin Price (Coinbase) last value of the week (2023-04-23): 27582.3, -2746 (-9.05%) vs prior week
+- [n16] (2023-04-24T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2023-04-23: 1862.07: Ethereum Price (Coinbase) last value of the week (2023-04-23): 1862.07, -258.1 (-12.18%) vs prior week
+- [n17] (2023-04-22T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2023-04-21: 1.29: 10Y Real Yield (TIPS) last value of the week (2023-04-21): 1.29, +0.07 (+5.74%) vs prior week
+- [n18] (2023-04-22T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2023-04-21: 4133.52: S&P 500 Index last value of the week (2023-04-21): 4133.52, -4.12 (-0.10%) vs prior week
+- [n19] (2023-04-22T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2023-04-21: 16.77: CBOE VIX last value of the week (2023-04-21): 16.77, -0.3 (-1.76%) vs prior week
+- [n20] (2023-04-22T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2023-04-21: 119.312: Broad US Dollar Index last value of the week (2023-04-21): 119.312, +0.455 (+0.38%) vs prior week
+- [n21] (2023-04-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2023-04-21: 77.86: WTI Crude Oil Price last value of the week (2023-04-21): 77.86, -4.72 (-5.72%) vs prior week
+- [n22] (2023-04-22T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2023-04-21: 4.17: 2Y Treasury Yield last value of the week (2023-04-21): 4.17, +0.09 (+2.21%) vs prior week
+- [n23] (2023-04-22T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2023-04-21: 2.28: 10Y Breakeven Inflation last value of the week (2023-04-21): 2.28, -0.02 (-0.87%) vs prior week
+- [n24] (2023-04-22T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2023-04-21: -0.6: 10Y-2Y Yield Curve Spread last value of the week (2023-04-21): -0.6, -0.04 (+7.14%) vs prior week
+- [n25] (2023-04-22T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2023-04-21: 3.78: 30Y Treasury Yield last value of the week (2023-04-21): 3.78, +0.04 (+1.07%) vs prior week
+- [n26] (2023-04-22T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2023-04-21: 3.57: 10Y Treasury Yield last value of the week (2023-04-21): 3.57, +0.05 (+1.42%) vs prior week
+- [n27] (2023-04-20T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 245000: Initial Jobless Claims for 2023-04-15: 245000 (prior 239000, change +6000)
+- [n28] (2023-04-20T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.39: 30Y Mortgage Rate for 2023-04-20: 6.39 (prior 6.27, change +0.12)
+- [n29] (2023-04-18T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1420.0: Housing Starts for 2023-03-01: 1420.0 (prior 1450, change -30)
+- [n30] (2023-04-18T19:30:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings from February 21 through March 22, 2023: Monetary Policy
+- [n31] (2023-04-17T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2023-04-16: 30328: Bitcoin Price (Coinbase) last value of the week (2023-04-16): 30328, +1991 (+7.03%) vs prior week
+- [n32] (2023-04-17T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2023-04-16: 2120.21: Ethereum Price (Coinbase) last value of the week (2023-04-16): 2120.21, +262 (+14.10%) vs prior week
+</news>

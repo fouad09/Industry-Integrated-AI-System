@@ -1,0 +1,39 @@
+Cutoff (UTC): 2024-03-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once): SPY, IWM, EFA, EEM, AGG, TLT, SHY, TIP, LQD, HYG, GLD, DBC, VNQ, XLK, XLF, XLV, XLE, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, IWF, IWD, MTUM, QUAL, USMV, SCHD, IBIT, ETHA, BSOL, GDLC, BLOK
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2024-03-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2024-03-29: 121.019: Broad US Dollar Index last value of the week (2024-03-29): 121.019, -0.1651 (-0.14%) vs prior week
+- [n2] (2024-03-29T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2024-03-28: 4.2: 10Y Treasury Yield last value of the week (2024-03-28): 4.2, -0.02 (-0.47%) vs prior week
+- [n3] (2024-03-29T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2024-03-28: 4.34: 30Y Treasury Yield last value of the week (2024-03-28): 4.34, -0.05 (-1.14%) vs prior week
+- [n4] (2024-03-29T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2024-03-28: -0.39: 10Y-2Y Yield Curve Spread last value of the week (2024-03-28): -0.39, -0.02 (+5.41%) vs prior week
+- [n5] (2024-03-29T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2024-03-28: 2.32: 10Y Breakeven Inflation last value of the week (2024-03-28): 2.32, -0.03 (-1.28%) vs prior week
+- [n6] (2024-03-29T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2024-03-28: 1.88: 10Y Real Yield (TIPS) last value of the week (2024-03-28): 1.88, +0.01 (+0.53%) vs prior week
+- [n7] (2024-03-29T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2024-03-28: 83.96: WTI Crude Oil Price last value of the week (2024-03-28): 83.96, +2.86 (+3.53%) vs prior week
+- [n8] (2024-03-29T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2024-03-28: 13.01: CBOE VIX last value of the week (2024-03-28): 13.01, -0.05 (-0.38%) vs prior week
+- [n9] (2024-03-29T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2024-03-28: 5254.35: S&P 500 Index last value of the week (2024-03-28): 5254.35, +20.17 (+0.39%) vs prior week
+- [n10] (2024-03-29T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2024-03-28: 4.59: 2Y Treasury Yield last value of the week (2024-03-28): 4.59, +0 (+0.00%) vs prior week
+- [n11] (2024-03-28T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 79.4: UMich Consumer Sentiment for 2024-03-01: 79.4 (prior 76.9, change +2.5)
+- [n12] (2024-03-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 210000: Initial Jobless Claims for 2024-03-23: 210000 (prior 210000, change +0)
+- [n13] (2024-03-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.79: 30Y Mortgage Rate for 2024-03-28: 6.79 (prior 6.87, change -0.08)
+- [n14] (2024-03-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2024-03-24: 67297.6: Bitcoin Price (Coinbase) last value of the week (2024-03-24): 67297.6, -1063 (-1.55%) vs prior week
+- [n15] (2024-03-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2024-03-24: 3459.2: Ethereum Price (Coinbase) last value of the week (2024-03-24): 3459.2, -178.3 (-4.90%) vs prior week
+- [n16] (2024-03-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2024-03-22: 5234.18: S&P 500 Index last value of the week (2024-03-22): 5234.18, +117.1 (+2.29%) vs prior week
+- [n17] (2024-03-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2024-03-22: 13.06: CBOE VIX last value of the week (2024-03-22): 13.06, -1.35 (-9.37%) vs prior week
+- [n18] (2024-03-23T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2024-03-22: 0.92: US IG Credit Spread (OAS) last value of the week (2024-03-22): 0.92, -0.01 (-1.08%) vs prior week
+- [n19] (2024-03-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2024-03-22: 121.184: Broad US Dollar Index last value of the week (2024-03-22): 121.184, +0.7839 (+0.65%) vs prior week
+- [n20] (2024-03-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2024-03-22: 81.1: WTI Crude Oil Price last value of the week (2024-03-22): 81.1, -0.84 (-1.03%) vs prior week
+- [n21] (2024-03-23T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2024-03-22: 3.08: US High Yield Credit Spread (OAS) last value of the week (2024-03-22): 3.08, -0.08 (-2.53%) vs prior week
+- [n22] (2024-03-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2024-03-22: 4.39: 30Y Treasury Yield last value of the week (2024-03-22): 4.39, -0.04 (-0.90%) vs prior week
+- [n23] (2024-03-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2024-03-22: 1.87: 10Y Real Yield (TIPS) last value of the week (2024-03-22): 1.87, -0.12 (-6.03%) vs prior week
+- [n24] (2024-03-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2024-03-22: 2.35: 10Y Breakeven Inflation last value of the week (2024-03-22): 2.35, +0.03 (+1.29%) vs prior week
+- [n25] (2024-03-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2024-03-22: -0.37: 10Y-2Y Yield Curve Spread last value of the week (2024-03-22): -0.37, +0.04 (-9.76%) vs prior week
+- [n26] (2024-03-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2024-03-22: 4.22: 10Y Treasury Yield last value of the week (2024-03-22): 4.22, -0.09 (-2.09%) vs prior week
+- [n27] (2024-03-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2024-03-22: 4.59: 2Y Treasury Yield last value of the week (2024-03-22): 4.59, -0.13 (-2.75%) vs prior week
+- [n28] (2024-03-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 210000: Initial Jobless Claims for 2024-03-16: 210000 (prior 209000, change +1000)
+- [n29] (2024-03-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.87: 30Y Mortgage Rate for 2024-03-21: 6.87 (prior 6.74, change +0.13)
+- [n30] (2024-03-20T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve Board and Federal Open Market Committee release economic projections from the March 19-20 FOMC meeting: Monetary Policy
+- [n31] (2024-03-20T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n32] (2024-03-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1521.0: Housing Starts for 2024-02-01: 1521.0 (prior 1331, change +190)
+- [n33] (2024-03-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2024-03-17: 68360.1: Bitcoin Price (Coinbase) last value of the week (2024-03-17): 68360.1, -637.8 (-0.92%) vs prior week
+- [n34] (2024-03-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2024-03-17: 3637.54: Ethereum Price (Coinbase) last value of the week (2024-03-17): 3637.54, -245.1 (-6.31%) vs prior week
+</news>
