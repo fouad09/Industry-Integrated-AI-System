@@ -1,0 +1,7 @@
+- **Full sample (125 months):** `macro_conviction` has the best information ratio (0.54); its top-4 portfolio returns 15.8% a year against 10.6% for the equal-weight universe, after 10 bps costs.
+- **Out of sample (2024+, 34 months):** best information ratio is `combined_conviction` (0.67); 27.3% a year against 12.8% for the universe.
+- **Rank IC, full sample:** `momentum_12m` 0.046 (t = 1.4), `macro_signal` 0.064 (t = 2.4), `combined` 0.072 (t = 2.4), `macro_conviction` 0.065 (t = 2.4), `combined_conviction` 0.073 (t = 2.4). A |t| above 2 is the usual bar for significance.
+- **Does confidence help?** `macro_conviction` has rank IC 0.065 (t = 2.4) and information ratio 0.54, against 0.064 (t = 2.4) and 0.51 for the plain `macro_signal`. With momentum added, `combined_conviction` has information ratio 0.51 against 0.38 for `combined`. Keep confidence only if it clearly beats the plain score.
+- **Best signal per regime by excess return (regimes with 12+ months):** growth_disinflation: `momentum_12m`, neutral_mixed: `momentum_12m`, rate_cut_easing: `macro_signal`, rate_hike_pressure: `combined_conviction`.
+- **Long-short, full sample (Sharpe):** `momentum_12m` 0.49, `macro_signal` 0.41, `combined` 0.38, `macro_conviction` 0.61, `combined_conviction` 0.46.
+- **Agent cost:** $2.65 for 126 monthly runs ($0.021 per run).

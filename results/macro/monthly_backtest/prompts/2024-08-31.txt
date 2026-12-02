@@ -1,0 +1,75 @@
+Cutoff (UTC): 2024-08-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2024-08-30T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 67.9: UMich Consumer Sentiment for 2024-08-01: 67.9 (prior 66.4, change +1.5)
+- [n2] (2024-08-29T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.35: 30Y Mortgage Rate for 2024-08-29: 6.35 (prior 6.46, change -0.11)
+- [n3] (2024-08-29T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 231000: Initial Jobless Claims for 2024-08-24: 231000 (prior 232000, change -1000)
+- [n4] (2024-08-27T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings on July 22 and July 31, 2024: Monetary Policy
+- [n5] (2024-08-26T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2024-08-25: 64286.9: Bitcoin Price (Coinbase) last value of the week (2024-08-25): 64286.9, +5839 (+9.99%) vs prior week
+- [n6] (2024-08-26T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2024-08-25: 2748.55: Ethereum Price (Coinbase) last value of the week (2024-08-25): 2748.55, +136.5 (+5.23%) vs prior week
+- [n7] (2024-08-24T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2024-08-23: 0.96: US IG Credit Spread (OAS) last value of the week (2024-08-23): 0.96, -0.02 (-2.04%) vs prior week
+- [n8] (2024-08-24T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2024-08-23: 15.86: CBOE VIX last value of the week (2024-08-23): 15.86, +1.06 (+7.16%) vs prior week
+- [n9] (2024-08-24T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2024-08-23: 121.46: Broad US Dollar Index last value of the week (2024-08-23): 121.46, -0.9375 (-0.77%) vs prior week
+- [n10] (2024-08-24T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2024-08-23: 75.82: WTI Crude Oil Price last value of the week (2024-08-23): 75.82, -2.23 (-2.86%) vs prior week
+- [n11] (2024-08-24T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2024-08-23: 3.19: US High Yield Credit Spread (OAS) last value of the week (2024-08-23): 3.19, -0.1 (-3.04%) vs prior week
+- [n12] (2024-08-24T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2024-08-23: 5634.61: S&P 500 Index last value of the week (2024-08-23): 5634.61, +80.36 (+1.45%) vs prior week
+- [n13] (2024-08-24T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2024-08-23: 1.68: 10Y Real Yield (TIPS) last value of the week (2024-08-23): 1.68, -0.13 (-7.18%) vs prior week
+- [n14] (2024-08-24T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2024-08-23: -0.09: 10Y-2Y Yield Curve Spread last value of the week (2024-08-23): -0.09, +0.08 (-47.06%) vs prior week
+- [n15] (2024-08-24T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2024-08-23: 4.1: 30Y Treasury Yield last value of the week (2024-08-23): 4.1, -0.05 (-1.20%) vs prior week
+- [n16] (2024-08-24T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2024-08-23: 3.81: 10Y Treasury Yield last value of the week (2024-08-23): 3.81, -0.08 (-2.06%) vs prior week
+- [n17] (2024-08-24T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2024-08-23: 3.9: 2Y Treasury Yield last value of the week (2024-08-23): 3.9, -0.16 (-3.94%) vs prior week
+- [n18] (2024-08-24T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2024-08-23: 2.13: 10Y Breakeven Inflation last value of the week (2024-08-23): 2.13, +0.05 (+2.40%) vs prior week
+- [n19] (2024-08-22T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 232000: Initial Jobless Claims for 2024-08-17: 232000 (prior 227000, change +5000)
+- [n20] (2024-08-22T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.46: 30Y Mortgage Rate for 2024-08-22: 6.46 (prior 6.49, change -0.03)
+- [n21] (2024-08-21T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, July 30–31, 2024: Monetary Policy
+- [n22] (2024-08-19T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2024-08-18: 58448.1: Bitcoin Price (Coinbase) last value of the week (2024-08-18): 58448.1, -284.9 (-0.49%) vs prior week
+- [n23] (2024-08-19T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2024-08-18: 2612.01: Ethereum Price (Coinbase) last value of the week (2024-08-18): 2612.01, +55.07 (+2.15%) vs prior week
+- [n24] (2024-08-17T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2024-08-16: 0.98: US IG Credit Spread (OAS) last value of the week (2024-08-16): 0.98, -0.07 (-6.67%) vs prior week
+- [n25] (2024-08-17T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2024-08-16: 14.8: CBOE VIX last value of the week (2024-08-16): 14.8, -5.57 (-27.34%) vs prior week
+- [n26] (2024-08-17T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2024-08-16: 122.397: Broad US Dollar Index last value of the week (2024-08-16): 122.397, -0.5304 (-0.43%) vs prior week
+- [n27] (2024-08-17T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2024-08-16: 78.05: WTI Crude Oil Price last value of the week (2024-08-16): 78.05, -0.23 (-0.29%) vs prior week
+- [n28] (2024-08-17T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2024-08-16: 3.29: US High Yield Credit Spread (OAS) last value of the week (2024-08-16): 3.29, -0.2 (-5.73%) vs prior week
+- [n29] (2024-08-17T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2024-08-16: 4.06: 2Y Treasury Yield last value of the week (2024-08-16): 4.06, +0.01 (+0.25%) vs prior week
+- [n30] (2024-08-17T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2024-08-16: 1.81: 10Y Real Yield (TIPS) last value of the week (2024-08-16): 1.81, -0.03 (-1.63%) vs prior week
+- [n31] (2024-08-17T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2024-08-16: 2.08: 10Y Breakeven Inflation last value of the week (2024-08-16): 2.08, -0.02 (-0.95%) vs prior week
+- [n32] (2024-08-17T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2024-08-16: -0.17: 10Y-2Y Yield Curve Spread last value of the week (2024-08-16): -0.17, -0.06 (+54.55%) vs prior week
+- [n33] (2024-08-17T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2024-08-16: 4.15: 30Y Treasury Yield last value of the week (2024-08-16): 4.15, -0.08 (-1.89%) vs prior week
+- [n34] (2024-08-17T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2024-08-16: 3.89: 10Y Treasury Yield last value of the week (2024-08-16): 3.89, -0.05 (-1.27%) vs prior week
+- [n35] (2024-08-17T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2024-08-16: 5554.25: S&P 500 Index last value of the week (2024-08-16): 5554.25, +210.1 (+3.93%) vs prior week
+</news>

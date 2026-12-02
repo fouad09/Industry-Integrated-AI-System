@@ -1,0 +1,71 @@
+Cutoff (UTC): 2020-09-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2020-09-28T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-09-27: 10792.2: Bitcoin Price (Coinbase) last value of the week (2020-09-27): 10792.2, -119.4 (-1.09%) vs prior week
+- [n2] (2020-09-28T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-09-27: 358.1: Ethereum Price (Coinbase) last value of the week (2020-09-27): 358.1, -12.27 (-3.31%) vs prior week
+- [n3] (2020-09-26T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-09-25: 0.12: 2Y Treasury Yield last value of the week (2020-09-25): 0.12, -0.02 (-14.29%) vs prior week
+- [n4] (2020-09-26T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-09-25: 0.66: 10Y Treasury Yield last value of the week (2020-09-25): 0.66, -0.04 (-5.71%) vs prior week
+- [n5] (2020-09-26T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-09-25: 1.4: 30Y Treasury Yield last value of the week (2020-09-25): 1.4, -0.05 (-3.45%) vs prior week
+- [n6] (2020-09-26T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-09-25: 0.54: 10Y-2Y Yield Curve Spread last value of the week (2020-09-25): 0.54, -0.02 (-3.57%) vs prior week
+- [n7] (2020-09-26T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-09-25: 1.58: 10Y Breakeven Inflation last value of the week (2020-09-25): 1.58, -0.09 (-5.39%) vs prior week
+- [n8] (2020-09-26T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-09-25: -0.92: 10Y Real Yield (TIPS) last value of the week (2020-09-25): -0.92, +0.05 (-5.15%) vs prior week
+- [n9] (2020-09-26T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-09-25: 40.06: WTI Crude Oil Price last value of the week (2020-09-25): 40.06, -1.03 (-2.51%) vs prior week
+- [n10] (2020-09-26T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-09-25: 117.868: Broad US Dollar Index last value of the week (2020-09-25): 117.868, +2.628 (+2.28%) vs prior week
+- [n11] (2020-09-26T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-09-25: 26.38: CBOE VIX last value of the week (2020-09-25): 26.38, +0.55 (+2.13%) vs prior week
+- [n12] (2020-09-26T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-09-25: 3298.46: S&P 500 Index last value of the week (2020-09-25): 3298.46, -21.01 (-0.63%) vs prior week
+- [n13] (2020-09-24T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 870000: Initial Jobless Claims for 2020-09-19: 870000 (prior 860000, change +1e+04)
+- [n14] (2020-09-24T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 2.9: 30Y Mortgage Rate for 2020-09-24: 2.9 (prior 2.87, change +0.03)
+- [n15] (2020-09-21T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2020-09-20: 370.37: Ethereum Price (Coinbase) last value of the week (2020-09-20): 370.37, +4.22 (+1.15%) vs prior week
+- [n16] (2020-09-21T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2020-09-20: 10911.6: Bitcoin Price (Coinbase) last value of the week (2020-09-20): 10911.6, +575.3 (+5.57%) vs prior week
+- [n17] (2020-09-19T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2020-09-18: 0.14: 2Y Treasury Yield last value of the week (2020-09-18): 0.14, +0.01 (+7.69%) vs prior week
+- [n18] (2020-09-19T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2020-09-18: 0.7: 10Y Treasury Yield last value of the week (2020-09-18): 0.7, +0.03 (+4.48%) vs prior week
+- [n19] (2020-09-19T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2020-09-18: 1.45: 30Y Treasury Yield last value of the week (2020-09-18): 1.45, +0.03 (+2.11%) vs prior week
+- [n20] (2020-09-19T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2020-09-18: 0.56: 10Y-2Y Yield Curve Spread last value of the week (2020-09-18): 0.56, +0.02 (+3.70%) vs prior week
+- [n21] (2020-09-19T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2020-09-18: 1.67: 10Y Breakeven Inflation last value of the week (2020-09-18): 1.67, +0.02 (+1.21%) vs prior week
+- [n22] (2020-09-19T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2020-09-18: -0.97: 10Y Real Yield (TIPS) last value of the week (2020-09-18): -0.97, +0.01 (-1.02%) vs prior week
+- [n23] (2020-09-19T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2020-09-18: 41.09: WTI Crude Oil Price last value of the week (2020-09-18): 41.09, +3.76 (+10.07%) vs prior week
+- [n24] (2020-09-19T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2020-09-18: 115.24: Broad US Dollar Index last value of the week (2020-09-18): 115.24, -0.8471 (-0.73%) vs prior week
+- [n25] (2020-09-19T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2020-09-18: 25.83: CBOE VIX last value of the week (2020-09-18): 25.83, -1.04 (-3.87%) vs prior week
+- [n26] (2020-09-19T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2020-09-18: 3319.47: S&P 500 Index last value of the week (2020-09-18): 3319.47, -21.5 (-0.64%) vs prior week
+- [n27] (2020-09-18T17:00:00+00:00 | Fed_Monetary | tags=TLT,XLK) Federal Reserve Board updates frequently asked questions to clarify the Board and Department of Treasury’s expectations regarding lender underwriting for the Main Street Lending Program: Monetary Policy
+- [n28] (2020-09-17T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 860000: Initial Jobless Claims for 2020-09-12: 860000 (prior 884000, change -2.4e+04)
+- [n29] (2020-09-17T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 2.87: 30Y Mortgage Rate for 2020-09-17: 2.87 (prior 2.86, change +0.01)
+- [n30] (2020-09-17T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1416.0: Housing Starts for 2020-08-01: 1416.0 (prior 1496, change -80)
+- [n31] (2020-09-16T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 482882: Retail Sales ex Food Services for 2020-08-01: 482882 (prior 483517, change -635)
+</news>

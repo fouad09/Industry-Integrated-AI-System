@@ -1,0 +1,75 @@
+Cutoff (UTC): 2025-08-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2025-08-30T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-08-29: 3.59: 2Y Treasury Yield last value of the week (2025-08-29): 3.59, -0.09 (-2.45%) vs prior week
+- [n2] (2025-08-30T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-08-29: 4.92: 30Y Treasury Yield last value of the week (2025-08-29): 4.92, +0.04 (+0.82%) vs prior week
+- [n3] (2025-08-30T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-08-29: 0.64: 10Y-2Y Yield Curve Spread last value of the week (2025-08-29): 0.64, +0.06 (+10.34%) vs prior week
+- [n4] (2025-08-30T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-08-29: 2.41: 10Y Breakeven Inflation last value of the week (2025-08-29): 2.41, +0 (+0.00%) vs prior week
+- [n5] (2025-08-30T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-08-29: 1.82: 10Y Real Yield (TIPS) last value of the week (2025-08-29): 1.82, -0.03 (-1.62%) vs prior week
+- [n6] (2025-08-30T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-08-29: 64.36: WTI Crude Oil Price last value of the week (2025-08-29): 64.36, +0.28 (+0.44%) vs prior week
+- [n7] (2025-08-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-08-29: 120.208: Broad US Dollar Index last value of the week (2025-08-29): 120.208, -0.0692 (-0.06%) vs prior week
+- [n8] (2025-08-30T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-08-29: 15.36: CBOE VIX last value of the week (2025-08-29): 15.36, +1.14 (+8.02%) vs prior week
+- [n9] (2025-08-30T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-08-29: 6460.26: S&P 500 Index last value of the week (2025-08-29): 6460.26, -6.65 (-0.10%) vs prior week
+- [n10] (2025-08-30T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-08-29: 4.23: 10Y Treasury Yield last value of the week (2025-08-29): 4.23, -0.03 (-0.70%) vs prior week
+- [n11] (2025-08-29T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 58.2: UMich Consumer Sentiment for 2025-08-01: 58.2 (prior 61.7, change -3.5)
+- [n12] (2025-08-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.56: 30Y Mortgage Rate for 2025-08-28: 6.56 (prior 6.58, change -0.02)
+- [n13] (2025-08-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 229000: Initial Jobless Claims for 2025-08-23: 229000 (prior 235000, change -6000)
+- [n14] (2025-08-26T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings on July 21 and July 30, 2025: Monetary Policy
+- [n15] (2025-08-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-08-24: 110128: Bitcoin Price (Coinbase) last value of the week (2025-08-24): 110128, -6159 (-5.30%) vs prior week
+- [n16] (2025-08-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-08-24: 4377.02: Ethereum Price (Coinbase) last value of the week (2025-08-24): 4377.02, +61.65 (+1.43%) vs prior week
+- [n17] (2025-08-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-08-22: 6466.91: S&P 500 Index last value of the week (2025-08-22): 6466.91, +17.11 (+0.27%) vs prior week
+- [n18] (2025-08-23T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-08-22: 0.77: US IG Credit Spread (OAS) last value of the week (2025-08-22): 0.77, +0.02 (+2.67%) vs prior week
+- [n19] (2025-08-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-08-22: 14.22: CBOE VIX last value of the week (2025-08-22): 14.22, -0.87 (-5.77%) vs prior week
+- [n20] (2025-08-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-08-22: 120.277: Broad US Dollar Index last value of the week (2025-08-22): 120.277, -0.0603 (-0.05%) vs prior week
+- [n21] (2025-08-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-08-22: 64.08: WTI Crude Oil Price last value of the week (2025-08-22): 64.08, +0.3 (+0.47%) vs prior week
+- [n22] (2025-08-23T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-08-22: 2.88: US High Yield Credit Spread (OAS) last value of the week (2025-08-22): 2.88, +0 (+0.00%) vs prior week
+- [n23] (2025-08-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-08-22: 4.26: 10Y Treasury Yield last value of the week (2025-08-22): 4.26, -0.07 (-1.62%) vs prior week
+- [n24] (2025-08-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-08-22: 1.85: 10Y Real Yield (TIPS) last value of the week (2025-08-22): 1.85, -0.1 (-5.13%) vs prior week
+- [n25] (2025-08-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-08-22: 2.41: 10Y Breakeven Inflation last value of the week (2025-08-22): 2.41, +0.03 (+1.26%) vs prior week
+- [n26] (2025-08-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-08-22: 0.58: 10Y-2Y Yield Curve Spread last value of the week (2025-08-22): 0.58, +0 (+0.00%) vs prior week
+- [n27] (2025-08-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-08-22: 4.88: 30Y Treasury Yield last value of the week (2025-08-22): 4.88, -0.04 (-0.81%) vs prior week
+- [n28] (2025-08-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-08-22: 3.68: 2Y Treasury Yield last value of the week (2025-08-22): 3.68, -0.07 (-1.87%) vs prior week
+- [n29] (2025-08-22T14:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Open Market Committee announces approval of updates to its Statement on Longer-Run Goals and Monetary Policy Strategy: Monetary Policy
+- [n30] (2025-08-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 235000: Initial Jobless Claims for 2025-08-16: 235000 (prior 224000, change +1.1e+04)
+- [n31] (2025-08-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.58: 30Y Mortgage Rate for 2025-08-21: 6.58 (prior 6.58, change +0)
+- [n32] (2025-08-20T18:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, July 29–30, 2025: Monetary Policy
+- [n33] (2025-08-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1428.0: Housing Starts for 2025-07-01: 1428.0 (prior 1321, change +107)
+- [n34] (2025-08-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-08-17: 116287: Bitcoin Price (Coinbase) last value of the week (2025-08-17): 116287, -2415 (-2.03%) vs prior week
+- [n35] (2025-08-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-08-17: 4315.37: Ethereum Price (Coinbase) last value of the week (2025-08-17): 4315.37, +90.89 (+2.15%) vs prior week
+</news>

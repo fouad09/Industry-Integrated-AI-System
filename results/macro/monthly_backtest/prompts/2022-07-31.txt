@@ -1,0 +1,74 @@
+Cutoff (UTC): 2022-07-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2022-07-30T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-07-29: 2.89: 2Y Treasury Yield last value of the week (2022-07-29): 2.89, -0.09 (-3.02%) vs prior week
+- [n2] (2022-07-30T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-07-29: 0.14: 10Y Real Yield (TIPS) last value of the week (2022-07-29): 0.14, -0.29 (-67.44%) vs prior week
+- [n3] (2022-07-30T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-07-29: 21.33: CBOE VIX last value of the week (2022-07-29): 21.33, -1.7 (-7.38%) vs prior week
+- [n4] (2022-07-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-07-29: 121.768: Broad US Dollar Index last value of the week (2022-07-29): 121.768, -0.6832 (-0.56%) vs prior week
+- [n5] (2022-07-30T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-07-29: 101.31: WTI Crude Oil Price last value of the week (2022-07-29): 101.31, +3.6 (+3.68%) vs prior week
+- [n6] (2022-07-30T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-07-29: 4130.29: S&P 500 Index last value of the week (2022-07-29): 4130.29, +168.7 (+4.26%) vs prior week
+- [n7] (2022-07-30T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-07-29: 2.53: 10Y Breakeven Inflation last value of the week (2022-07-29): 2.53, +0.19 (+8.12%) vs prior week
+- [n8] (2022-07-30T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-07-29: -0.22: 10Y-2Y Yield Curve Spread last value of the week (2022-07-29): -0.22, -0.01 (+4.76%) vs prior week
+- [n9] (2022-07-30T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-07-29: 3: 30Y Treasury Yield last value of the week (2022-07-29): 3, +0 (+0.00%) vs prior week
+- [n10] (2022-07-30T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-07-29: 2.67: 10Y Treasury Yield last value of the week (2022-07-29): 2.67, -0.1 (-3.61%) vs prior week
+- [n11] (2022-07-29T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 51.5: UMich Consumer Sentiment for 2022-07-01: 51.5 (prior 50, change +1.5)
+- [n12] (2022-07-28T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 19681.682: Real GDP for 2022-04-01: 19681.682 (prior 19735.9, change -54.21)
+- [n13] (2022-07-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 256000: Initial Jobless Claims for 2022-07-23: 256000 (prior 251000, change +5000)
+- [n14] (2022-07-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 5.3: 30Y Mortgage Rate for 2022-07-28: 5.3 (prior 5.54, change -0.24)
+- [n15] (2022-07-28T19:30:00+00:00 | Fed_Monetary | tags=TLT,XLF) Federal Reserve Board approves discount rate action by the Boards of Directors of the Federal Reserve Banks of St. Louis and Minneapolis: Monetary Policy
+- [n16] (2022-07-27T21:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve Board approves discount rate action by the Board of Directors of the Federal Reserve Bank of Kansas City: Monetary Policy
+- [n17] (2022-07-27T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n18] (2022-07-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-07-24: 1599.96: Ethereum Price (Coinbase) last value of the week (2022-07-24): 1599.96, +263.3 (+19.69%) vs prior week
+- [n19] (2022-07-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-07-24: 22592.4: Bitcoin Price (Coinbase) last value of the week (2022-07-24): 22592.4, +1830 (+8.82%) vs prior week
+- [n20] (2022-07-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2022-07-22: 2.98: 2Y Treasury Yield last value of the week (2022-07-22): 2.98, -0.15 (-4.79%) vs prior week
+- [n21] (2022-07-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2022-07-22: 2.77: 10Y Treasury Yield last value of the week (2022-07-22): 2.77, -0.16 (-5.46%) vs prior week
+- [n22] (2022-07-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2022-07-22: 3: 30Y Treasury Yield last value of the week (2022-07-22): 3, -0.1 (-3.23%) vs prior week
+- [n23] (2022-07-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2022-07-22: -0.21: 10Y-2Y Yield Curve Spread last value of the week (2022-07-22): -0.21, -0.01 (+5.00%) vs prior week
+- [n24] (2022-07-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2022-07-22: 2.34: 10Y Breakeven Inflation last value of the week (2022-07-22): 2.34, -0.02 (-0.85%) vs prior week
+- [n25] (2022-07-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2022-07-22: 0.43: 10Y Real Yield (TIPS) last value of the week (2022-07-22): 0.43, -0.14 (-24.56%) vs prior week
+- [n26] (2022-07-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2022-07-22: 97.71: WTI Crude Oil Price last value of the week (2022-07-22): 97.71, -1.88 (-1.89%) vs prior week
+- [n27] (2022-07-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2022-07-22: 122.451: Broad US Dollar Index last value of the week (2022-07-22): 122.451, -1.026 (-0.83%) vs prior week
+- [n28] (2022-07-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2022-07-22: 23.03: CBOE VIX last value of the week (2022-07-22): 23.03, -1.2 (-4.95%) vs prior week
+- [n29] (2022-07-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2022-07-22: 3961.63: S&P 500 Index last value of the week (2022-07-22): 3961.63, +98.47 (+2.55%) vs prior week
+- [n30] (2022-07-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 251000: Initial Jobless Claims for 2022-07-16: 251000 (prior 244000, change +7000)
+- [n31] (2022-07-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 5.54: 30Y Mortgage Rate for 2022-07-21: 5.54 (prior 5.51, change +0.03)
+- [n32] (2022-07-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1559.0: Housing Starts for 2022-06-01: 1559.0 (prior 1549, change +10)
+- [n33] (2022-07-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2022-07-17: 20762.1: Bitcoin Price (Coinbase) last value of the week (2022-07-17): 20762.1, -44.83 (-0.22%) vs prior week
+- [n34] (2022-07-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2022-07-17: 1336.7: Ethereum Price (Coinbase) last value of the week (2022-07-17): 1336.7, +170.7 (+14.63%) vs prior week
+</news>

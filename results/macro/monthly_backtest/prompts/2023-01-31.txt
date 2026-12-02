@@ -1,0 +1,74 @@
+Cutoff (UTC): 2023-01-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2023-01-30T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2023-01-29: 23736.5: Bitcoin Price (Coinbase) last value of the week (2023-01-29): 23736.5, +1030 (+4.54%) vs prior week
+- [n2] (2023-01-30T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2023-01-29: 1644.2: Ethereum Price (Coinbase) last value of the week (2023-01-29): 1644.2, +16.41 (+1.01%) vs prior week
+- [n3] (2023-01-28T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2023-01-27: 4.19: 2Y Treasury Yield last value of the week (2023-01-27): 4.19, +0.05 (+1.21%) vs prior week
+- [n4] (2023-01-28T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2023-01-27: 3.52: 10Y Treasury Yield last value of the week (2023-01-27): 3.52, +0.04 (+1.15%) vs prior week
+- [n5] (2023-01-28T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2023-01-27: 3.64: 30Y Treasury Yield last value of the week (2023-01-27): 3.64, -0.02 (-0.55%) vs prior week
+- [n6] (2023-01-28T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2023-01-27: -0.67: 10Y-2Y Yield Curve Spread last value of the week (2023-01-27): -0.67, -0.01 (+1.52%) vs prior week
+- [n7] (2023-01-28T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2023-01-27: 2.33: 10Y Breakeven Inflation last value of the week (2023-01-27): 2.33, +0.1 (+4.48%) vs prior week
+- [n8] (2023-01-28T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2023-01-27: 1.19: 10Y Real Yield (TIPS) last value of the week (2023-01-27): 1.19, -0.06 (-4.80%) vs prior week
+- [n9] (2023-01-28T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2023-01-27: 79.73: WTI Crude Oil Price last value of the week (2023-01-27): 79.73, -1.54 (-1.89%) vs prior week
+- [n10] (2023-01-28T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2023-01-27: 118.922: Broad US Dollar Index last value of the week (2023-01-27): 118.922, -0.4263 (-0.36%) vs prior week
+- [n11] (2023-01-28T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2023-01-27: 18.51: CBOE VIX last value of the week (2023-01-27): 18.51, -1.34 (-6.75%) vs prior week
+- [n12] (2023-01-28T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2023-01-27: 4070.56: S&P 500 Index last value of the week (2023-01-27): 4070.56, +97.95 (+2.47%) vs prior week
+- [n13] (2023-01-27T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 64.9: UMich Consumer Sentiment for 2023-01-01: 64.9 (prior 59.7, change +5.2)
+- [n14] (2023-01-26T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 20198.091: Real GDP for 2022-10-01: 20198.091 (prior 20021.7, change +176.4)
+- [n15] (2023-01-26T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 186000: Initial Jobless Claims for 2023-01-21: 186000 (prior 190000, change -4000)
+- [n16] (2023-01-26T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.13: 30Y Mortgage Rate for 2023-01-26: 6.13 (prior 6.15, change -0.02)
+- [n17] (2023-01-23T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2023-01-22: 1627.79: Ethereum Price (Coinbase) last value of the week (2023-01-22): 1627.79, +75.01 (+4.83%) vs prior week
+- [n18] (2023-01-23T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2023-01-22: 22706.7: Bitcoin Price (Coinbase) last value of the week (2023-01-22): 22706.7, +1835 (+8.79%) vs prior week
+- [n19] (2023-01-21T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2023-01-20: 1.25: 10Y Real Yield (TIPS) last value of the week (2023-01-20): 1.25, -0.06 (-4.58%) vs prior week
+- [n20] (2023-01-21T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2023-01-20: 3972.61: S&P 500 Index last value of the week (2023-01-20): 3972.61, -26.48 (-0.66%) vs prior week
+- [n21] (2023-01-21T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2023-01-20: 19.85: CBOE VIX last value of the week (2023-01-20): 19.85, +1.5 (+8.17%) vs prior week
+- [n22] (2023-01-21T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2023-01-20: 4.14: 2Y Treasury Yield last value of the week (2023-01-20): 4.14, -0.08 (-1.90%) vs prior week
+- [n23] (2023-01-21T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2023-01-20: 81.27: WTI Crude Oil Price last value of the week (2023-01-20): 81.27, +1.37 (+1.71%) vs prior week
+- [n24] (2023-01-21T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2023-01-20: 119.349: Broad US Dollar Index last value of the week (2023-01-20): 119.349, +0.1813 (+0.15%) vs prior week
+- [n25] (2023-01-21T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2023-01-20: 2.23: 10Y Breakeven Inflation last value of the week (2023-01-20): 2.23, +0.05 (+2.29%) vs prior week
+- [n26] (2023-01-21T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2023-01-20: -0.66: 10Y-2Y Yield Curve Spread last value of the week (2023-01-20): -0.66, +0.07 (-9.59%) vs prior week
+- [n27] (2023-01-21T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2023-01-20: 3.66: 30Y Treasury Yield last value of the week (2023-01-20): 3.66, +0.05 (+1.39%) vs prior week
+- [n28] (2023-01-21T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2023-01-20: 3.48: 10Y Treasury Yield last value of the week (2023-01-20): 3.48, -0.01 (-0.29%) vs prior week
+- [n29] (2023-01-19T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 190000: Initial Jobless Claims for 2023-01-14: 190000 (prior 205000, change -1.5e+04)
+- [n30] (2023-01-19T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.15: 30Y Mortgage Rate for 2023-01-19: 6.15 (prior 6.33, change -0.18)
+- [n31] (2023-01-19T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1382.0: Housing Starts for 2022-12-01: 1382.0 (prior 1427, change -45)
+- [n32] (2023-01-18T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 588805: Retail Sales ex Food Services for 2022-12-01: 588805 (prior 599052, change -1.025e+04)
+- [n33] (2023-01-18T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 103.4332: Industrial Production for 2022-12-01: 103.4332 (prior 104.517, change -1.084)
+- [n34] (2023-01-18T23:59:59+00:00 | FRED:PPIACO | tags=XLB,DBC) FRED PPI All Commodities (PPIACO): 258.079: PPI All Commodities for 2022-12-01: 258.079 (prior 263.235, change -5.156)
+</news>

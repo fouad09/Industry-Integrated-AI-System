@@ -1,0 +1,8 @@
+,,next-month return (%/mo),next-month return (%/mo),next-month return (%/mo),next-month return (%/mo),next-month return (%/mo),next-month return (%/mo),excess vs universe (%/mo),excess vs universe (%/mo),excess vs universe (%/mo),excess vs universe (%/mo),excess vs universe (%/mo),rank IC,rank IC,rank IC,rank IC,rank IC
+signal,evaluated months,momentum_12m,macro_signal,combined,macro_conviction,combined_conviction,equal-weight universe,momentum_12m,macro_signal,combined,macro_conviction,combined_conviction,momentum_12m,macro_signal,combined,macro_conviction,combined_conviction
+all,125,1.4909,1.2354,1.3961,1.317,1.5394,0.8848,0.6062,0.3506,0.5114,0.4323,0.6546,0.0458,0.064,0.0723,0.0653,0.0732
+growth_disinflation,25,0.8572,0.3503,0.3989,0.7846,0.3898,0.0242,0.833,0.326,0.3746,0.7603,0.3656,0.0833,0.1292,0.1269,0.139,0.1277
+stagflation_risk*,5,-0.5882,1.5646,0.3649,0.9091,0.1978,0.7018,-1.2899,0.8628,-0.3369,0.2074,-0.5039,0.0213,0.067,0.0042,0.0383,-0.0064
+rate_hike_pressure,61,1.7546,1.4949,1.858,1.6063,2.1033,1.0273,0.7274,0.4677,0.8307,0.5791,1.076,0.0453,0.0729,0.0654,0.0767,0.0666
+rate_cut_easing,14,1.2116,2.0631,1.433,1.933,1.43,2.0277,-0.8161,0.0354,-0.5947,-0.0948,-0.5977,-0.1089,0.0511,-0.0107,0.0376,-0.0114
+neutral_mixed,20,2.1941,0.8884,1.466,0.771,1.6684,0.7715,1.4227,0.1169,0.6945,-0.0005,0.8969,0.1149,-0.0414,0.1002,-0.0403,0.104

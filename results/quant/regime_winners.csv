@@ -1,6 +1,6 @@
 ,best signal by excess return,best excess (%/mo),best signal by rank IC,best IC,evaluated months
-growth_disinflation,combined,2.22,macro_signal,0.093,31
-stagflation_risk,combined,3.18,combined,0.034,5
-rate_hike_pressure,momentum_12m,1.1,momentum_12m,0.062,49
-rate_cut_easing,momentum_12m,0.14,combined,-0.052,17
-neutral_mixed,momentum_12m,1.4,momentum_12m,0.116,23
+growth_disinflation,momentum_12m,0.83,macro_conviction,0.139,25
+stagflation_risk,macro_signal,0.86,macro_signal,0.067,5
+rate_hike_pressure,combined_conviction,1.08,macro_conviction,0.077,61
+rate_cut_easing,macro_signal,0.04,macro_signal,0.051,14
+neutral_mixed,momentum_12m,1.42,momentum_12m,0.115,20

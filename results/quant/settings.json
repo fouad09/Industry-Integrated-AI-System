@@ -1,14 +1,17 @@
 {
   "oos_start": "2024-01-01",
-  "top_k": 3,
+  "top_k": 4,
   "cost_bps": 10,
   "n_buckets": 3,
   "signals": [
     "momentum_12m",
     "macro_signal",
-    "combined"
+    "combined",
+    "macro_conviction",
+    "combined_conviction"
   ],
   "combined": "mean of momentum_12m and macro_signal (both z-scored within each month)",
-  "scores_file": "results/monthly_backtest/ratings.csv",
+  "combined_conviction": "mean of momentum_12m and macro_conviction (both z-scored within each month)",
+  "scores_file": "results/macro/monthly_backtest/ratings.csv",
   "months": 126
 }

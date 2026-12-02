@@ -89,7 +89,7 @@ def topk_weights(signal: pd.Series, k: int) -> pd.Series:
     """Equal weights on the top-k by ``signal`` (index = ticker).
 
     ETFs tied at the cut-off share the remaining slots equally, so ties never fall back on row or
-    ticker order. A signal with few distinct values (such as the 1-5 macro score) often ties across
+    ticker order. A signal with few distinct values (such as the 1-3 macro score) often ties across
     the cut-off; without this the portfolio would pick arbitrary names among the tied ones.
     """
     s = signal.round(12).sort_values(ascending=False)
@@ -103,24 +103,49 @@ def topk_weights(signal: pd.Series, k: int) -> pd.Series:
 
 
 def topk_backtest(
-    df: pd.DataFrame, signal: str, target: str, k: int = 5, cost_bps: float = 10.0
+    df: pd.DataFrame,
+    signal: str,
+    target: str,
+    k: int = 5,
+    cost_bps: float = 10.0,
+    long_short: bool = False,
 ) -> pd.DataFrame:
     """Hold the top-k ETFs by ``signal`` each month (equal weight) vs the equal-weight universe.
 
     Ties at the cut-off share the remaining slots (see ``topk_weights``). ``cost_bps`` is charged
-    per unit of one-way turnover. Returns monthly rows with strategy / benchmark / excess returns
-    and turnover.
+    per unit of traded weight (buys and sells both count). Returns monthly rows with strategy /
+    benchmark / excess returns and turnover.
+
+    With ``long_short=True`` the portfolio is dollar-neutral: long the top-k at +1/k each and short
+    the bottom-k at -1/k each (gross exposure 2, net 0). The benchmark is then 0 (a market-neutral
+    book earns the spread, not the market), so ``excess`` equals ``strategy``. Short financing and
+    borrow fees are not modelled. ``turnover`` is traded weight divided by twice the gross
+    exposure, so it is a 0-1 fraction of the book in both modes.
     """
     d = df.dropna(subset=[signal, target])
+    gross_exposure = 2.0 if long_short else 1.0
     rows, prev = [], pd.Series(dtype=float)
     for date, g in d.groupby("date"):
         if len(g) < 2 * k:
             continue
-        w = topk_weights(g.set_index("ticker")[signal], k)
-        turnover = w.sub(prev, fill_value=0).abs().sum() / 2 if len(prev) else 1.0
-        gross = (g.set_index("ticker").loc[w.index, target] * w).sum()
-        cost = turnover * 2 * cost_bps / 1e4  # buy and sell sides of the traded fraction
-        rows.append({"date": date, "strategy": gross - cost, "benchmark": g[target].mean(), "turnover": turnover})
+        sig = g.set_index("ticker")[signal]
+        w = topk_weights(sig, k)
+        if long_short:
+            # a name tied across both cut-offs nets out; non-overlapping names keep their weight
+            w = w.sub(topk_weights(-sig, k), fill_value=0)
+            w = w[w != 0]
+        # the first month is charged as a full round trip, as in the original long-only version
+        traded = w.sub(prev, fill_value=0).abs().sum() if len(prev) else 2 * gross_exposure
+        ret = (g.set_index("ticker").loc[w.index, target] * w).sum()
+        cost = traded * cost_bps / 1e4
+        rows.append(
+            {
+                "date": date,
+                "strategy": ret - cost,
+                "benchmark": 0.0 if long_short else g[target].mean(),
+                "turnover": traded / (2 * gross_exposure),
+            }
+        )
         prev = w
     out = pd.DataFrame(rows).set_index("date")
     out["excess"] = out["strategy"] - out["benchmark"]

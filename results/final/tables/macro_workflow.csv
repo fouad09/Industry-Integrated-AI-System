@@ -1,0 +1,8 @@
+,value
+"LLM cost, full backtest (USD)",2.6512
+cost per run (USD),0.021
+input / output tokens,"574,729 / 121,439"
+runs with validation retries,1
+share of scores equal to 2 (hold),69%
+news items per prompt (average),33.8
+confidence: mean / distinct values used,56 / 11

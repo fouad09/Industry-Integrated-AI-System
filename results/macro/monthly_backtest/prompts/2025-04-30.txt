@@ -1,0 +1,76 @@
+Cutoff (UTC): 2025-04-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2025-04-28T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-04-27: 95042.6: Bitcoin Price (Coinbase) last value of the week (2025-04-27): 95042.6, +7520 (+8.59%) vs prior week
+- [n2] (2025-04-28T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-04-27: 1800.26: Ethereum Price (Coinbase) last value of the week (2025-04-27): 1800.26, +220.7 (+13.97%) vs prior week
+- [n3] (2025-04-26T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-04-25: 5525.21: S&P 500 Index last value of the week (2025-04-25): 5525.21, +242.5 (+4.59%) vs prior week
+- [n4] (2025-04-26T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-04-25: 24.84: CBOE VIX last value of the week (2025-04-25): 24.84, -4.81 (-16.22%) vs prior week
+- [n5] (2025-04-26T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-04-25: 122.886: Broad US Dollar Index last value of the week (2025-04-25): 122.886, -0.1007 (-0.08%) vs prior week
+- [n6] (2025-04-26T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-04-25: 63.85: WTI Crude Oil Price last value of the week (2025-04-25): 63.85, -1.22 (-1.87%) vs prior week
+- [n7] (2025-04-26T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-04-25: 3.67: US High Yield Credit Spread (OAS) last value of the week (2025-04-25): 3.67, -0.35 (-8.71%) vs prior week
+- [n8] (2025-04-26T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-04-25: 1.04: US IG Credit Spread (OAS) last value of the week (2025-04-25): 1.04, -0.07 (-6.31%) vs prior week
+- [n9] (2025-04-26T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-04-25: 2.02: 10Y Real Yield (TIPS) last value of the week (2025-04-25): 2.02, -0.09 (-4.27%) vs prior week
+- [n10] (2025-04-26T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-04-25: 2.27: 10Y Breakeven Inflation last value of the week (2025-04-25): 2.27, +0.04 (+1.79%) vs prior week
+- [n11] (2025-04-26T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-04-25: 0.55: 10Y-2Y Yield Curve Spread last value of the week (2025-04-25): 0.55, +0.02 (+3.77%) vs prior week
+- [n12] (2025-04-26T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-04-25: 4.74: 30Y Treasury Yield last value of the week (2025-04-25): 4.74, -0.06 (-1.25%) vs prior week
+- [n13] (2025-04-26T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-04-25: 4.29: 10Y Treasury Yield last value of the week (2025-04-25): 4.29, -0.05 (-1.15%) vs prior week
+- [n14] (2025-04-26T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-04-25: 3.74: 2Y Treasury Yield last value of the week (2025-04-25): 3.74, -0.07 (-1.84%) vs prior week
+- [n15] (2025-04-25T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 52.2: UMich Consumer Sentiment for 2025-04-01: 52.2 (prior 57, change -4.8)
+- [n16] (2025-04-24T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 222000: Initial Jobless Claims for 2025-04-19: 222000 (prior 215000, change +7000)
+- [n17] (2025-04-24T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.81: 30Y Mortgage Rate for 2025-04-24: 6.81 (prior 6.83, change -0.02)
+- [n18] (2025-04-21T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2025-04-20: 1579.55: Ethereum Price (Coinbase) last value of the week (2025-04-20): 1579.55, -44.48 (-2.74%) vs prior week
+- [n19] (2025-04-21T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2025-04-20: 87522.1: Bitcoin Price (Coinbase) last value of the week (2025-04-20): 87522.1, +2932 (+3.47%) vs prior week
+- [n20] (2025-04-19T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2025-04-18: 122.987: Broad US Dollar Index last value of the week (2025-04-18): 122.987, -1.03 (-0.83%) vs prior week
+- [n21] (2025-04-18T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2025-04-17: 2.11: 10Y Real Yield (TIPS) last value of the week (2025-04-17): 2.11, -0.17 (-7.46%) vs prior week
+- [n22] (2025-04-18T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2025-04-17: 5282.7: S&P 500 Index last value of the week (2025-04-17): 5282.7, -80.66 (-1.50%) vs prior week
+- [n23] (2025-04-18T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2025-04-17: 29.65: CBOE VIX last value of the week (2025-04-17): 29.65, -7.91 (-21.06%) vs prior week
+- [n24] (2025-04-18T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2025-04-17: 65.07: WTI Crude Oil Price last value of the week (2025-04-17): 65.07, +3.16 (+5.10%) vs prior week
+- [n25] (2025-04-18T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2025-04-17: 1.11: US IG Credit Spread (OAS) last value of the week (2025-04-17): 1.11, -0.07 (-5.93%) vs prior week
+- [n26] (2025-04-18T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2025-04-17: 4.02: US High Yield Credit Spread (OAS) last value of the week (2025-04-17): 4.02, -0.24 (-5.63%) vs prior week
+- [n27] (2025-04-18T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2025-04-17: 2.23: 10Y Breakeven Inflation last value of the week (2025-04-17): 2.23, +0.03 (+1.36%) vs prior week
+- [n28] (2025-04-18T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2025-04-17: 0.53: 10Y-2Y Yield Curve Spread last value of the week (2025-04-17): 0.53, +0.01 (+1.92%) vs prior week
+- [n29] (2025-04-18T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2025-04-17: 4.8: 30Y Treasury Yield last value of the week (2025-04-17): 4.8, -0.05 (-1.03%) vs prior week
+- [n30] (2025-04-18T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2025-04-17: 4.34: 10Y Treasury Yield last value of the week (2025-04-17): 4.34, -0.14 (-3.13%) vs prior week
+- [n31] (2025-04-18T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2025-04-17: 3.81: 2Y Treasury Yield last value of the week (2025-04-17): 3.81, -0.15 (-3.79%) vs prior week
+- [n32] (2025-04-17T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 215000: Initial Jobless Claims for 2025-04-12: 215000 (prior 223000, change -8000)
+- [n33] (2025-04-17T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 6.83: 30Y Mortgage Rate for 2025-04-17: 6.83 (prior 6.62, change +0.21)
+- [n34] (2025-04-17T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1324.0: Housing Starts for 2025-03-01: 1324.0 (prior 1501, change -177)
+- [n35] (2025-04-16T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 636522.0: Retail Sales ex Food Services for 2025-03-01: 636522.0 (prior 627217, change +9305)
+- [n36] (2025-04-16T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 103.8892: Industrial Production for 2025-03-01: 103.8892 (prior 104.206, change -0.317)
+</news>

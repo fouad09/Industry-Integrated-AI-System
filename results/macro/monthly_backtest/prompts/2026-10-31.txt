@@ -1,0 +1,76 @@
+Cutoff (UTC): 2026-10-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2026-10-29T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 24611.077: Real GDP for 2026-07-01: 24611.077 (prior 24270.6, change +340.5)
+- [n2] (2026-10-29T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 7.24: 30Y Mortgage Rate for 2026-10-29: 7.24 (prior 7.32, change -0.08)
+- [n3] (2026-10-29T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 194000: Initial Jobless Claims for 2026-10-24: 194000 (prior 194000, change +0)
+- [n4] (2026-10-28T18:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n5] (2026-10-26T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2026-10-25: 79914.4: Bitcoin Price (Coinbase) last value of the week (2026-10-25): 79914.4, -2063 (-2.52%) vs prior week
+- [n6] (2026-10-26T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2026-10-25: 2321.28: Ethereum Price (Coinbase) last value of the week (2026-10-25): 2321.28, -87.69 (-3.64%) vs prior week
+- [n7] (2026-10-24T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2026-10-23: 0.91: US IG Credit Spread (OAS) last value of the week (2026-10-23): 0.91, +0.06 (+7.06%) vs prior week
+- [n8] (2026-10-24T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2026-10-23: 19.45: CBOE VIX last value of the week (2026-10-23): 19.45, -0.54 (-2.70%) vs prior week
+- [n9] (2026-10-24T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2026-10-23: 121.32: Broad US Dollar Index last value of the week (2026-10-23): 121.32, -0.0846 (-0.07%) vs prior week
+- [n10] (2026-10-24T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2026-10-23: 109.72: WTI Crude Oil Price last value of the week (2026-10-23): 109.72, +1.51 (+1.40%) vs prior week
+- [n11] (2026-10-24T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2026-10-23: 3.38: US High Yield Credit Spread (OAS) last value of the week (2026-10-23): 3.38, +0.07 (+2.11%) vs prior week
+- [n12] (2026-10-24T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2026-10-23: 0.31: 10Y-2Y Yield Curve Spread last value of the week (2026-10-23): 0.31, -0.04 (-11.43%) vs prior week
+- [n13] (2026-10-24T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2026-10-23: 2.66: 10Y Real Yield (TIPS) last value of the week (2026-10-23): 2.66, -0.08 (-2.92%) vs prior week
+- [n14] (2026-10-24T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2026-10-23: 2.34: 10Y Breakeven Inflation last value of the week (2026-10-23): 2.34, -0.01 (-0.43%) vs prior week
+- [n15] (2026-10-24T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2026-10-23: 5.33: 30Y Treasury Yield last value of the week (2026-10-23): 5.33, -0.1 (-1.84%) vs prior week
+- [n16] (2026-10-24T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2026-10-23: 5: 10Y Treasury Yield last value of the week (2026-10-23): 5, -0.09 (-1.77%) vs prior week
+- [n17] (2026-10-24T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2026-10-23: 4.69: 2Y Treasury Yield last value of the week (2026-10-23): 4.69, -0.05 (-1.05%) vs prior week
+- [n18] (2026-10-24T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2026-10-23: 7623.68: S&P 500 Index last value of the week (2026-10-23): 7623.68, -35.76 (-0.47%) vs prior week
+- [n19] (2026-10-23T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 48: UMich Consumer Sentiment for 2026-10-01: 48 (prior 48.1, change -0.1)
+- [n20] (2026-10-22T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 194000: Initial Jobless Claims for 2026-10-17: 194000 (prior 199000, change -5000)
+- [n21] (2026-10-22T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 7.32: 30Y Mortgage Rate for 2026-10-22: 7.32 (prior 7.4, change -0.08)
+- [n22] (2026-10-20T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1221: Housing Starts for 2026-09-01: 1221 (prior 1275, change -54)
+- [n23] (2026-10-19T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2026-10-18: 81977.7: Bitcoin Price (Coinbase) last value of the week (2026-10-18): 81977.7, -1706 (-2.04%) vs prior week
+- [n24] (2026-10-19T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2026-10-18: 2408.97: Ethereum Price (Coinbase) last value of the week (2026-10-18): 2408.97, -126.1 (-4.97%) vs prior week
+- [n25] (2026-10-17T23:59:59+00:00 | FRED:BAMLC0A0CM | tags=LQD) FRED US IG Credit Spread (OAS) (BAMLC0A0CM) week ending 2026-10-16: 0.85: US IG Credit Spread (OAS) last value of the week (2026-10-16): 0.85, +0.02 (+2.41%) vs prior week
+- [n26] (2026-10-17T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2026-10-16: 19.99: CBOE VIX last value of the week (2026-10-16): 19.99, +5.15 (+34.70%) vs prior week
+- [n27] (2026-10-17T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2026-10-16: 121.405: Broad US Dollar Index last value of the week (2026-10-16): 121.405, -0.1975 (-0.16%) vs prior week
+- [n28] (2026-10-17T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2026-10-16: 108.21: WTI Crude Oil Price last value of the week (2026-10-16): 108.21, +9.48 (+9.60%) vs prior week
+- [n29] (2026-10-17T23:59:59+00:00 | FRED:BAMLH0A0HYM2 | tags=HYG) FRED US High Yield Credit Spread (OAS) (BAMLH0A0HYM2) week ending 2026-10-16: 3.31: US High Yield Credit Spread (OAS) last value of the week (2026-10-16): 3.31, +0.2 (+6.43%) vs prior week
+- [n30] (2026-10-17T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2026-10-16: 0.35: 10Y-2Y Yield Curve Spread last value of the week (2026-10-16): 0.35, -0.09 (-20.45%) vs prior week
+- [n31] (2026-10-17T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2026-10-16: 2.74: 10Y Real Yield (TIPS) last value of the week (2026-10-16): 2.74, -0.17 (-5.84%) vs prior week
+- [n32] (2026-10-17T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2026-10-16: 2.35: 10Y Breakeven Inflation last value of the week (2026-10-16): 2.35, +0.02 (+0.86%) vs prior week
+- [n33] (2026-10-17T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2026-10-16: 5.43: 30Y Treasury Yield last value of the week (2026-10-16): 5.43, -0.17 (-3.04%) vs prior week
+- [n34] (2026-10-17T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2026-10-16: 5.09: 10Y Treasury Yield last value of the week (2026-10-16): 5.09, -0.15 (-2.86%) vs prior week
+- [n35] (2026-10-17T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2026-10-16: 4.74: 2Y Treasury Yield last value of the week (2026-10-16): 4.74, -0.06 (-1.25%) vs prior week
+- [n36] (2026-10-17T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2026-10-16: 7659.44: S&P 500 Index last value of the week (2026-10-16): 7659.44, -152.1 (-1.95%) vs prior week
+</news>

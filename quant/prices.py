@@ -18,11 +18,11 @@ from pathlib import Path
 import pandas as pd
 import yfinance as yf
 
-from config.news_config import NEWS_CONFIG
+from macro.config import NEWS_CONFIG  # the ETF universe is defined once, in the macro config
+from paths import PRICES_PATH
 
 log = logging.getLogger(__name__)
 
-PRICES_PATH = Path("data/prices/monthly_prices.parquet")
 DEFAULT_START = "2015-01-01"  # leaves 12 months of history before the first 2016 feature date
 
 

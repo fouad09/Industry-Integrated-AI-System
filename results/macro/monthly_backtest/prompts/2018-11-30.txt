@@ -1,0 +1,72 @@
+Cutoff (UTC): 2018-11-30T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2018-11-29T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 234000: Initial Jobless Claims for 2018-11-24: 234000 (prior 224000, change +1e+04)
+- [n2] (2018-11-29T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.81: 30Y Mortgage Rate for 2018-11-29: 4.81 (prior 4.81, change +0)
+- [n3] (2018-11-29T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, November 7-8, 2018: Monetary Policy
+- [n4] (2018-11-26T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2018-11-25: 3936.69: Bitcoin Price (Coinbase) last value of the week (2018-11-25): 3936.69, -1623 (-29.20%) vs prior week
+- [n5] (2018-11-26T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2018-11-25: 114.3: Ethereum Price (Coinbase) last value of the week (2018-11-25): 114.3, -61.57 (-35.01%) vs prior week
+- [n6] (2018-11-24T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2018-11-23: 2.81: 2Y Treasury Yield last value of the week (2018-11-23): 2.81, +0 (+0.00%) vs prior week
+- [n7] (2018-11-24T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2018-11-23: 3.05: 10Y Treasury Yield last value of the week (2018-11-23): 3.05, -0.03 (-0.97%) vs prior week
+- [n8] (2018-11-24T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2018-11-23: 3.31: 30Y Treasury Yield last value of the week (2018-11-23): 3.31, -0.02 (-0.60%) vs prior week
+- [n9] (2018-11-24T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2018-11-23: 1.96: 10Y Breakeven Inflation last value of the week (2018-11-23): 1.96, -0.06 (-2.97%) vs prior week
+- [n10] (2018-11-24T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2018-11-23: 1.09: 10Y Real Yield (TIPS) last value of the week (2018-11-23): 1.09, +0.03 (+2.83%) vs prior week
+- [n11] (2018-11-24T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2018-11-23: 116.471: Broad US Dollar Index last value of the week (2018-11-23): 116.471, +0.5455 (+0.47%) vs prior week
+- [n12] (2018-11-24T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2018-11-23: 21.52: CBOE VIX last value of the week (2018-11-23): 21.52, +3.38 (+18.63%) vs prior week
+- [n13] (2018-11-24T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2018-11-23: 2632.56: S&P 500 Index last value of the week (2018-11-23): 2632.56, -103.7 (-3.79%) vs prior week
+- [n14] (2018-11-24T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2018-11-23: 0.24: 10Y-2Y Yield Curve Spread last value of the week (2018-11-23): 0.24, -0.03 (-11.11%) vs prior week
+- [n15] (2018-11-23T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.81: 30Y Mortgage Rate for 2018-11-21: 4.81 (prior 4.94, change -0.13)
+- [n16] (2018-11-22T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2018-11-21: 54.41: WTI Crude Oil Price last value of the week (2018-11-21): 54.41, -2.08 (-3.68%) vs prior week
+- [n17] (2018-11-21T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 97.5: UMich Consumer Sentiment for 2018-11-01: 97.5 (prior 98.6, change -1.1)
+- [n18] (2018-11-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 224000: Initial Jobless Claims for 2018-11-17: 224000 (prior 216000, change +8000)
+- [n19] (2018-11-20T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1228.0: Housing Starts for 2018-10-01: 1228.0 (prior 1201, change +27)
+- [n20] (2018-11-19T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2018-11-18: 5560: Bitcoin Price (Coinbase) last value of the week (2018-11-18): 5560, -797.6 (-12.55%) vs prior week
+- [n21] (2018-11-19T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2018-11-18: 175.87: Ethereum Price (Coinbase) last value of the week (2018-11-18): 175.87, -34.01 (-16.20%) vs prior week
+- [n22] (2018-11-17T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2018-11-16: 2.81: 2Y Treasury Yield last value of the week (2018-11-16): 2.81, -0.13 (-4.42%) vs prior week
+- [n23] (2018-11-17T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2018-11-16: 3.08: 10Y Treasury Yield last value of the week (2018-11-16): 3.08, -0.11 (-3.45%) vs prior week
+- [n24] (2018-11-17T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2018-11-16: 3.33: 30Y Treasury Yield last value of the week (2018-11-16): 3.33, -0.07 (-2.06%) vs prior week
+- [n25] (2018-11-17T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2018-11-16: 0.27: 10Y-2Y Yield Curve Spread last value of the week (2018-11-16): 0.27, +0.02 (+8.00%) vs prior week
+- [n26] (2018-11-17T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2018-11-16: 2.02: 10Y Breakeven Inflation last value of the week (2018-11-16): 2.02, -0.02 (-0.98%) vs prior week
+- [n27] (2018-11-17T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2018-11-16: 1.06: 10Y Real Yield (TIPS) last value of the week (2018-11-16): 1.06, -0.09 (-7.83%) vs prior week
+- [n28] (2018-11-17T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2018-11-16: 56.49: WTI Crude Oil Price last value of the week (2018-11-16): 56.49, -3.7 (-6.15%) vs prior week
+- [n29] (2018-11-17T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2018-11-16: 115.926: Broad US Dollar Index last value of the week (2018-11-16): 115.926, -0.552 (-0.47%) vs prior week
+- [n30] (2018-11-17T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2018-11-16: 18.14: CBOE VIX last value of the week (2018-11-16): 18.14, +0.78 (+4.49%) vs prior week
+- [n31] (2018-11-17T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2018-11-16: 2736.27: S&P 500 Index last value of the week (2018-11-16): 2736.27, -44.74 (-1.61%) vs prior week
+- [n32] (2018-11-16T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 109.0654: Industrial Production for 2018-10-01: 109.0654 (prior 108.482, change +0.5832)
+</news>

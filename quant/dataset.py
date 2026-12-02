@@ -20,11 +20,11 @@ from pathlib import Path
 
 import pandas as pd
 
+from paths import DATASET_PATH
 from quant.prices import get_monthly_prices
 
 log = logging.getLogger(__name__)
 
-DATASET_PATH = Path("data/quant/dataset.parquet")
 LOOKBACKS = (12,)  # months
 HORIZON = 1  # months
 FEATURES = [f"ret_{n}m" for n in LOOKBACKS]

@@ -1,0 +1,6 @@
+,ann_return,ann_vol,sharpe,max_drawdown,avg_turnover
+momentum_12m,0.1438,0.2949,0.49,-0.3717,0.262
+macro_signal,0.0586,0.1432,0.41,-0.1504,0.663
+combined,0.0931,0.2477,0.38,-0.3827,0.549
+macro_conviction,0.0944,0.1548,0.61,-0.1658,0.673
+combined_conviction,0.1106,0.2429,0.46,-0.3053,0.542

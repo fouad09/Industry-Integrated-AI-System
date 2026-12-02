@@ -1,0 +1,9 @@
+,value
+agent model,openai:gpt-4o
+monthly cutoffs (agent runs),126 (2016-06 -> 2026-11)
+runs with a valid LLM signal,126 of 126
+ETF universe,35
+ETF-months evaluated,"3,950"
+signals,"momentum_12m, macro_signal, combined, macro_conviction, combined_conviction"
+portfolio,"top-4 equal weight, 10 bps per side"
+out-of-sample split,2024+ vs before

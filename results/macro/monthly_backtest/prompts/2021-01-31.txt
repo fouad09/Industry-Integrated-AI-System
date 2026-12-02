@@ -1,0 +1,73 @@
+Cutoff (UTC): 2021-01-31T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2021-01-30T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2021-01-29: 0.11: 2Y Treasury Yield last value of the week (2021-01-29): 0.11, -0.02 (-15.38%) vs prior week
+- [n2] (2021-01-30T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2021-01-29: -1.02: 10Y Real Yield (TIPS) last value of the week (2021-01-29): -1.02, -0.03 (+3.03%) vs prior week
+- [n3] (2021-01-30T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2021-01-29: 3714.24: S&P 500 Index last value of the week (2021-01-29): 3714.24, -127.2 (-3.31%) vs prior week
+- [n4] (2021-01-30T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2021-01-29: 111.951: Broad US Dollar Index last value of the week (2021-01-29): 111.951, +0.3995 (+0.36%) vs prior week
+- [n5] (2021-01-30T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2021-01-29: 52.16: WTI Crude Oil Price last value of the week (2021-01-29): 52.16, -0.12 (-0.23%) vs prior week
+- [n6] (2021-01-30T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2021-01-29: 33.09: CBOE VIX last value of the week (2021-01-29): 33.09, +11.18 (+51.03%) vs prior week
+- [n7] (2021-01-30T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2021-01-29: 2.13: 10Y Breakeven Inflation last value of the week (2021-01-29): 2.13, +0.04 (+1.91%) vs prior week
+- [n8] (2021-01-30T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2021-01-29: 1: 10Y-2Y Yield Curve Spread last value of the week (2021-01-29): 1, +0.03 (+3.09%) vs prior week
+- [n9] (2021-01-30T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2021-01-29: 1.87: 30Y Treasury Yield last value of the week (2021-01-29): 1.87, +0.02 (+1.08%) vs prior week
+- [n10] (2021-01-30T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2021-01-29: 1.11: 10Y Treasury Yield last value of the week (2021-01-29): 1.11, +0.01 (+0.91%) vs prior week
+- [n11] (2021-01-29T23:59:59+00:00 | FRED:UMCSENT | tags=XLY) FRED UMich Consumer Sentiment (UMCSENT): 79: UMich Consumer Sentiment for 2021-01-01: 79 (prior 80.7, change -1.7)
+- [n12] (2021-01-28T23:59:59+00:00 | FRED:GDPC1 | tags=-) FRED Real GDP (GDPC1): 18780.325: Real GDP for 2020-10-01: 18780.325 (prior 18584, change +196.3)
+- [n13] (2021-01-28T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 847000: Initial Jobless Claims for 2021-01-23: 847000 (prior 900000, change -5.3e+04)
+- [n14] (2021-01-28T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 2.73: 30Y Mortgage Rate for 2021-01-28: 2.73 (prior 2.77, change -0.04)
+- [n15] (2021-01-27T19:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy": Monetary Policy
+- [n16] (2021-01-27T19:00:00+00:00 | Fed_Monetary | tags=TLT) Federal Reserve issues FOMC statement: Monetary Policy
+- [n17] (2021-01-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2021-01-24: 1391.26: Ethereum Price (Coinbase) last value of the week (2021-01-24): 1391.26, +154.4 (+12.48%) vs prior week
+- [n18] (2021-01-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2021-01-24: 32250: Bitcoin Price (Coinbase) last value of the week (2021-01-24): 32250, -3681 (-10.24%) vs prior week
+- [n19] (2021-01-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2021-01-22: 0.13: 2Y Treasury Yield last value of the week (2021-01-22): 0.13, +0 (+0.00%) vs prior week
+- [n20] (2021-01-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2021-01-22: 1.1: 10Y Treasury Yield last value of the week (2021-01-22): 1.1, -0.01 (-0.90%) vs prior week
+- [n21] (2021-01-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2021-01-22: 1.85: 30Y Treasury Yield last value of the week (2021-01-22): 1.85, +0 (+0.00%) vs prior week
+- [n22] (2021-01-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2021-01-22: 0.97: 10Y-2Y Yield Curve Spread last value of the week (2021-01-22): 0.97, -0.01 (-1.02%) vs prior week
+- [n23] (2021-01-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2021-01-22: 2.09: 10Y Breakeven Inflation last value of the week (2021-01-22): 2.09, -0.01 (-0.48%) vs prior week
+- [n24] (2021-01-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2021-01-22: -0.99: 10Y Real Yield (TIPS) last value of the week (2021-01-22): -0.99, +0 (+0.00%) vs prior week
+- [n25] (2021-01-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2021-01-22: 52.28: WTI Crude Oil Price last value of the week (2021-01-22): 52.28, +0.03 (+0.06%) vs prior week
+- [n26] (2021-01-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2021-01-22: 111.552: Broad US Dollar Index last value of the week (2021-01-22): 111.552, +0.041 (+0.04%) vs prior week
+- [n27] (2021-01-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2021-01-22: 21.91: CBOE VIX last value of the week (2021-01-22): 21.91, -2.43 (-9.98%) vs prior week
+- [n28] (2021-01-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2021-01-22: 3841.47: S&P 500 Index last value of the week (2021-01-22): 3841.47, +73.22 (+1.94%) vs prior week
+- [n29] (2021-01-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 900000: Initial Jobless Claims for 2021-01-16: 900000 (prior 965000, change -6.5e+04)
+- [n30] (2021-01-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 2.77: 30Y Mortgage Rate for 2021-01-21: 2.77 (prior 2.79, change -0.02)
+- [n31] (2021-01-21T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1669.0: Housing Starts for 2020-12-01: 1669.0 (prior 1547, change +122)
+- [n32] (2021-01-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2021-01-17: 35931.2: Bitcoin Price (Coinbase) last value of the week (2021-01-17): 35931.2, -2311 (-6.04%) vs prior week
+- [n33] (2021-01-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2021-01-17: 1236.89: Ethereum Price (Coinbase) last value of the week (2021-01-17): 1236.89, -21.49 (-1.71%) vs prior week
+</news>

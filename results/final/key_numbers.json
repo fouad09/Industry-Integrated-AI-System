@@ -1,0 +1,115 @@
+{
+  "settings": {
+    "oos_start": "2024-01-01",
+    "top_k": 4,
+    "cost_bps": 10,
+    "n_buckets": 3,
+    "signals": [
+      "momentum_12m",
+      "macro_signal",
+      "combined",
+      "macro_conviction",
+      "combined_conviction"
+    ],
+    "combined": "mean of momentum_12m and macro_signal (both z-scored within each month)",
+    "combined_conviction": "mean of momentum_12m and macro_conviction (both z-scored within each month)",
+    "scores_file": "results/macro/monthly_backtest/ratings.csv",
+    "months": 126
+  },
+  "agent": {
+    "model": "openai:gpt-4o",
+    "n_cutoffs": 126,
+    "cost_usd": 2.6512,
+    "input_tokens": 574729,
+    "output_tokens": 121439,
+    "runs_with_retries": 1
+  },
+  "all_period": {
+    "momentum_12m": {
+      "mean_ic": 0.0458,
+      "t_stat": 1.4,
+      "ann_return": 0.1789,
+      "sharpe": 0.72,
+      "info_ratio": 0.38,
+      "max_drawdown": -0.1988
+    },
+    "macro_signal": {
+      "mean_ic": 0.064,
+      "t_stat": 2.4,
+      "ann_return": 0.1482,
+      "sharpe": 1.13,
+      "info_ratio": 0.51,
+      "max_drawdown": -0.2394
+    },
+    "combined": {
+      "mean_ic": 0.0723,
+      "t_stat": 2.35,
+      "ann_return": 0.1675,
+      "sharpe": 0.8,
+      "info_ratio": 0.38,
+      "max_drawdown": -0.2302
+    },
+    "macro_conviction": {
+      "mean_ic": 0.0653,
+      "t_stat": 2.42,
+      "ann_return": 0.158,
+      "sharpe": 1.22,
+      "info_ratio": 0.54,
+      "max_drawdown": -0.2227
+    },
+    "combined_conviction": {
+      "mean_ic": 0.0732,
+      "t_stat": 2.37,
+      "ann_return": 0.1847,
+      "sharpe": 0.9,
+      "info_ratio": 0.51,
+      "max_drawdown": -0.1781
+    }
+  },
+  "out_of_sample": {
+    "momentum_12m": {
+      "mean_ic": 0.0997,
+      "t_stat": 1.56,
+      "ann_return": 0.2594,
+      "sharpe": 0.84,
+      "info_ratio": 0.54,
+      "max_drawdown": -0.1988
+    },
+    "macro_signal": {
+      "mean_ic": 0.0368,
+      "t_stat": 0.75,
+      "ann_return": 0.1394,
+      "sharpe": 1.14,
+      "info_ratio": 0.13,
+      "max_drawdown": -0.1289
+    },
+    "combined": {
+      "mean_ic": 0.0843,
+      "t_stat": 1.49,
+      "ann_return": 0.2252,
+      "sharpe": 0.79,
+      "info_ratio": 0.42,
+      "max_drawdown": -0.2302
+    },
+    "macro_conviction": {
+      "mean_ic": 0.0377,
+      "t_stat": 0.76,
+      "ann_return": 0.155,
+      "sharpe": 1.24,
+      "info_ratio": 0.28,
+      "max_drawdown": -0.1288
+    },
+    "combined_conviction": {
+      "mean_ic": 0.0853,
+      "t_stat": 1.51,
+      "ann_return": 0.2731,
+      "sharpe": 1.01,
+      "info_ratio": 0.67,
+      "max_drawdown": -0.1405
+    }
+  },
+  "benchmark_ann_return": {
+    "all": 0.1062,
+    "2024+": 0.1276
+  }
+}

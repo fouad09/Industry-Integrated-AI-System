@@ -1,0 +1,74 @@
+Cutoff (UTC): 2019-02-28T21:00:00+00:00
+Allowed ETFs (rate each exactly once):
+- SPY: SPDR S&P 500 ETF Trust: US large-cap stocks
+- IWM: iShares Russell 2000 ETF: US small-cap stocks
+- EFA: iShares MSCI EAFE ETF: developed-market stocks outside the US and Canada
+- EEM: iShares MSCI Emerging Markets ETF: emerging-market stocks
+- AGG: iShares Core US Aggregate Bond ETF: broad US investment-grade bonds
+- TLT: iShares 20+ Year Treasury Bond ETF: long-maturity US Treasuries
+- SHY: iShares 1-3 Year Treasury Bond ETF: short-maturity US Treasuries
+- TIP: iShares TIPS Bond ETF: inflation-protected US Treasuries
+- LQD: iShares iBoxx $ Investment Grade Corporate Bond ETF: US investment-grade corporate bonds
+- HYG: iShares iBoxx $ High Yield Corporate Bond ETF: US high-yield (junk) corporate bonds
+- GLD: SPDR Gold Shares: physical gold
+- DBC: Invesco DB Commodity Index Tracking Fund: diversified commodity futures (energy, metals, agriculture)
+- VNQ: Vanguard Real Estate ETF: US REITs
+- XLK: Technology Select Sector SPDR: US technology stocks
+- XLF: Financial Select Sector SPDR: US banks, insurers and other financials
+- XLV: Health Care Select Sector SPDR: US health care stocks
+- XLE: Energy Select Sector SPDR: US oil and gas stocks
+- XLI: Industrial Select Sector SPDR: US industrial stocks (aerospace, machinery, transport)
+- XLY: Consumer Discretionary Select Sector SPDR: US retail, autos, leisure stocks
+- XLP: Consumer Staples Select Sector SPDR: US food, beverage, household product stocks
+- XLU: Utilities Select Sector SPDR: US electric, gas and water utility stocks
+- XLB: Materials Select Sector SPDR: US chemicals, mining and metals stocks
+- XLRE: Real Estate Select Sector SPDR: US real estate stocks (REITs)
+- XLC: Communication Services Select Sector SPDR: US telecom, media and internet platform stocks
+- IWF: iShares Russell 1000 Growth ETF: US large-cap growth stocks
+- IWD: iShares Russell 1000 Value ETF: US large-cap value stocks
+- MTUM: iShares MSCI USA Momentum Factor ETF: US stocks with strong recent price momentum
+- QUAL: iShares MSCI USA Quality Factor ETF: US stocks with high profitability and stable earnings
+- USMV: iShares MSCI USA Min Vol Factor ETF: low-volatility US stocks
+- SCHD: Schwab US Dividend Equity ETF: US stocks with high, sustainable dividends
+- IBIT: iShares Bitcoin Trust ETF: holds spot Bitcoin (a cryptocurrency)
+- ETHA: iShares Ethereum Trust ETF: holds spot Ether (a cryptocurrency)
+- BSOL: Bitwise Solana Staking ETF: holds spot Solana (SOL, a cryptocurrency); not a solar-energy fund
+- GDLC: Grayscale Digital Large Cap Fund: basket of the largest cryptocurrencies
+- BLOK: Amplify Transformational Data Sharing ETF: stocks of companies using blockchain technology
+Pre-cutoff macro items, newest first (tags = ETFs the item is most relevant to):
+<news>
+- [n1] (2019-02-26T23:59:59+00:00 | FRED:HOUST | tags=VNQ,XLRE) FRED Housing Starts (HOUST): 1078.0: Housing Starts for 2018-12-01: 1078.0 (prior 1256, change -178)
+- [n2] (2019-02-26T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Board's discount rate meetings on January 22 and January 30, 2019: Monetary Policy
+- [n3] (2019-02-25T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2019-02-24: 3734.22: Bitcoin Price (Coinbase) last value of the week (2019-02-24): 3734.22, +109.1 (+3.01%) vs prior week
+- [n4] (2019-02-25T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2019-02-24: 131.76: Ethereum Price (Coinbase) last value of the week (2019-02-24): 131.76, -0.58 (-0.44%) vs prior week
+- [n5] (2019-02-23T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2019-02-22: 2.48: 2Y Treasury Yield last value of the week (2019-02-22): 2.48, -0.04 (-1.59%) vs prior week
+- [n6] (2019-02-23T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2019-02-22: 2.65: 10Y Treasury Yield last value of the week (2019-02-22): 2.65, -0.01 (-0.38%) vs prior week
+- [n7] (2019-02-23T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2019-02-22: 3.02: 30Y Treasury Yield last value of the week (2019-02-22): 3.02, +0.02 (+0.67%) vs prior week
+- [n8] (2019-02-23T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2019-02-22: 0.17: 10Y-2Y Yield Curve Spread last value of the week (2019-02-22): 0.17, +0.03 (+21.43%) vs prior week
+- [n9] (2019-02-23T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2019-02-22: 1.91: 10Y Breakeven Inflation last value of the week (2019-02-22): 1.91, +0.05 (+2.69%) vs prior week
+- [n10] (2019-02-23T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2019-02-22: 57.01: WTI Crude Oil Price last value of the week (2019-02-22): 57.01, +1.43 (+2.57%) vs prior week
+- [n11] (2019-02-23T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2019-02-22: 114.272: Broad US Dollar Index last value of the week (2019-02-22): 114.272, -0.7207 (-0.63%) vs prior week
+- [n12] (2019-02-23T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2019-02-22: 13.51: CBOE VIX last value of the week (2019-02-22): 13.51, -1.4 (-9.39%) vs prior week
+- [n13] (2019-02-23T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2019-02-22: 2792.67: S&P 500 Index last value of the week (2019-02-22): 2792.67, +17.07 (+0.62%) vs prior week
+- [n14] (2019-02-23T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2019-02-22: 0.74: 10Y Real Yield (TIPS) last value of the week (2019-02-22): 0.74, -0.06 (-7.50%) vs prior week
+- [n15] (2019-02-21T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 216000: Initial Jobless Claims for 2019-02-16: 216000 (prior 239000, change -2.3e+04)
+- [n16] (2019-02-21T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.35: 30Y Mortgage Rate for 2019-02-21: 4.35 (prior 4.37, change -0.02)
+- [n17] (2019-02-20T19:00:00+00:00 | Fed_Monetary | tags=TLT) Minutes of the Federal Open Market Committee, January 29-30, 2019: Monetary Policy
+- [n18] (2019-02-18T23:59:59+00:00 | FRED:CBETHUSD | tags=ETHA) FRED Ethereum Price (Coinbase) (CBETHUSD) week ending 2019-02-17: 132.34: Ethereum Price (Coinbase) last value of the week (2019-02-17): 132.34, +8.4 (+6.78%) vs prior week
+- [n19] (2019-02-18T23:59:59+00:00 | FRED:CBBTCUSD | tags=IBIT,BLOK) FRED Bitcoin Price (Coinbase) (CBBTCUSD) week ending 2019-02-17: 3625.08: Bitcoin Price (Coinbase) last value of the week (2019-02-17): 3625.08, -23.76 (-0.65%) vs prior week
+- [n20] (2019-02-16T23:59:59+00:00 | FRED:DGS2 | tags=SHY,AGG) FRED 2Y Treasury Yield (DGS2) week ending 2019-02-15: 2.52: 2Y Treasury Yield last value of the week (2019-02-15): 2.52, +0.07 (+2.86%) vs prior week
+- [n21] (2019-02-16T23:59:59+00:00 | FRED:DGS10 | tags=TLT,AGG,VNQ,XLU) FRED 10Y Treasury Yield (DGS10) week ending 2019-02-15: 2.66: 10Y Treasury Yield last value of the week (2019-02-15): 2.66, +0.03 (+1.14%) vs prior week
+- [n22] (2019-02-16T23:59:59+00:00 | FRED:DGS30 | tags=TLT) FRED 30Y Treasury Yield (DGS30) week ending 2019-02-15: 3: 30Y Treasury Yield last value of the week (2019-02-15): 3, +0.03 (+1.01%) vs prior week
+- [n23] (2019-02-16T23:59:59+00:00 | FRED:T10Y2Y | tags=XLF,IWM) FRED 10Y-2Y Yield Curve Spread (T10Y2Y) week ending 2019-02-15: 0.14: 10Y-2Y Yield Curve Spread last value of the week (2019-02-15): 0.14, -0.04 (-22.22%) vs prior week
+- [n24] (2019-02-16T23:59:59+00:00 | FRED:T10YIE | tags=TIP) FRED 10Y Breakeven Inflation (T10YIE) week ending 2019-02-15: 1.86: 10Y Breakeven Inflation last value of the week (2019-02-15): 1.86, +0.04 (+2.20%) vs prior week
+- [n25] (2019-02-16T23:59:59+00:00 | FRED:DFII10 | tags=TIP,GLD) FRED 10Y Real Yield (TIPS) (DFII10) week ending 2019-02-15: 0.8: 10Y Real Yield (TIPS) last value of the week (2019-02-15): 0.8, -0.01 (-1.23%) vs prior week
+- [n26] (2019-02-16T23:59:59+00:00 | FRED:DCOILWTICO | tags=XLE,DBC) FRED WTI Crude Oil Price (DCOILWTICO) week ending 2019-02-15: 55.58: WTI Crude Oil Price last value of the week (2019-02-15): 55.58, +2.83 (+5.36%) vs prior week
+- [n27] (2019-02-16T23:59:59+00:00 | FRED:DTWEXBGS | tags=EEM,EFA,GLD,DBC) FRED Broad US Dollar Index (DTWEXBGS) week ending 2019-02-15: 114.992: Broad US Dollar Index last value of the week (2019-02-15): 114.992, +0.492 (+0.43%) vs prior week
+- [n28] (2019-02-16T23:59:59+00:00 | FRED:VIXCLS | tags=USMV) FRED CBOE VIX (VIXCLS) week ending 2019-02-15: 14.91: CBOE VIX last value of the week (2019-02-15): 14.91, -0.81 (-5.15%) vs prior week
+- [n29] (2019-02-16T23:59:59+00:00 | FRED:SP500 | tags=SPY) FRED S&P 500 Index (SP500) week ending 2019-02-15: 2775.6: S&P 500 Index last value of the week (2019-02-15): 2775.6, +67.72 (+2.50%) vs prior week
+- [n30] (2019-02-15T23:59:59+00:00 | FRED:INDPRO | tags=XLI,XLB) FRED Industrial Production (INDPRO): 109.4447: Industrial Production for 2019-01-01: 109.4447 (prior 109.949, change -0.504)
+- [n31] (2019-02-14T23:59:59+00:00 | FRED:ICSA | tags=-) FRED Initial Jobless Claims (ICSA): 239000: Initial Jobless Claims for 2019-02-09: 239000 (prior 234000, change +5000)
+- [n32] (2019-02-14T23:59:59+00:00 | FRED:MORTGAGE30US | tags=VNQ,XLRE) FRED 30Y Mortgage Rate (MORTGAGE30US): 4.37: 30Y Mortgage Rate for 2019-02-14: 4.37 (prior 4.41, change -0.04)
+- [n33] (2019-02-14T23:59:59+00:00 | FRED:RSXFS | tags=XLY,XLP) FRED Retail Sales ex Food Services (RSXFS): 446066: Retail Sales ex Food Services for 2018-12-01: 446066 (prior 452971, change -6905)
+- [n34] (2019-02-14T23:59:59+00:00 | FRED:PPIACO | tags=XLB,DBC) FRED PPI All Commodities (PPIACO): 198.6: PPI All Commodities for 2019-01-01: 198.6 (prior 202.1, change -3.5)
+</news>

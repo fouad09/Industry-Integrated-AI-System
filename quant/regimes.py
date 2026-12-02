@@ -13,11 +13,13 @@ from typing import get_args
 import numpy as np
 import pandas as pd
 
+from macro.schemas import MacroRegime
+from paths import BACKTEST_DIR
 from quant.dataset import TARGET
 from quant.evaluate import _t_stat, monthly_ic, topk_backtest
-from schemas.signals import MacroRegime
 
-REGIMES_PATH = Path("results/monthly_backtest/regimes.csv")
+# Interface with the macro workflow: the agent's saved regimes and the regime labels
+REGIMES_PATH = BACKTEST_DIR / "regimes.csv"
 REGIME_ORDER: list[str] = list(get_args(MacroRegime))
 MIN_MONTHS = 12  # below this a regime's statistics are flagged as unreliable
 

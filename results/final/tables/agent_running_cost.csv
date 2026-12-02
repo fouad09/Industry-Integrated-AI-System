@@ -1,0 +1,4 @@
+,runs,cost (USD)
+"live, monthly (per year)",12,0.25
+"live, weekly (per year)",52,1.09
+full monthly backtest (one-off),126,2.65
