@@ -4,4 +4,8 @@
 - **Does confidence help?** `macro_conviction` has rank IC 0.065 (t = 2.4) and information ratio 0.54, against 0.064 (t = 2.4) and 0.51 for the plain `macro_signal`. With momentum added, `combined_conviction` has information ratio 0.51 against 0.38 for `combined`. Keep confidence only if it clearly beats the plain score.
 - **Best signal per regime by excess return (regimes with 12+ months):** growth_disinflation: `momentum_12m`, neutral_mixed: `momentum_12m`, rate_cut_easing: `macro_signal`, rate_hike_pressure: `combined_conviction`.
 - **Long-short, full sample (Sharpe):** `momentum_12m` 0.49, `macro_signal` 0.41, `combined` 0.38, `macro_conviction` 0.61, `combined_conviction` 0.46.
+- **Significance after correcting for five signals (Holm, 5%):** rank IC: none; excess return over the universe: none.
+- **The agent's plain score is the original hypothesis (rank IC of `macro_signal` differs from 0):** raw p = 0.018. Holm treats the five signals as independent tests, but four of them share the agent's ratings, so it is conservative: read the raw and adjusted p-values together, and treat a raw p near 0.02 as suggestive, not conclusive.
+- **Confidence, paired tests:** `macro_conviction` minus `macro_signal` 0.08%/month (p = 0.32); `combined_conviction` minus `combined` 0.14%/month (p = 0.09). A p above 0.05 means the difference could be luck.
+- **Sensitivity to K (3, 4, 5, 6, 7, 8, 10):** `combined_conviction` has a higher information ratio than `combined` at 6 of 7 portfolio sizes; 0 of 35 signal-and-K excess-return tests survive the Holm correction.
 - **Agent cost:** $2.65 for 126 monthly runs ($0.021 per run).

@@ -4,6 +4,7 @@
 numpy==2.4.6
 pandas==3.1.2
 pyarrow==26.0.1  # Parquet engine for the news store and cached results
+scipy==1.17.1  # hypothesis tests in quant/stats.py
 matplotlib==3.11.2
 seaborn==0.13.2
 

@@ -1,0 +1,3 @@
+comparison,return_diff_%/mo,return_t,return_p,ic_diff,ic_t,ic_p,return_p_holm,ic_p_holm
+macro_conviction - macro_signal,0.08165,1.00714,0.31583,0.00127,0.37406,0.70901,0.31583,1.0
+combined_conviction - combined,0.14325,1.69599,0.0924,0.00083,0.48965,0.62525,0.18479,1.0

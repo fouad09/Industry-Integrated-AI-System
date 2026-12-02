@@ -1,0 +1,15 @@
+K,comparison,return_diff_%/mo,p,p_holm
+3,macro_conviction - macro_signal,0.16287,0.16217,1.0
+3,combined_conviction - combined,0.13764,0.17817,1.0
+4,macro_conviction - macro_signal,0.08165,0.31583,1.0
+4,combined_conviction - combined,0.14325,0.0924,1.0
+5,macro_conviction - macro_signal,0.02547,0.68271,1.0
+5,combined_conviction - combined,0.05539,0.42541,1.0
+6,macro_conviction - macro_signal,-0.00483,0.91845,1.0
+6,combined_conviction - combined,0.02804,0.46679,1.0
+7,macro_conviction - macro_signal,-0.00838,0.83131,1.0
+7,combined_conviction - combined,-0.05739,0.11514,1.0
+8,macro_conviction - macro_signal,-0.01051,0.76981,1.0
+8,combined_conviction - combined,0.0046,0.67646,1.0
+10,macro_conviction - macro_signal,-0.00084,0.9694,1.0
+10,combined_conviction - combined,0.01019,0.47265,1.0
