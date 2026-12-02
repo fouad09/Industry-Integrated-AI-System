@@ -1,46 +1,14 @@
 {
   "oos_start": "2024-01-01",
-  "top_k": 5,
+  "top_k": 3,
   "cost_bps": 10,
-  "min_train_months": 24,
-  "n_buckets": 5,
-  "xgb_params": {
-    "objective": "reg:squarederror",
-    "max_depth": 3,
-    "eta": 0.03,
-    "subsample": 0.8,
-    "colsample_bytree": 1.0,
-    "min_child_weight": 20,
-    "lambda": 10.0,
-    "seed": 0,
-    "nthread": 4,
-    "verbosity": 0
-  },
-  "xgb_rounds": 200,
-  "models": {
-    "xgb_momentum": [
-      "ret_6m_z",
-      "ret_12m_z"
-    ],
-    "xgb_momentum+macro": [
-      "ret_6m_z",
-      "ret_12m_z",
-      "macro_score_z"
-    ]
-  },
-  "regime_models": {
-    "xgb_momentum+regime": [
-      "ret_6m_z",
-      "ret_12m_z",
-      "regime_cat"
-    ],
-    "xgb_momentum+macro+regime": [
-      "ret_6m_z",
-      "ret_12m_z",
-      "macro_score_z",
-      "regime_cat"
-    ]
-  },
+  "n_buckets": 3,
+  "signals": [
+    "momentum_12m",
+    "macro_signal",
+    "combined"
+  ],
+  "combined": "mean of momentum_12m and macro_signal (both z-scored within each month)",
   "scores_file": "results/monthly_backtest/ratings.csv",
   "months": 126
 }

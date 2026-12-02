@@ -1,8 +1,8 @@
-"""The macro agent's regime signal, and model performance sliced by regime.
+"""The macro agent's regime signal, and signal performance sliced by regime.
 
 The agent labels each month-end with one of five regimes using only news up to that cutoff. A
 month's regime is therefore known when the position is taken, and the return that follows (the
-target) is attributed to it: "how does the model do in the month after the agent calls regime X".
+target) is attributed to it: "how does the signal do in the month after the agent calls regime X".
 """
 
 from __future__ import annotations
@@ -55,21 +55,21 @@ def _summary(bt: pd.DataFrame, ic: pd.Series, min_months: int) -> dict:
 
 
 def regime_performance(
-    results: dict[str, tuple[pd.DataFrame, pd.DataFrame]],
+    results: dict[str, pd.DataFrame],
     regimes: pd.DataFrame,
     k: int = 5,
     cost_bps: float = 10.0,
     min_months: int = MIN_MONTHS,
 ) -> pd.DataFrame:
-    """Per model and regime: rank IC and top-k portfolio returns vs the equal-weight universe.
+    """Per signal and regime: rank IC and top-k portfolio returns vs the equal-weight universe.
 
-    The portfolio is run once over the whole out-of-sample period (so turnover and costs are
-    continuous) and its monthly returns are then grouped by the regime of the month they were
-    positioned in. Returns are in % per month; ``few_months`` marks regimes with too few months
-    for the statistics to mean much.
+    The portfolio is run once over the whole period (so turnover and costs are continuous) and
+    its monthly returns are then grouped by the regime of the month they were positioned in.
+    Returns are in % per month; ``few_months`` marks regimes with too few months for the
+    statistics to mean much.
     """
     rows = []
-    for name, (m, _) in results.items():
+    for name, m in results.items():
         bt = topk_backtest(m, "pred", TARGET, k=k, cost_bps=cost_bps)
         ic = monthly_ic(m, "pred", TARGET)
         bt_reg, ic_reg = _regime_of(bt.index, regimes), _regime_of(ic.index, regimes)
@@ -79,38 +79,10 @@ def regime_performance(
             else:
                 b, i = bt[bt_reg == regime], ic[ic_reg == regime]
             if len(b):
-                rows.append({"model": name, "regime": regime, **_summary(b, i, min_months)})
-    return pd.DataFrame(rows)
-
-
-def regime_feature_ic(panel: pd.DataFrame, regimes: pd.DataFrame, features: list[str], min_months: int = MIN_MONTHS) -> pd.DataFrame:
-    """Mean monthly rank IC of each raw feature with the next-month return, per regime."""
-    rows = []
-    for f in features:
-        ic = monthly_ic(panel, f, TARGET)
-        reg = _regime_of(ic.index, regimes)
-        for regime in ["all", *REGIME_ORDER]:
-            s = ic if regime == "all" else ic[reg == regime]
-            if len(s):
-                rows.append({"feature": f, "regime": regime, "months": len(s), "mean_ic": s.mean(), "t_stat": _t_stat(s) if len(s) > 1 else np.nan, "few_months": len(s) < min_months})
+                rows.append({"signal": name, "regime": regime, **_summary(b, i, min_months)})
     return pd.DataFrame(rows)
 
 
 def regime_counts(index: pd.Index, regimes: pd.DataFrame) -> pd.Series:
     """Months per regime among ``index`` (a DatetimeIndex of month-ends), in REGIME_ORDER."""
     return _regime_of(index, regimes).value_counts().reindex(REGIME_ORDER, fill_value=0).rename("months")
-
-
-def add_regime(panel: pd.DataFrame, regimes: pd.DataFrame) -> pd.DataFrame:
-    """Add the month's regime to every row: ``regime`` (text) and ``regime_cat`` (integer code).
-
-    The code is the regime's position in ``REGIME_ORDER`` and is the same in every training
-    window, so XGBoost's categorical splits mean the same thing throughout. The target is
-    demeaned within each month, so the regime (constant within a month) can only change which
-    ETFs rank high through interactions with the ETF-level features.
-    """
-    out = panel.merge(regimes, on="date", how="left")
-    if out["regime"].isna().any():
-        raise ValueError("some panel months have no regime")
-    out["regime_cat"] = out["regime"].map({r: float(i) for i, r in enumerate(REGIME_ORDER)})
-    return out

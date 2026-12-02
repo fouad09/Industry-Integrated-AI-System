@@ -1,8 +1,7 @@
-"""Supervised dataset for the quant model: one row per (month-end, ETF).
+"""Dataset for the quant analysis: one row per (month-end, ETF).
 
 For month-end t, using only prices up to t:
-    ret_6m      = P_t / P_{t-6} - 1       (feature)
-    ret_12m     = P_t / P_{t-12} - 1      (feature)
+    ret_12m     = P_t / P_{t-12} - 1      (momentum feature)
 and the target, which looks one month ahead:
     fwd_ret_1m  = P_{t+1} / P_t - 1
 
@@ -26,7 +25,7 @@ from quant.prices import get_monthly_prices
 log = logging.getLogger(__name__)
 
 DATASET_PATH = Path("data/quant/dataset.parquet")
-LOOKBACKS = (6, 12)  # months
+LOOKBACKS = (12,)  # months
 HORIZON = 1  # months
 FEATURES = [f"ret_{n}m" for n in LOOKBACKS]
 TARGET = f"fwd_ret_{HORIZON}m"

@@ -23,9 +23,9 @@ def test_features_and_target_formulas():
     ds = build_dataset(p)
     t = p.index[20]
     row = _row(ds, t, "AAA")
-    assert row["ret_6m"] == pytest.approx(p["AAA"].iloc[20] / p["AAA"].iloc[14] - 1)
     assert row["ret_12m"] == pytest.approx(p["AAA"].iloc[20] / p["AAA"].iloc[8] - 1)
     assert row[TARGET] == pytest.approx(p["AAA"].iloc[21] / p["AAA"].iloc[20] - 1)
+    assert "ret_6m" not in ds.columns
 
 
 def test_features_do_not_depend_on_future_prices():
@@ -37,7 +37,7 @@ def test_features_do_not_depend_on_future_prices():
     shocked.loc[shocked.index > t, "AAA"] *= 3  # change everything after t
     new = _row(build_dataset(shocked), t, "AAA")
 
-    assert new["ret_6m"] == base["ret_6m"] and new["ret_12m"] == base["ret_12m"]
+    assert new["ret_12m"] == base["ret_12m"]
     assert new[TARGET] != base[TARGET]  # only the target sees the future
 
 
@@ -46,9 +46,9 @@ def test_missing_month_does_not_shift_lookbacks():
     gap = p.index[10]
     p.loc[gap, "AAA"] = np.nan  # a missing month must stay a gap, not collapse the series
     ds = build_dataset(p)
-    t = p.index[16]  # 6 months after the gap
-    assert np.isnan(_row(ds, t, "AAA")["ret_6m"])
-    assert not np.isnan(_row(ds, t, "BBB")["ret_6m"])
+    t = p.index[22]  # 12 months after the gap
+    assert np.isnan(_row(ds, t, "AAA")["ret_12m"])
+    assert not np.isnan(_row(ds, t, "BBB")["ret_12m"])
     assert gap not in set(ds[ds["ticker"] == "AAA"]["date"])
 
 
@@ -58,7 +58,7 @@ def test_short_history_is_nan_not_dropped():
     ds = build_dataset(p)
     first = ds[ds["ticker"] == "BBB"].iloc[0]
     assert first["date"] == p.index[15]
-    assert np.isnan(first["ret_6m"]) and np.isnan(first["ret_12m"])
+    assert np.isnan(first["ret_12m"])
 
 
 def test_last_month_is_live_row_without_target():

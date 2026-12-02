@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from quant.regimes import REGIME_ORDER, load_regimes, regime_counts, regime_feature_ic, regime_performance
+from quant.regimes import REGIME_ORDER, load_regimes, regime_counts, regime_performance
 
 
 def _results(months: int = 48, n: int = 12, seed: int = 0):
@@ -32,7 +32,7 @@ def test_load_regimes_keys_on_month_end(tmp_path):
 
 def test_regime_performance_separates_regimes_and_months_add_up():
     df, regimes = _results()
-    perf = regime_performance({"m": (df, pd.DataFrame())}, regimes, k=3, cost_bps=0)
+    perf = regime_performance({"m": df}, regimes, k=3, cost_bps=0)
     by = perf.set_index("regime")
     assert by.loc["rate_cut_easing", "mean_ic"] > 0.9            # oracle half
     assert abs(by.loc["rate_hike_pressure", "mean_ic"]) < 0.4    # noise half
@@ -44,13 +44,11 @@ def test_regime_performance_separates_regimes_and_months_add_up():
 def test_small_regimes_are_flagged():
     df, regimes = _results(months=24)
     regimes.loc[0, "regime"] = "stagflation_risk"  # a single month
-    perf = regime_performance({"m": (df, pd.DataFrame())}, regimes, k=3).set_index("regime")
+    perf = regime_performance({"m": df}, regimes, k=3).set_index("regime")
     assert perf.loc["stagflation_risk", "few_months"]
 
 
-def test_feature_ic_and_counts_follow_the_regime():
+def test_regime_counts_follow_the_regime():
     df, regimes = _results()
-    fic = regime_feature_ic(df, regimes, ["x"]).set_index("regime")
-    assert fic.loc["rate_cut_easing", "mean_ic"] == pytest.approx(1.0) and fic.loc["rate_cut_easing", "months"] == 24
     counts = regime_counts(pd.DatetimeIndex(regimes["date"]), regimes)
     assert counts["rate_cut_easing"] == 24 and counts["neutral_mixed"] == 0 and list(counts.index) == REGIME_ORDER

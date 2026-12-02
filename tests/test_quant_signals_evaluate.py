@@ -2,11 +2,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from quant.evaluate import bucket_returns, ic_summary, monthly_ic, topk_backtest
-from quant.model import demean_target, walk_forward_fit, xgboost_fit
+from quant.evaluate import assign_buckets, bucket_spread, bucket_stats, ic_summary, monthly_ic, topk_backtest, topk_weights
+from quant.pipeline import SIGNALS, build_panel, live_ranking, metrics_table, run_signals
 from quant.signals import load_agent_scores, merge_scores, zscore_cross_section
-
-FIT = xgboost_fit({"nthread": 1}, rounds=60)  # small and fast for tests
 
 
 def _panel(months: int = 60, n: int = 12, beta: float = 0.5, seed: int = 0) -> pd.DataFrame:
@@ -55,62 +53,77 @@ def test_zscore_is_per_month_and_flat_months_are_zero():
 
 def test_zscore_keeps_missing_values_missing():
     df = pd.DataFrame(
-        {"date": pd.to_datetime(["2020-01-31"] * 3), "ticker": list("ABC"), "ret_6m": [0.1, None, 0.3]}
+        {"date": pd.to_datetime(["2020-01-31"] * 3), "ticker": list("ABC"), "ret_12m": [0.1, None, 0.3]}
     )
-    z = zscore_cross_section(df, ["ret_6m"])
-    assert np.isnan(z.loc[1, "ret_6m_z"])  # never imputed to "average"
-    assert z.loc[[0, 2], "ret_6m_z"].tolist() == pytest.approx([-0.7071, 0.7071], abs=1e-3)
+    z = zscore_cross_section(df, ["ret_12m"])
+    assert np.isnan(z.loc[1, "ret_12m_z"])  # never imputed to "average"
+    assert z.loc[[0, 2], "ret_12m_z"].tolist() == pytest.approx([-0.7071, 0.7071], abs=1e-3)
 
 
-def test_panel_excludes_rows_without_trailing_returns(tmp_path):
-    from quant.pipeline import build_panel
-
-    idx = pd.date_range("2018-01-31", periods=30, freq="ME")
+def _synthetic_inputs(tmp_path, months: int = 30):
+    idx = pd.date_range("2018-01-31", periods=months, freq="ME")
     rng = np.random.default_rng(1)
-    prices = pd.DataFrame({t: 100 * np.cumprod(1 + rng.normal(0.005, 0.04, 30)) for t in ["AAA", "BBB"]}, index=idx)
+    prices = pd.DataFrame({t: 100 * np.cumprod(1 + rng.normal(0.005, 0.04, months)) for t in ["AAA", "BBB", "CCC"]}, index=idx)
     prices.loc[idx[:8], "BBB"] = np.nan  # BBB launches 8 months in: no 12m history until month 20
     csv = tmp_path / "ratings.csv"
     pd.DataFrame(
-        [{"cutoff": f"{d:%Y-%m-%d} 21:00:00+00:00", "ticker": t, "score": 3, "label": "hold", "reasoning": "x"}
-         for d in idx for t in ["AAA", "BBB"]]
+        [{"cutoff": f"{d:%Y-%m-%d} 21:00:00+00:00", "ticker": t, "score": s, "label": "x", "reasoning": "r"}
+         for d in idx for t, s in zip(["AAA", "BBB", "CCC"], [4, 3, 2])]
     ).to_csv(csv, index=False)
+    return prices, csv, idx
+
+
+def test_panel_has_the_three_signals_and_excludes_rows_without_a_12m_history(tmp_path):
+    prices, csv, idx = _synthetic_inputs(tmp_path)
     panel = build_panel(prices, csv)
-    bbb = panel[panel["ticker"] == "BBB"]
-    assert bbb["date"].min() == idx[20]  # first month with a full 12-month history
-    assert panel[["ret_6m", "ret_12m", "ret_6m_z", "ret_12m_z"]].notna().all().all()
+    assert set(SIGNALS) <= set(panel.columns) and "ret_6m" not in panel.columns
+    assert panel[SIGNALS].notna().all().all()
+    assert panel.loc[panel["ticker"] == "BBB", "date"].min() == idx[20]  # first month with a full history
+    assert (panel["combined"] == (panel["momentum_12m"] + panel["macro_signal"]) / 2).all()
 
 
-def test_walk_forward_learns_signal_and_importance_follows_it():
-    df = _panel()
-    df["noise"] = np.random.default_rng(5).normal(size=len(df))
-    df["y_cs"] = demean_target(df, "fwd_ret_1m")
-    preds, imp = walk_forward_fit(df, ["x", "noise"], "y_cs", FIT, min_train_months=24)
-    ic = monthly_ic(df.merge(preds, on=["date", "ticker"]), "pred", "fwd_ret_1m")
-    assert ic.mean() > 0.4
-    assert imp["x"].iloc[-1] > 0.8 and imp.iloc[-1].sum() == pytest.approx(1.0)
+def test_signals_rank_in_the_direction_of_a_buy(tmp_path):
+    prices, csv, idx = _synthetic_inputs(tmp_path)
+    panel = build_panel(prices, csv)
+    m = panel[panel["date"] == idx[25]].set_index("ticker")
+    assert m["macro_signal"]["AAA"] > m["macro_signal"]["BBB"] > m["macro_signal"]["CCC"]  # scores 4 > 3 > 2
+    assert m["momentum_12m"].idxmax() == m["ret_12m"].idxmax()
 
 
-def test_walk_forward_never_uses_the_prediction_month_or_later():
-    df = _panel()
-    df["y_cs"] = demean_target(df, "fwd_ret_1m")
-    d = sorted(df["date"].unique())[40]
-    base, _ = walk_forward_fit(df, ["x"], "y_cs", FIT, min_train_months=24)
-
-    shocked = df.copy()
-    late = shocked["date"] >= d
-    shocked.loc[late, "y_cs"] += 100.0  # corrupt the target from d onward
-    new, _ = walk_forward_fit(shocked, ["x"], "y_cs", FIT, min_train_months=24)
-
-    a = base[base["date"] == d].set_index("ticker")["pred"]
-    b = new[new["date"] == d].set_index("ticker")["pred"]
-    assert a.to_numpy() == pytest.approx(b.loc[a.index].to_numpy())
+def test_run_signals_and_metrics_table_shape(tmp_path):
+    prices, csv, _ = _synthetic_inputs(tmp_path, months=50)
+    results = run_signals(build_panel(prices, csv))
+    assert list(results) == SIGNALS and all("pred" in m for m in results.values())
+    metrics = metrics_table(results, oos_start="2021-01-01", k=1, cost_bps=0)
+    assert set(metrics["signal"]) == set(SIGNALS)
+    assert {"mean_ic", "ann_return", "sharpe", "max_drawdown", "avg_turnover", "info_ratio"} <= set(metrics.columns)
 
 
-def test_walk_forward_needs_minimum_history():
-    df = _panel(months=20)
-    df["y_cs"] = demean_target(df, "fwd_ret_1m")
-    with pytest.raises(ValueError):
-        walk_forward_fit(df, ["x"], "y_cs", FIT, min_train_months=36)
+def test_live_ranking_orders_by_signal_and_attaches_reasoning(tmp_path):
+    prices, csv, _ = _synthetic_inputs(tmp_path)
+    live = live_ranking(run_signals(build_panel(prices, csv)), "macro_signal", csv)
+    assert live["ticker"].tolist() == ["AAA", "BBB", "CCC"] and live["rank"].tolist() == [1, 2, 3]
+    assert (live["reasoning"] == "r").all()
+
+
+def test_topk_weights_split_tied_slots_equally():
+    s = pd.Series({"A": 5.0, "B": 3.0, "C": 3.0, "D": 3.0, "E": 1.0})
+    w = topk_weights(s, k=3)  # A takes one slot; B, C, D share the other two
+    assert w["A"] == pytest.approx(1 / 3)
+    assert w[["B", "C", "D"]].tolist() == pytest.approx([2 / 9] * 3)
+    assert w.sum() == pytest.approx(1.0) and "E" not in w
+
+
+def test_topk_weights_without_ties_pick_the_top_k():
+    w = topk_weights(pd.Series({"A": 4.0, "B": 3.0, "C": 2.0, "D": 1.0}), k=2)
+    assert list(w.index) == ["A", "B"] and w.tolist() == [0.5, 0.5]
+
+
+def test_a_signal_with_all_ties_holds_the_whole_universe():
+    df = _panel(months=12, n=10)
+    df["signal"] = 3.0  # no information: every ETF ties
+    bt = topk_backtest(df, "signal", "fwd_ret_1m", k=3, cost_bps=0)
+    assert (bt["excess"].abs() < 1e-12).all()  # equal weight everywhere = the benchmark, not an arbitrary 3 names
 
 
 def test_topk_backtest_perfect_signal_beats_benchmark():
@@ -121,25 +134,7 @@ def test_topk_backtest_perfect_signal_beats_benchmark():
     assert bt["turnover"].iloc[0] == 1.0
 
 
-def test_bucket_returns_and_ic_summary():
-    df = _panel(months=30, n=10)
-    df["score"] = (df["x"].rank() // 2 + 1).clip(1, 5)
-    b = bucket_returns(df, "score", "fwd_ret_1m")
-    assert b["mean_excess"].is_monotonic_increasing
-    s = ic_summary(monthly_ic(df, "x", "fwd_ret_1m"))
-    assert s["months"] == 30 and s["mean_ic"] > 0.3
-
-
-def test_refit_every_reuses_a_model_trained_only_on_the_past():
-    df = _panel(months=50)
-    df["y_cs"] = demean_target(df, "fwd_ret_1m")
-    preds, imp = walk_forward_fit(df, ["x"], "y_cs", FIT, min_train_months=24, refit_every=3)
-    assert preds["date"].nunique() == 26 and len(imp) == 9  # refit on every third prediction month
-
-
 def test_assign_buckets_are_equal_sized_and_per_month():
-    from quant.evaluate import assign_buckets
-
     df = _panel(months=6, n=10)
     b = assign_buckets(df, "x", n=5)
     assert set(b.unique()) == {1.0, 2.0, 3.0, 4.0, 5.0}
@@ -150,16 +145,12 @@ def test_assign_buckets_are_equal_sized_and_per_month():
 
 
 def test_assign_buckets_keeps_missing_missing():
-    from quant.evaluate import assign_buckets
-
     df = _panel(months=2, n=10)
     df.loc[0, "x"] = np.nan
     assert np.isnan(assign_buckets(df, "x").iloc[0])
 
 
 def test_bucket_stats_order_returns_for_a_real_signal_and_spread_is_positive():
-    from quant.evaluate import assign_buckets, bucket_spread, bucket_stats
-
     df = _panel(months=60, n=20, beta=0.5)
     df["bucket"] = assign_buckets(df, "x", n=5)
     s = bucket_stats(df, "bucket", "fwd_ret_1m")
@@ -169,7 +160,11 @@ def test_bucket_stats_order_returns_for_a_real_signal_and_spread_is_positive():
 
 
 def test_bucket_spread_handles_missing_buckets():
-    from quant.evaluate import bucket_spread
-
     df = pd.DataFrame({"date": pd.to_datetime(["2020-01-31"] * 2), "bucket": [2.0, 3.0], "fwd_ret_1m": [0.1, 0.2]})
     assert bucket_spread(df, "bucket", "fwd_ret_1m", low=1, high=5)["months"] == 0
+
+
+def test_ic_summary():
+    df = _panel(months=30, n=10)
+    s = ic_summary(monthly_ic(df, "x", "fwd_ret_1m"))
+    assert s["months"] == 30 and s["mean_ic"] > 0.3

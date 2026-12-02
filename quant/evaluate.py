@@ -17,6 +17,8 @@ def monthly_ic(df: pd.DataFrame, signal: str, target: str, min_assets: int = 8) 
 
 def ic_summary(ic: pd.Series) -> dict:
     n = len(ic)
+    if n == 0:
+        return {"months": 0, "mean_ic": np.nan, "t_stat": np.nan, "hit_rate": np.nan}
     mean, sd = ic.mean(), ic.std()
     return {
         "months": n,
@@ -83,23 +85,40 @@ def bucket_returns(df: pd.DataFrame, score: str, target: str) -> pd.DataFrame:
     return pd.DataFrame({"n": g.size(), "mean_ret": g[target].mean(), "mean_excess": g["excess"].mean()})
 
 
+def topk_weights(signal: pd.Series, k: int) -> pd.Series:
+    """Equal weights on the top-k by ``signal`` (index = ticker).
+
+    ETFs tied at the cut-off share the remaining slots equally, so ties never fall back on row or
+    ticker order. A signal with few distinct values (such as the 1-5 macro score) often ties across
+    the cut-off; without this the portfolio would pick arbitrary names among the tied ones.
+    """
+    s = signal.round(12).sort_values(ascending=False)
+    kth = s.iloc[k - 1]
+    above = s[s > kth].index
+    tied = s[s == kth].index
+    w = pd.Series(0.0, index=s.index)
+    w[above] = 1.0 / k
+    w[tied] = (k - len(above)) / len(tied) / k
+    return w[w > 0]
+
+
 def topk_backtest(
     df: pd.DataFrame, signal: str, target: str, k: int = 5, cost_bps: float = 10.0
 ) -> pd.DataFrame:
     """Hold the top-k ETFs by ``signal`` each month (equal weight) vs the equal-weight universe.
 
-    ``cost_bps`` is charged per unit of one-way turnover. Returns monthly rows with
-    strategy / benchmark / excess returns and turnover.
+    Ties at the cut-off share the remaining slots (see ``topk_weights``). ``cost_bps`` is charged
+    per unit of one-way turnover. Returns monthly rows with strategy / benchmark / excess returns
+    and turnover.
     """
     d = df.dropna(subset=[signal, target])
     rows, prev = [], pd.Series(dtype=float)
     for date, g in d.groupby("date"):
         if len(g) < 2 * k:
             continue
-        picks = g.nlargest(k, signal)["ticker"]
-        w = pd.Series(1.0 / k, index=picks.to_numpy())
+        w = topk_weights(g.set_index("ticker")[signal], k)
         turnover = w.sub(prev, fill_value=0).abs().sum() / 2 if len(prev) else 1.0
-        gross = g.set_index("ticker").loc[w.index, target].mean()
+        gross = (g.set_index("ticker").loc[w.index, target] * w).sum()
         cost = turnover * 2 * cost_bps / 1e4  # buy and sell sides of the traded fraction
         rows.append({"date": date, "strategy": gross - cost, "benchmark": g[target].mean(), "turnover": turnover})
         prev = w
