@@ -65,7 +65,8 @@ macro/        news collection, agent (prompt, agent, cache), backtest, cost, plo
 quant/        prices, dataset, signals, evaluation, statistics (hypothesis tests), regime slicing
 notebooks/    01_macro_agent, 02_quant_research, 03_final_analysis
 tests/        macro/ and quant/ tests
-docs/         architecture diagram (PNG and its generator script), evidence notes for the report
+docs/         architecture diagram (PNG and its generator script), evidence notes, paper source (docs/paper/)
+module_summary.pdf  the synthesis paper; rebuild with `python docs/paper/build_paper.py` (needs pandas and Google Chrome)
 paths.py      every data and results location
 data/         raw and cached data (git-ignored)
 results/      macro backtest, quant outputs, final report tables and figures

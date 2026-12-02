@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Macro-News ETF Signal System</title>
+<style>
+  @page { size: Letter; margin: 0.8in 0.85in; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.38; color: #111; }
+  h1 { font-size: 17pt; text-align: center; margin: 0 0 4pt; line-height: 1.2; }
+  .byline { text-align: center; font-size: 10.5pt; margin-bottom: 14pt; color: #333; }
+  h2 { font-size: 13pt; margin: 16pt 0 5pt; border-bottom: 1px solid #999; padding-bottom: 2pt; break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 12pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 7pt; text-align: justify; }
+  ul { margin: 0 0 7pt 18pt; padding: 0; }
+  li { margin-bottom: 3pt; text-align: justify; }
+  figure { margin: 10pt 0; padding: 0; break-inside: avoid; }
+  figure img { width: 100%; display: block; }
+  figure.narrow img { width: 82%; margin: 0 auto; }
+  figcaption, .cap { font-size: 9.5pt; line-height: 1.3; margin-top: 4pt; text-align: left; color: #222; }
+  figure.tbl { margin: 10pt 0; }
+  figure.tbl .cap { margin: 0 0 4pt; }
+  table.data { border-collapse: collapse; width: 100%; font-size: 9pt; }
+  table.data th, table.data td { border-top: 0.5pt solid #bbb; padding: 2pt 4pt; text-align: center; }
+  table.data th { background: #eef1f5; border-top: 1pt solid #444; border-bottom: 0.8pt solid #444; text-align: center; }
+  table.data td:first-child, table.data td.l { text-align: left; }
+  table.data th:first-child, table.data th.l { text-align: left; }
+  table.data tbody tr:last-child td { border-bottom: 1pt solid #444; }
+  table.data.small { font-size: 8pt; }
+  table.data.tight td, table.data.tight th { padding: 1pt 3pt; }
+  table.data.kv { width: 60%; margin: 0; }
+  table.text { border-collapse: collapse; width: 100%; font-size: 8.8pt; }
+  table.text th, table.text td { border-top: 0.5pt solid #bbb; padding: 3pt 5pt; text-align: left; vertical-align: top; }
+  table.text th { background: #eef1f5; border-top: 1pt solid #444; border-bottom: 0.8pt solid #444; }
+  table.text tbody tr:last-child td { border-bottom: 1pt solid #444; }
+  .refs p { padding-left: 0.4in; text-indent: -0.4in; text-align: left; margin-bottom: 6pt; font-size: 10.5pt; }
+  .pagebreak { break-before: page; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 8.8pt; }
+</style>
+</head>
+<body>
+
+<h1>Macro-News ETF Signal System: Combining Reproducible Data Engineering, Statistical Inference and an LLM Agent for Asset Allocation</h1>
+<div class="byline">Capstone synthesis paper (module_summary) &middot; Fouad Kouidmir &middot; Code and results: github.com/fouad09/Industry-Integrated-AI-System</div>
+
+<section class="counted">
+
+<h2>1. Overview and Industry Context</h2>
+<p>This paper reports an applied AI system for asset management: a monthly ETF-ranking pipeline driven by macro news. Allocators must react to Federal Reserve releases, inflation and labour data, yet no analyst can read and weigh all of it every month. I ask whether a large language model (LLM) can turn point-in-time macro news into an ETF ranking that is useful, auditable and cheap to run, and how to test that claim without fooling myself.</p>
+<p>The problem is grounded in prior work. Quantitative methods have long driven automated advice: modern portfolio theory is the most common method among 219 robo-advisors surveyed (Beketov et al., 2018), and network filtering has been used to improve robo-advisory portfolios (Giudici et al., 2022). Recent work puts LLM agents in the loop. ETFAgents organises analyst, research, risk, trader and manager agents around ETF trading and adds a deterministic veto (Pan et al., 2026); PortfolioPilot has an LLM write strategy code that is validated before evaluation (Yang et al., 2026); Ang et al. (2026) propose roughly fifty agents for institutional allocation, including a macro agent; and Caner et al. (2026) combine LLM screening with sentiment before portfolio weighting. My system is deliberately smaller: one macro agent, a rule-based evaluation layer and 35 ETFs spanning equities, sectors, factors, bonds, commodities, real estate and crypto (Table 1).</p>
+<p>Three constraints shaped the design. Only free public data was available (ETF-specific news feeds were tried and dropped for rate limits, short history or poor relevance). LLM spend had to stay small. And nothing published after a decision date may reach the model. Three risks follow: the model may remember outcomes from its training data, a short noisy backtest invites over-reading, and a ranked list invites over-trust.</p>
+
+<figure class="tbl">
+<div class="cap"><b>Table 1.</b> Experimental setup (source: results/final/tables/setup.csv).</div>
+{{table:setup}}
+</figure>
+
+<h2>2. Integration Rationale</h2>
+<p>The system integrates three earlier capstone projects, and the integration is explicit (Table 2). It is new work: no code, data or results are reused from those projects.</p>
+
+<figure class="tbl">
+<div class="cap"><b>Table 2.</b> How each earlier capstone project is used.</div>
+<table class="text">
+<thead><tr><th style="width:21%">Earlier project</th><th style="width:45%">Methods applied here</th><th>Where in this system</th></tr></thead>
+<tbody>
+<tr><td>AI Programming Foundations (reproducible data workflow)</td><td>Modular Python packages, a de-duplicated Parquet news store, Pandas transformations, Matplotlib/Seaborn charts, notebooks, tests, <code>requirements.txt</code>, Git history</td><td><code>macro/news/</code>, <code>paths.py</code>, <code>notebooks/</code>, <code>tests/</code> (54 passing tests)</td></tr>
+<tr><td>Statistical Analysis with Python</td><td>Descriptive statistics, rank correlation, t-tests across months, block-bootstrap intervals, Holm correction, sensitivity to portfolio size K, thin-sample flags</td><td><code>quant/evaluate.py</code>, <code>quant/stats.py</code>, <code>quant/regimes.py</code>, notebooks 02 and 03</td></tr>
+<tr><td>Agentic Workflow Design</td><td>An agent with a defined role and boundaries, structured output, validation and retries, a neutral fallback, a run log, a result cache</td><td><code>macro/agent/</code> (<code>prompt.py</code>, <code>agent.py</code>, <code>cache.py</code>)</td></tr>
+</tbody>
+</table>
+</figure>
+
+<p>The combination is the point. The agent produces a signal, statistics decide whether the signal is real, and the reproducible workflow makes both checkable. No single project answers "does the LLM add information beyond momentum?". Each project also drove a concrete decision. Project 1 showed that a de-duplicated store and one place for file paths make reruns safe (Danchev, 2022), which later let me recover a deleted backtest for free. Project 2 showed that observations are correlated and that many comparisons inflate significance, so I compute t-statistics across months rather than ETF-months and correct for multiple tests (Harvey et al., 2016; Holm, 1979). Project 3 showed that an agent needs a narrow role, validated output and logs, which is why the model never retrieves its own news.</p>
+<p>The domains combined are data engineering (ingestion and Parquet), generative and agentic AI (a structured-output LLM agent) and statistics (rank correlation, hypothesis tests, bootstrap intervals). I chose one agent over the multi-agent designs above for an evaluation reason: with a single varying input, any value added can be attributed to the agent's ratings, whereas role-level attribution in a team, as Pan et al. (2026) perform, would be hard to support with ten years of monthly data. Twelve-month momentum, a documented and simple anomaly (Jegadeesh &amp; Titman, 1993), is the baseline the agent must add to.</p>
+
+<h2>3. System Design and Technical Decisions</h2>
+<p>Figure 1 shows the architecture. The two workflows meet only through files. In the macro workflow, collection code stamps Fed and FRED items with the date they became public and stores them in monthly Parquet files (about 10,000 items in 132 files). For each month-end cutoff a loader selects the preceding 14 days of news, a prompt builder adds instructions and ETF descriptions, and a cache keyed on the full prompt either returns a saved result or calls gpt-4o. A validator checks the structured output before it is saved. In the quant workflow, monthly Yahoo Finance prices give 12-month momentum and next-month returns. These are joined to the agent's score (1 sell, 2 hold, 3 buy), confidence (0-100) and regime, then standardised within each month into five signals: momentum; the agent's score; score plus momentum (combined); conviction, defined as (score - 2) x confidence / 100; and conviction plus momentum. Top-4 equal-weight portfolios are evaluated after 10 bps cost per side. Nothing is fitted, so every month is evaluated, though not out of sample for the LLM's memory.</p>
+
+<figure>
+<img src="../architecture.png" alt="Architecture and data flow">
+<figcaption><b>Figure 1.</b> Architecture and data flow (docs/architecture.png). Blue boxes are deterministic code, orange is the only LLM call, green is the saved audit trail.</figcaption>
+</figure>
+
+<p>Key decisions and their trade-offs:</p>
+<ul>
+<li><b>Code controls time, the model does not.</b> News is filtered to the cutoff by deterministic code, which guarantees no later information reaches the prompt. The cost is autonomy: the LLM makes no tool calls, so the orchestrator, not the model, uses the tools.</li>
+<li><b>Structured output and validation.</b> Exactly one rating per ETF, scores in range, and only cited items that were shown. Failures retry twice, then fall back to a neutral signal flagged in the run log. This echoes the deterministic gates in ETFAgents (Pan et al., 2026) and the validation PortfolioPilot applies to generated code (Yang et al., 2026). Over 126 runs there was one retry. An earlier version doubled the cost of some runs because the model mis-copied 16-character item ids; short ids (n1, n2, ...) fixed it.</li>
+<li><b>Three-point score.</b> Extreme scores were rare on the original 1-5 scale, so I moved to 1-3. The trade-off is more ties, handled by sharing the remaining top-K slots among tied ETFs.</li>
+<li><b>Confidence tested separately.</b> It was added as its own signal rather than replacing the score. The agent used only 11 distinct values (Table 3), so it clusters.</li>
+<li><b>ETF descriptions in the prompt.</b> With tickers alone, the agent read BSOL, a Solana fund, as solar energy. With descriptions, none of its 126 BSOL ratings mentions solar.</li>
+<li><b>Cache and cadence.</b> A prompt-hash cache makes reruns free and reproducible. Monthly cadence costs $0.25 a year live versus $1.09 weekly (Table 4); the full backtest cost $2.65.</li>
+</ul>
+<p>A concrete decision: on 2022-09-30 the agent labelled the regime <i>rate_hike_pressure</i> ("Rising treasury yields and Fed monetary policy actions indicate pressure to increase interest rates") and rated TLT sell with confidence 80 ("Long-term Treasuries hit by rising yields"), SPY and GLD sell with confidence 70, and XLE hold with confidence 50. The exact prompt is saved for audit. Figure 2 summarises the agent's overall behaviour.</p>
+
+<figure class="tbl">
+<div class="cap"><b>Table 3.</b> Macro agent operation over the full backtest (source: macro_workflow.csv).</div>
+{{table:macro_workflow}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table 4.</b> Agent running cost by cadence (source: agent_running_cost.csv).</div>
+{{table:agent_running_cost}}
+</figure>
+
+<figure>
+<img src="../../results/final/figures/macro_overview.png" alt="Macro agent overview">
+<figcaption><b>Figure 2.</b> Macro agent overview: score distribution (hold dominates), months per regime called, cumulative LLM cost, and confidence by score.</figcaption>
+</figure>
+
+<h2>4. Ethical Considerations and Responsible AI</h2>
+<p><b>Look-ahead contamination.</b> The model's training data covers much of the sample, so pre-2024 ratings may reflect remembered outcomes. Ang et al. (2026) list lookahead bias among the main risks of agentic allocation. My own evidence is suggestive: the agent's score has rank-IC t = 2.33 before 2024 but 0.75 from 2024 (Table 5). Quoting the full-sample figure as proof of skill would mislead an investor.</p>
+<p><b>Overstated significance.</b> I examine five signals and seven portfolio sizes. After Holm correction none is significant at 5%, and none of 35 signal-and-K excess-return tests survives (Table 6, Table A1). Harvey et al. (2016) show why this matters: with many tested signals, a conventional t of 2 is too lenient.</p>
+<p><b>Plausible but unfaithful explanations.</b> The agent's one-line reasoning reads convincingly but is not a verified causal account, and should never be offered to a client as justification. <b>Automation bias and monoculture.</b> A ranked list invites over-trust, and if many allocators used the same model their trades could correlate, a concern Ang et al. (2026) also raise. <b>Over-claiming.</b> Pan et al. (2026) caution against claiming universal outperformance; I follow that, since this is one historical path. The work is research, not investment advice, and the regulatory treatment of automated advice depends on jurisdiction.</p>
+<p><b>Safeguards implemented:</b> point-in-time filtering; news treated as untrusted data in the prompt; output validation with a neutral fallback; every prompt, run and cost saved; deterministic caching; thin-sample flags for regimes with under 12 months; Holm-adjusted p-values and a K-sensitivity table. <b>Governance needed but not implemented:</b> human review of every allocation, paper trading before capital, monitoring of rating drift and cost, model-change controls, documented model-risk sign-off and a kill switch. Caner et al. (2026) report that adding human analysts degraded performance in their setting, which sits uneasily with human review; I would limit people to accountable oversight and a veto, not hand-editing scores.</p>
+
+<h2>5. Evaluation and Reflection</h2>
+<p><b>Goals.</b> (1) An end-to-end, auditable pipeline; (2) an LLM macro signal that adds information beyond momentum; (3) affordable operation; (4) honest uncertainty. Goals 1 and 3 are met: all 126 runs produced a valid signal and cost $2.65. Goal 2 is met only suggestively.</p>
+<p><b>Results.</b> Over 125 evaluated months, all four macro-based signals have rank IC of 0.064-0.073 with t about 2.4, against 0.046 (t = 1.4) for momentum (Table 5, Figure 4). Their top-4 portfolios return 14.8-18.5% a year after costs against 10.6% for the equal-weight universe (Figure 3). Yet the evidence is thin. The agent's score has a raw IC p-value of 0.018 but 0.086 after Holm correction; because four signals share the same ratings, Holm is conservative here, so I report both. The 95% block-bootstrap intervals for excess return include zero for every signal (Table 6; circular three-month blocks, a relative of the stationary bootstrap of Politis &amp; Romano, 1994). The result is a hint of information, in line with the LLM-return-predictability literature (Lopez-Lira &amp; Tang, 2023), not proof of an edge.</p>
+
+<figure>
+<img src="../../results/final/figures/performance_over_time.png" alt="Performance over time">
+<figcaption><b>Figure 3.</b> Growth of 1 for top-4 portfolios after 10 bps (left), drawdown (centre) and long-short top-4 minus bottom-4 (right). The dotted line marks 2024.</figcaption>
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table 5.</b> Performance by signal and period, top-4 portfolios after 10 bps (source: performance_summary.csv). IC = rank information coefficient.</div>
+{{table:performance_summary}}
+</figure>
+
+<figure>
+<img src="../../results/final/figures/hypothesis_tests.png" alt="Hypothesis tests">
+<figcaption><b>Figure 4.</b> Mean monthly rank IC (left) and top-4 minus universe excess return in % per month (right), with 95% bootstrap intervals.</figcaption>
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table 6.</b> Hypothesis tests per signal, full sample (source: hypothesis_tests.csv). Holm adjusts across the five signals.</div>
+{{table:hypothesis_tests}}
+</figure>
+
+<p><b>Does confidence help?</b> Not demonstrably. Conviction minus score is +0.08% per month (p = 0.32), and combined conviction minus combined is +0.14% (p = 0.09; Holm 0.18) (Table 7). Combined conviction has a higher information ratio than combined at six of seven portfolio sizes (Figure 5), but no difference is significant. <b>Regimes and time.</b> The macro signal weakens after 2024 (information ratio 0.13, against 0.54 for momentum), while the momentum-based combinations do best (0.67 for combined conviction). The best signal varies by regime, and <i>stagflation_risk</i> has only five months (Figure 6, Table A2). Annual returns swing widely, with 2024 dominated by momentum (Figure 7).</p>
+
+<figure class="tbl">
+<div class="cap"><b>Table 7.</b> Paired tests of confidence against the plain score (source: paired_tests.csv).</div>
+{{table:paired_tests}}
+</figure>
+
+<figure>
+<img src="../../results/final/figures/k_sensitivity.png" alt="Sensitivity to portfolio size K">
+<figcaption><b>Figure 5.</b> Information ratio versus the universe by signal and portfolio size K (left: heat map; right: lines, dotted line at the headline K = 4).</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/final/figures/regime_performance.png" alt="Performance by regime">
+<figcaption><b>Figure 6.</b> Next-month return by agent-called regime (left) and mean monthly rank IC by regime (right). * = fewer than 12 months.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/final/figures/yearly_returns.png" alt="Calendar-year returns">
+<figcaption><b>Figure 7.</b> Calendar-year compounded return by signal and for the equal-weight universe.</figcaption>
+</figure>
+
+<p><b>Failure cases.</b> Two matter most. First, the BSOL misreading: the agent saw only tickers and treated a Solana fund as solar energy, a silent error that would have corrupted rankings; descriptions fixed it. Second, a process failure: a notebook kernel that had imported old code produced a full $2.46 backtest without the confidence field, and a later cleanup deleted real results. The cache recovered them at no cost, which is why I now restart kernels, test in temporary folders and make runs recoverable. Smaller issues: one early run silently fell back to neutral (the run log now exposes this), and the agent rates ETFs for months before they exist (the quant side uses only months with prices).</p>
+<p><b>Strengths and limits.</b> The system is auditable and cheap, never shows the model post-cutoff news, and reports its statistics honestly. It rests on one historical path; 69% of ratings are hold; results depend on K; and costs are a flat 10 bps without market impact. <b>Trade-offs.</b> Confidence adds complexity without a clear gain; monthly cadence saves money at the price of timeliness; code-controlled retrieval buys safety at the price of autonomy; and the three-point scale is simple but ties-heavy.</p>
+
+<h2>6. Professional Relevance</h2>
+<p>The project demonstrates skills asked for in AI engineering, quantitative research and model-risk roles: building an auditable LLM pipeline, controlling cost, validating structured output, evaluating with proper inference, engineering for reproducibility (tests, pinned requirements, central configuration) and communicating uncertainty. What an employer sees is a failure-aware system, with documented incidents and fixes, rather than a polished demo.</p>
+
+</section>
+
+<h2>7. References</h2>
+<div class="refs">
+<p>Ang, A., Azimbayev, N., &amp; Kim, A. (2026). <i>The self-driving portfolio: Agentic architecture for institutional asset management</i> (SSRN Scholarly Paper 6504386). SSRN. https://ssrn.com/abstract=6504386</p>
+<p>Beketov, M., Lehmann, K., &amp; Wittke, M. (2018). Robo advisors: Quantitative methods inside the robots. <i>Journal of Asset Management, 19</i>, 363&ndash;370. https://doi.org/10.1057/s41260-018-0092-9</p>
+<p>Caner, M., Capponi, A., Sun, N., &amp; Tan, J. Y. (2026). <i>Designing agentic AI-based screening for portfolio investment</i> (arXiv:2603.23300). arXiv. https://arxiv.org/abs/2603.23300</p>
+<p>Danchev, V. (2022). Reproducible data science with Python: An open learning resource. <i>Journal of Open Source Education, 5</i>(56), Article 156. https://doi.org/10.21105/jose.00156</p>
+<p>Giudici, P., Polinesi, G., &amp; Spelta, A. (2022). Network models to improve robot advisory portfolios. <i>Annals of Operations Research, 313</i>, 965&ndash;989. https://doi.org/10.1007/s10479-021-04312-9</p>
+<p>Harvey, C. R., Liu, Y., &amp; Zhu, H. (2016). ... and the cross-section of expected returns. <i>The Review of Financial Studies, 29</i>(1), 5&ndash;68. https://doi.org/10.1093/rfs/hhv059</p>
+<p>Holm, S. (1979). A simple sequentially rejective multiple test procedure. <i>Scandinavian Journal of Statistics, 6</i>(2), 65&ndash;70.</p>
+<p>Jegadeesh, N., &amp; Titman, S. (1993). Returns to buying winners and selling losers: Implications for stock market efficiency. <i>The Journal of Finance, 48</i>(1), 65&ndash;91. https://doi.org/10.1111/j.1540-6261.1993.tb04702.x</p>
+<p>Lopez-Lira, A., &amp; Tang, Y. (2023). <i>Can ChatGPT forecast stock price movements? Return predictability and large language models</i> (arXiv:2304.07619). arXiv. https://arxiv.org/abs/2304.07619</p>
+<p>Pan, Y., Liu, X., &amp; Chu, C. (2026). ETFAgents: A multi-agent system with a single LoRA-fine-tuned agent. <i>International Journal of Computational Intelligence Systems, 19</i>, Article 302. https://doi.org/10.1007/s44196-026-01401-0</p>
+<p>Politis, D. N., &amp; Romano, J. P. (1994). The stationary bootstrap. <i>Journal of the American Statistical Association, 89</i>(428), 1303&ndash;1313. https://doi.org/10.1080/01621459.1994.10476870</p>
+<p>Yang, J. C. X., Ma, H., &amp; Ma, Y. (2026). PortfolioPilot: An agentic platform for financial portfolio management algorithm development and evaluation. In <i>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-26)</i> (pp. 41730&ndash;41732). AAAI Press.</p>
+</div>
+
+<div class="pagebreak"></div>
+<h2>Appendix A. Supplementary artifacts</h2>
+<p style="font-size:10pt">The remaining tables and figures produced by notebooks 01&ndash;03 are reproduced here unchanged from the saved results so that every artifact of the project is included.</p>
+
+<h3>A.1 Tables</h3>
+
+<figure class="tbl">
+<div class="cap"><b>Table A1.</b> Sensitivity to portfolio size K, excess return versus the universe (source: k_sensitivity.csv).</div>
+{{table:k_sensitivity}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A2.</b> Performance by agent-called regime (source: regime_performance.csv). The stagflation_risk row has fewer than 12 months.</div>
+{{table:regime_performance}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A3.</b> Calendar-year compounded returns (source: yearly_returns.csv). "Alpha" columns are the combined signals minus the universe.</div>
+{{table:yearly_returns}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A4.</b> Long-short top-4 minus bottom-4 summary, full sample (source: long_short_summary.csv).</div>
+{{table:long_short_summary}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A5.</b> Top-minus-bottom score bucket spreads (source: score_bucket_spreads.csv).</div>
+{{table:score_bucket_spreads}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A6.</b> Conviction versus plain score across portfolio sizes (source: confidence_by_k.csv).</div>
+{{table:confidence_by_k}}
+</figure>
+
+<figure class="tbl">
+<div class="cap"><b>Table A7.</b> Live ranking for the latest month-end, 2026-11-30, from the combined-conviction signal (source: live_ranking.csv). Research output, not advice.</div>
+{{table:live_ranking}}
+</figure>
+
+<h3>A.2 Figures</h3>
+
+<figure>
+<img src="../../results/macro/monthly_backtest/images/regime_timeline.png" alt="Regime timeline">
+<figcaption><b>Figure A1.</b> Macro regime called by the agent at each monthly cutoff.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/macro/monthly_backtest/images/heatmap.png" alt="ETF score heat map">
+<figcaption><b>Figure A2.</b> The agent's ETF scores over time (1 sell, 2 hold, 3 buy). Newer ETFs are rated before they have prices.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/quant/images/etfs_per_month.png" alt="ETFs per month">
+<figcaption><b>Figure A3.</b> Number of ETFs with prices in each month; the evaluation panel grows from 28 to the configured 35.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/quant/images/signal_performance.png" alt="Signal performance dashboard">
+<figcaption><b>Figure A4.</b> Top-4 growth of 1 after 10 bps, drawdown, 12-month rolling rank IC and rolling annualised excess return, for all five signals.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/quant/images/score_buckets.png" alt="Score buckets">
+<figcaption><b>Figure A5.</b> Mean monthly return versus the universe by input bucket (&plusmn;1 standard error) for momentum, the agent's score and conviction.</figcaption>
+</figure>
+
+<figure>
+<img src="../../results/quant/images/regime_signals_heatmap.png" alt="Signals by regime heat map">
+<figcaption><b>Figure A6.</b> Excess return (% per month, left) and mean rank IC (right) by signal and regime. * = fewer than 12 months.</figcaption>
+</figure>
+
+</body>
+</html>
